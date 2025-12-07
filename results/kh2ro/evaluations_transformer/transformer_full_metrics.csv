@@ -1,0 +1,1792 @@
+Input,Target,Predicted,Word_Acc,Char_Acc,F1,CER
+ស្រៀវស្រាញ,sriev srauv,sra,0,0.2727272727272727,0.42857142857142855,0.7272727272727273
+កម្លា,kamlea,kalealealealealealealealealealealealealealealeale,0,0.10204081632653061,0.18181818181818182,7.333333333333333
+តំណាងដោយ,tamnangdaoy,daong,0,0.2727272727272727,0.625,0.7272727272727273
+ព្រះរាជា,preahreachea,preah,0,0.41666666666666663,0.5882352941176471,0.5833333333333334
+ហូរច្រោះ,haurochraoh,rauraurauraurauraurauraurauraurauraurauraurauraur,0,0.10204081632653061,0.16666666666666669,4.0
+រទេះគោ,rtihko,teh,0,0.33333333333333337,0.4444444444444444,0.6666666666666666
+កតញ្ញុតាធម៌,katanhnhoutea thi,thmr,0,0.11764705882352944,0.19047619047619047,0.8823529411764706
+ហ្មាយ,he meay,mhay,0,0.4285714285714286,0.7272727272727273,0.5714285714285714
+រណារ,rnar,r,0,0.25,0.4,0.75
+ទីបី,tibei,ti,0,0.4,0.5714285714285715,0.6
+កាតព្វកិច្ច,katapvokechch,kakakakakakakakakakakakakakakakakakakakakakakakak,0,0.08163265306122447,0.12903225806451613,3.4615384615384617
+ផោដ្ឋព្វៈ,phaodthapv,ph,0,0.19999999999999996,0.33333333333333337,0.8
+អត់ទេ,atte,at,0,0.5,0.6666666666666666,0.5
+ក្រាបទូល,krabtoul,toubaubaubaubaubaubaubaubaubaubaubaubaubaubaubaub,0,0.061224489795918324,0.17543859649122806,5.75
+សន្ធៃ,saiy,sai,0,0.75,0.8571428571428571,0.25
+ដេកពួន,dekpuon,dan,0,0.2857142857142857,0.4,0.7142857142857143
+លាក់លៀម,leakliem,liealiealiealiealiealiealiealiealiealiealiealieal,0,0.12244897959183676,0.21052631578947364,5.375
+កណ្ដាច,kach,dakakakakakakakakakakakakakakakakakakakakakakakak,0,0.04081632653061229,0.07547169811320753,11.75
+សេរ៉ូម,seraum,saumerererererererererererererererererererererere,0,0.061224489795918324,0.2181818181818182,7.666666666666667
+លុន,loun,n,0,0.25,0.4,0.75
+ក្រខ្សត់,krakhsaat,khsakhsakhsakhsakhsakhsakhsakhsakhsakhsakhsakhsak,0,0.1428571428571429,0.24137931034482757,4.666666666666667
+បែបយ៉ាង,beb thommotea,beayeayeayeayeayeayeayeayeayeayeayeayeayeayeayeay,0,0.08163265306122447,0.12903225806451613,3.4615384615384617
+ទិសខាងកើត,tisakheangkaet,kheaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeae,0,0.10204081632653061,0.22222222222222224,3.142857142857143
+សំណាល,saamnal,samnamnamnamnamnamnamnamnamnamnamnamnamnamnamnamn,0,0.12244897959183676,0.21428571428571427,6.142857142857143
+ធ្វើបុណ្យ,thveubony,thveubra,0,0.6666666666666667,0.7058823529411765,0.3333333333333333
+សំណង់,anakabangkeut,samng,0,0.23076923076923073,0.33333333333333337,0.7692307692307693
+ចុះចាញ់,chohchanh,ch,0,0.2222222222222222,0.3636363636363636,0.7777777777777778
+ដារាប,da reab,r,0,0.1428571428571429,0.25,0.8571428571428571
+សម្ភី,samphi,samosamosamosamosamosamosamosamosamosamosamosamos,0,0.061224489795918324,0.1090909090909091,7.666666666666667
+រនុក,rnouk,rouk,0,0.8,0.888888888888889,0.2
+ច្បាប់ប្រុស,chbab choncheate,brabrabrabrabrabrabrabrabrabrabrabrabrabrabrabrab,0,0.08163265306122447,0.12307692307692307,2.8125
+កើតកូន,kaetkaun,kaukaukaukaukaukaukaukaukaukaukaukaukaukaukaukauk,0,0.10204081632653061,0.17543859649122806,5.5
+វិវឌ្ឍនិយម,vivodtho,vodthodthodthodthodthodthodthodthodthodthodthodth,0,0.12244897959183676,0.21052631578947364,5.375
+ប៉ៈ,b,b,1,1.0,1.0,0.0
+មនុស្ស,mnoussa,sa,0,0.2857142857142857,0.4444444444444445,0.7142857142857143
+រដាក់រដុប,rdakrdob,dardardardardardardardardardardardardardardardard,0,0.10204081632653061,0.17543859649122806,5.5
+កម្លាំងចិត្ត,kamleangchett,ttttttttttttttttttttttttttttttttttttttttttttttttt,0,0.04081632653061229,0.06451612903225806,3.6153846153846154
+ទាសភរិយា,teasaphriya,phear,0,0.18181818181818177,0.625,0.8181818181818182
+ទ្រនាប់ជើង,troneabcheung,breung,0,0.3846153846153846,0.631578947368421,0.6153846153846154
+លមើល,lmeul,leuleuleuleuleuleuleuleuleuleuleuleuleuleuleuleul,0,0.08163265306122447,0.1481481481481481,9.0
+វចនា,v hv r,vean,0,0.16666666666666663,0.2,0.8333333333333334
+ច្រមុះ,chramouh,ch,0,0.25,0.4,0.75
+តួច,tuoch,chuot,0,0.19999999999999996,1.0,0.8
+អត្ថបទ,atthabt,atttttttttttttttttttttttttttttttttttttttttttttttt,0,0.08163265306122447,0.14285714285714285,6.428571428571429
+សង្ខារ,sangkhear,khang,0,0.2222222222222222,0.7142857142857143,0.7777777777777778
+ទន្ថើន,romchek,thnthnthnthnthnthnthnthnthnthnthnthnthnthnthnthnt,0,0.020408163265306145,0.03571428571428571,6.857142857142857
+ព្រះអង្គម្ចាស់,tre,angkrangkrangkrangkrangkrangkrangkrangkrangkrangk,0,0.020408163265306145,0.03846153846153846,16.0
+ដោត,dl,daot,0,0.25,0.3333333333333333,1.5
+ការ៉ាត,ka rea t,kareareareareareareareareareareareareareareareare,0,0.10204081632653061,0.17543859649122806,5.5
+កម្មវិស័យ,kammovithi phlasa btaur,vi my,0,0.13043478260869568,0.2857142857142857,0.8695652173913043
+ដឹងសេចក្តី,doengsechaktei,seng,0,0.2142857142857143,0.4444444444444445,0.7857142857142857
+អនុវត្ត,anouvott,ant,0,0.375,0.5454545454545454,0.625
+ឧសភា,usaphea,usa,0,0.4285714285714286,0.6,0.5714285714285714
+មេជី,me chenhchum,chei,0,0.25,0.375,0.75
+ទឹកជា,tukchea,tuk,0,0.4285714285714286,0.6,0.5714285714285714
+រជ្ជប្បវេណី,rochchobbavenei,brei,0,0.19999999999999996,0.4210526315789474,0.8
+ប្រើ,brae,braeubraeubraeubraeubraeubraeubraeubraeubraeubrae,0,0.08163265306122447,0.15094339622641506,11.25
+ទួន,tuon,tuon,1,1.0,1.0,0.0
+ថ្នាំ,thnam,thnam,1,1.0,1.0,0.0
+ក្រញោន,kranhon,kaonhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnh,0,0.08163265306122447,0.21428571428571427,6.428571428571429
+ទន្ទាប,chi tab,tobantobantobantobantobantobantobantobantobantoba,0,0.061224489795918324,0.10714285714285714,6.571428571428571
+ត្រេច,trech,chechechechechechechechechechechechechechechechec,0,0.061224489795918324,0.1111111111111111,9.2
+ពិម្ព,pimp,pipipipipipipipipipipipipipipipipipipipipipipipip,0,0.061224489795918324,0.11320754716981131,11.5
+ផ្អឹប,phaoeb,a,0,0.16666666666666663,0.2857142857142857,0.8333333333333334
+ស្ដី,thngai,sdei,0,0.16666666666666663,0.2,0.8333333333333334
+អាល់កុល,alkol,l,0,0.19999999999999996,0.33333333333333337,0.8
+ហែល,heltuk,le,0,0.16666666666666663,0.5,0.8333333333333334
+ស្រលះ,ka kah,srahlahlahlahlahlahlahlahlahlahlahlahlahlahlahlah,0,0.061224489795918324,0.1090909090909091,7.666666666666667
+ជំរាប,sa,bam,0,0.33333333333333337,0.4,1.0
+ពរសព្ទសាធុការ,pr saptosaeathoukear,sarouthouthouthouthouthouthouthouthouthouthouthou,0,0.1428571428571429,0.2608695652173913,2.1
+ស្មុគ,suor,samoumoumoumoumoumoumoumoumoumoumoumoumoumoumoumo,0,0.061224489795918324,0.11320754716981131,11.5
+សង្ហារិម,sanghearim,mheang,0,0.30000000000000004,0.7499999999999999,0.7
+គ្រឿងប្រដាប់,kruengobradeab dam,brueabrueabrueabrueabrueabrueabrueabrueabrueabrue,0,0.20408163265306123,0.2985074626865672,2.1666666666666665
+អ្នកជាតិនិយម,anakcheateniym,aniyoniyoniyoniyoniyoniyoniyoniyoniyoniyoniyoniyo,0,0.10204081632653061,0.15873015873015872,3.142857142857143
+ឆក់,moukh,chk,0,0.19999999999999996,0.5,0.8
+សមណ,samn,samn,1,1.0,1.0,0.0
+ចាប់ចិត្ត,chabchett,chat,0,0.4444444444444444,0.6153846153846153,0.5555555555555556
+វង្វាន់,vongvean,veangveangveangveangveangveangveangveangveangvean,0,0.1428571428571429,0.2456140350877193,5.25
+ព្នាយ,pneay,peay,0,0.8,0.888888888888889,0.2
+សារលិខិត,sarlikhet,khitealitealitealitealitealitealitealitealitealit,0,0.10204081632653061,0.24137931034482757,4.888888888888889
+កង្វះ,kangveah,kahveahveahveahveahveahveahveahveahveahveahveahve,0,0.12244897959183676,0.21052631578947364,5.375
+កាឡូ,kalau,kaukaukaukaukaukaukaukaukaukaukaukaukaukaukaukauk,0,0.08163265306122447,0.1481481481481481,9.0
+របបនយោបាយ,robabanyobeay,bay,0,0.23076923076923073,0.375,0.7692307692307693
+ប្រទះឃើញ,rk kheunh,banh,0,0.2222222222222222,0.30769230769230765,0.7777777777777778
+នាវាចរ,neaveachr,vear,0,0.4444444444444444,0.6153846153846153,0.5555555555555556
+លោង,long,long,1,1.0,1.0,0.0
+ចង្អៀត,changaiet,ang,0,0.33333333333333337,0.5,0.6666666666666666
+សករាជ,sakreach,sar,0,0.375,0.5454545454545454,0.625
+រំជួយ,romchuoy,choy,0,0.5,0.6666666666666666,0.5
+សំបារ,saambuor,sam,0,0.375,0.5454545454545454,0.625
+ស្វាយចេក,svaychek,say,0,0.375,0.5454545454545454,0.625
+ថ្កំ,thkam,tham,0,0.8,0.888888888888889,0.2
+សិក្ខា,sekkha,khea,0,0.33333333333333337,0.8,0.6666666666666666
+កំផ្លៀង,kamphlieng,phlieng,0,0.7,0.8235294117647058,0.3
+កញ្ជ្រោល,kanhchrol,krolololololololololololololololololololololololo,0,0.061224489795918324,0.13793103448275862,5.111111111111111
+ដាច់គេ,dachchett,dak,0,0.2222222222222222,0.3333333333333333,0.7777777777777778
+ផ្ដល់,phtal,phl,0,0.6,0.7499999999999999,0.4
+ចំអកឡក,chamak lk,ak,0,0.2222222222222222,0.3636363636363636,0.7777777777777778
+ទំរន់,tom r n,tomromromromromromromromromromromromromromromromr,0,0.08163265306122447,0.14285714285714285,6.428571428571429
+ឫសដូងបាត,rysadaungbat,r taung,0,0.41666666666666663,0.631578947368421,0.5833333333333334
+ប្រកួតប្រជែងកីឡា,karobrakuot bracheng,brakrakrakrakrakrakrakrakrakrakrakrakrakrakrakrak,0,0.16326530612244894,0.2608695652173913,2.05
+បុប្ផា,bobpha,phbababababababababababababababababababababababab,0,0.061224489795918324,0.18181818181818182,7.666666666666667
+ទ្រួស,truosa,truosa,1,1.0,1.0,0.0
+មកពី,mk pi,m,0,0.19999999999999996,0.33333333333333337,0.8
+ប្រាកដហើយ,brakd tha,kay,0,0.11111111111111116,0.3333333333333333,0.8888888888888888
+ថ្មីថ្មោង,thmeithmaong,thmong,0,0.5,0.6666666666666666,0.5
+បុណ្យ,bony,boy,0,0.75,0.8571428571428571,0.25
+ចោមចាប់,chaomchab,chaochaochaochaochaochaochaochaochaochaochaochaoc,0,0.1428571428571429,0.24137931034482757,4.666666666666667
+អង្គការលើ,angkokearleu,angkrokrokrokrokrokrokrokrokrokrokrokrokrokrokrok,0,0.1428571428571429,0.22950819672131142,3.5
+ស្ថិតស្ថេរ,cheab sther,thethethethethethethethethethethethethethethethet,0,0.10204081632653061,0.16666666666666669,4.0
+ក្រសួងគយ,krasuongoky,kroy,0,0.36363636363636365,0.5333333333333333,0.6363636363636364
+គ្រឿន,kruen,kruen,1,1.0,1.0,0.0
+ដា,da da,da,0,0.4,0.5714285714285715,0.6
+ជិះកង់,chiahkng,k,0,0.125,0.2222222222222222,0.875
+ថ្លាង,thlang,thlang,1,1.0,1.0,0.0
+ភគវតី,phokovtei,vi,0,0.2222222222222222,0.3636363636363636,0.7777777777777778
+តៃកុង,taikong,tai,0,0.4285714285714286,0.6,0.5714285714285714
+បន្តិចក្រោយមក,bantich kraoyomk,braokaokaokaokaokaokaokaokaokaokaokaokaokaokaokao,0,0.1428571428571429,0.24615384615384614,2.625
+គូរផែនទី,kourphenti,phenenenenenenenenenenenenenenenenenenenenenenene,0,0.04081632653061229,0.13559322033898302,4.7
+ដើម្បី,daembi,mei,0,0.33333333333333337,0.6666666666666666,0.6666666666666666
+មានសតិ,meanosate,san,0,0.2222222222222222,0.5,0.7777777777777778
+សងវិញ,sang vinh,ving,0,0.33333333333333337,0.6153846153846153,0.6666666666666666
+ឆ្គាំឆ្គង,chhkam m,chhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh,0,0.061224489795918324,0.10526315789473682,5.75
+ត្រៀបត្រា,triebatra,bratratratratratratratratratratratratratratratrat,0,0.12244897959183676,0.24137931034482757,4.777777777777778
+ទឹកភ្លៀង,tukaphlieng,tung,0,0.36363636363636365,0.5333333333333333,0.6363636363636364
+ដំ,dam,dam,1,1.0,1.0,0.0
+ធុងសំរាម,thoungsaamream,sam,0,0.2142857142857143,0.35294117647058826,0.7857142857142857
+បង្គ្រប់,bangkheang,brabrabrabrabrabrabrabrabrabrabrabrabrabrabrabrab,0,0.061224489795918324,0.10169491525423728,4.6
+ជឿស្ដាប់,chuesdeab,sabababababababababababababababababababababababab,0,0.04081632653061229,0.10344827586206896,5.222222222222222
+អ្នកអង្គម្ចាស់,anak angkear,angkangkangkangkangkangkangkangkangkangkangkangka,0,0.18367346938775508,0.2950819672131148,3.3333333333333335
+កូនង៉ា,kaunngea,kang,0,0.5,0.6666666666666666,0.5
+ទំពាំងស្នងឫស្សី,phle le snang hier,rysam sam sam sam sam sam sam sam sam sam sam sam,0,0.10204081632653061,0.17910447761194032,2.4444444444444446
+និរុត្តិសាស្ត្រ,nirontor,sa sa sa sa sa sa sa sa sa sa sa sa sa sa sa sa s,0,0.0,0.0,6.125
+ជង្រុក,chongrouk,kroung,0,0.2222222222222222,0.8,0.7777777777777778
+វាទៈ,veat,v,0,0.25,0.4,0.75
+កាលៈទេសៈ,kaltesa,tea tea tea tea tea tea tea tea tea tea tea tea t,0,0.08163265306122447,0.14285714285714285,6.428571428571429
+ជិះ,chiah,chihihihihihihihihihihihihihihihihihihihihihihihi,0,0.08163265306122447,0.1481481481481481,9.0
+ភ្ជល់,phchit,phl,0,0.33333333333333337,0.4444444444444444,0.6666666666666666
+កូនក្រមុំ,kaunokramoum,kam,0,0.25,0.4,0.75
+ស្មាធិ,smeu ri e,sea,0,0.2222222222222222,0.3333333333333333,0.7777777777777778
+ម៉ោក,meak,k,0,0.25,0.4,0.75
+ក្រឡោ,kralao,kraokraokraokraokraokraokraokraokraokraokraokraok,0,0.10204081632653061,0.18181818181818182,7.333333333333333
+រាជិនី,reachneari,ririririririririririririririririririririririririr,0,0.061224489795918324,0.10169491525423728,4.6
+ព្រះសម្មាសម្ពុទ្ធ,preahsammeasampoutth,sammmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm,0,0.061224489795918324,0.14492753623188406,2.3
+ស្វាហាប់,svaheab,sa,0,0.2857142857142857,0.4444444444444445,0.7142857142857143
+កិច្ចសន្យា,kechchasanyea,chaniy,0,0.3076923076923077,0.5263157894736842,0.6923076923076923
+មុះមុត,mouhmout,mouh,0,0.5,0.6666666666666666,0.5
+បំភ្លឺ,ponlu,phleum,0,0.33333333333333337,0.5454545454545454,0.8
+សង្គ្រោះ,kar chuoyosangkroh,saoh,0,0.2222222222222222,0.3636363636363636,0.7777777777777778
+គួបផ្សំ,thna phsaam,phsamphsamphsamphsamphsamphsamphsamphsamphsamphsa,0,0.16326530612244894,0.26666666666666666,3.727272727272727
+មិនគ្រាន់,minokrean,meaneaneaneaneaneaneaneaneaneaneaneaneaneaneanean,0,0.10204081632653061,0.1724137931034483,4.888888888888889
+ចេតសិក,chetsek,sechechechechechechechechechechechechechechechech,0,0.08163265306122447,0.17857142857142858,6.428571428571429
+ស្រា,sra,sra,1,1.0,1.0,0.0
+ដោយស្ងាត់,daoy athrkambang,daoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyo,0,0.08163265306122447,0.12307692307692307,2.8125
+បង្ហា,bangheab,bang,0,0.5,0.6666666666666666,0.5
+ក្មេក,kmek,k,0,0.25,0.4,0.75
+ចប់តែ,banhchob te,che,0,0.2727272727272727,0.42857142857142855,0.7272727272727273
+គតិធម៌,ktethmr,thmithmithmithmithmithmithmithmithmithmithmithmit,0,0.08163265306122447,0.14285714285714285,6.428571428571429
+បញ្ចើច,banhchouhbanhchoul,chchchchchchchchchchchchchchchchchchchchchchchchc,0,0.1428571428571429,0.208955223880597,2.3333333333333335
+អនុប្រធាន,anoubrthean,anounounounounounounounounounounounounounounounou,0,0.10204081632653061,0.16666666666666669,4.0
+ថ្លឹង,thloeng,thloeng,1,1.0,1.0,0.0
+និយាយពិត,niyeaypit,y,0,0.11111111111111116,0.19999999999999998,0.8888888888888888
+ក្លឹង,kloeng,loeng,0,0.8333333333333334,0.9090909090909091,0.16666666666666666
+ចំបក់,chambk,cham,0,0.6666666666666667,0.8,0.3333333333333333
+មរណទុក្ខ,moronpheap,khoukhoukhoukhoukhoukhoukhoukhoukhoukhoukhoukhouk,0,0.061224489795918324,0.10169491525423728,4.6
+ធ្វើពី,thveu pi,veu,0,0.375,0.5454545454545454,0.625
+នួន,nuon,n,0,0.25,0.4,0.75
+គ្រាប់ពោត,kreabpot,b,0,0.125,0.2222222222222222,0.875
+មុទ្រៈ,mou tr,tou,0,0.33333333333333337,0.6666666666666666,0.6666666666666666
+ទ័ល,tl,t,0,0.5,0.6666666666666666,0.5
+លី,li,li,1,1.0,1.0,0.0
+ជោះ,choh,ch,0,0.5,0.6666666666666666,0.5
+ទល់មុខគ្នា,brachhommoukh tlknea,khean,0,0.15000000000000002,0.4,0.85
+រលូក,rlouk,rouloulouloulouloulouloulouloulouloulouloulouloul,0,0.08163265306122447,0.1481481481481481,9.0
+ម្ល៉េះតើ,mlehtae,meuleuleuleuleuleuleuleuleuleuleuleuleuleuleuleul,0,0.08163265306122447,0.14285714285714285,6.428571428571429
+មើល,meul,leuleuleuleuleuleuleuleuleuleuleuleuleuleuleuleul,0,0.061224489795918324,0.11320754716981131,11.5
+ការតែងតាំង,kar ruobruom knea,teang,0,0.05882352941176472,0.2727272727272727,0.9411764705882353
+អាធម្ម,athomm,am,0,0.33333333333333337,0.5,0.6666666666666666
+ឧសា,usa,usa,1,1.0,1.0,0.0
+ទីវាល,tiveal,ti,0,0.33333333333333337,0.5,0.6666666666666666
+បញ្ច្រក,banhchrak,branhchchchchchchchchchchchchchchchchchchchchchch,0,0.12244897959183676,0.24137931034482757,4.777777777777778
+យក្ស,sie sie,say,0,0.1428571428571429,0.2,0.8571428571428571
+ដាក់គុក,dakkouk,dkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk,0,0.08163265306122447,0.14285714285714285,6.428571428571429
+មហាឥសី,mha hv r ng hva y,i,0,0.0,0.0,1.0
+បញ្ជីជាតិ,banhchicheate,bachiteachiteachiteachiteachiteachiteachiteachite,0,0.24489795918367352,0.3870967741935484,2.8461538461538463
+រទូ,rtou,tourourourourourourourourourourourourourourourour,0,0.061224489795918324,0.15094339622641506,11.5
+អ៊ំ,aom,aom,1,1.0,1.0,0.0
+វិច្ឆេទកម្ម,vonnakamm,chchchchchchchchchchchchchchchchchchchchchchchchc,0,0.0,0.0,5.444444444444445
+ឧទ្ទេសនាម,uttesaneam,uba,0,0.19999999999999996,0.30769230769230765,0.8
+ការពិបាក,baohbngchaol,bakeakeakeakeakeakeakeakeakeakeakeakeakeakeakeake,0,0.061224489795918324,0.09836065573770492,3.8333333333333335
+សំខាន់,saamkhan,khamn,0,0.375,0.7692307692307693,0.625
+ទន្ទប,kber buon,tontontontontontontontontontontontontontontontont,0,0.04081632653061229,0.06896551724137931,5.222222222222222
+ធ្វើចំការ,thveuchamkar,thamramramramramramramramramramramramramramramram,0,0.12244897959183676,0.19672131147540983,3.5833333333333335
+ផ្លូវដី,phlauv dei,phlauv,0,0.6,0.7499999999999999,0.4
+ពាហនៈ,peahn,peahahahahahahahahahahahahahahahahahahahahahahaha,0,0.08163265306122447,0.1481481481481481,9.0
+លឿម,luem,luem,1,1.0,1.0,0.0
+ច្បិច,chbech,chechechechechechechechechechechechechechechechec,0,0.10204081632653061,0.18181818181818182,7.333333333333333
+ត្រីវិស័យ,treivisay,vitritritritritritritritritritritritritritritritr,0,0.08163265306122447,0.1724137931034483,5.0
+ផ្គុំ,phkom,phom,0,0.8,0.888888888888889,0.2
+ឯខ្ញុំ,now khnhom,khoukhoukhoukhoukhoukhoukhoukhoukhoukhoukhoukhouk,0,0.10204081632653061,0.1694915254237288,4.4
+ព្រាម,pream,prea,0,0.8,0.888888888888889,0.2
+សាកសព,sralanh,sasasasasasasasasasasasasasasasasasasasasasasasas,0,0.061224489795918324,0.10714285714285714,6.571428571428571
+អស់,asahaey,asasasasasasasasasasasasasasasasasasasasasasasasa,0,0.08163265306122447,0.14285714285714285,6.428571428571429
+សង្គមកិច្ច,sangkom,changkochangkochangkochangkochangkochangkochangko,0,0.10204081632653061,0.17857142857142858,6.285714285714286
+ឆ្លាម,chhlam,chhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh,0,0.061224489795918324,0.1090909090909091,7.666666666666667
+សីហៈ,seih,sahei,0,0.4,0.888888888888889,0.75
+សាលាគរុវិជ្ជា,sala krouvichchea,chea,0,0.23529411764705888,0.38095238095238093,0.7647058823529411
+និវត្តជន,nivottachn,vont,0,0.30000000000000004,0.5714285714285715,0.7
+កំឡាំងចិត្ត,kamlang chett,kam ttttttttttttttttttttttttttttttttttttttttttttt,0,0.10204081632653061,0.1935483870967742,3.3846153846153846
+ជាតិខ្មែរ,cheate,kheateateateateateateateateateateateateateateatea,0,0.10204081632653061,0.18181818181818182,7.333333333333333
+គក,kk,k,0,0.5,0.6666666666666666,0.5
+បារ៉ា,barea,rea,0,0.6,0.7499999999999999,0.4
+រំពាត់,rompeat,peampeampeampeampeampeampeampeampeampeampeampeamp,0,0.08163265306122447,0.14285714285714285,6.428571428571429
+វិន័យ,viny,vinininininininininininininininininininininininin,0,0.061224489795918324,0.11320754716981131,11.5
+ខ្មោះ,kh hv r,kh,0,0.2857142857142857,0.4444444444444445,0.7142857142857143
+សុវត្ថិភាព,sovotthephap,vothothothothothothothothothothothothothothothoth,0,0.12244897959183676,0.22950819672131142,3.5833333333333335
+ពាហុ,peaho,hea,0,0.4,0.7499999999999999,0.6
+រាក់ទាក់,reakteak,k,0,0.125,0.2222222222222222,0.875
+អ្នកក្រោមបង្គាប់,anak sarser chbab,ang,0,0.11764705882352944,0.2,0.8823529411764706
+ស្ងួន,snguon,sang,0,0.33333333333333337,0.6,0.6666666666666666
+ទាក់ទិន,bratesakamnaet,tintintintintintintintintintintintintintintintint,0,0.061224489795918324,0.09523809523809523,3.2857142857142856
+បច្ចន្តគ្រាម,samitthi kream,chachachachachachachachachachachachachachachachac,0,0.061224489795918324,0.09523809523809523,3.2857142857142856
+ប្រមឹក,bramuk,broek,0,0.5,0.5454545454545454,0.5
+ដើមទាល់,daem teal,teaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaea,0,0.08163265306122447,0.1724137931034483,5.0
+រដ្ឋប្រហារ,rodth,rodtharodtharodtharodtharodtharodtharodtharodthar,0,0.10204081632653061,0.1851851851851852,8.8
+សួស្តី,suostei,sa,0,0.1428571428571429,0.22222222222222224,0.8571428571428571
+ឯង,temnakeng,ekang,0,0.4444444444444444,0.7142857142857143,0.5555555555555556
+ជីវគីមី,chivkimi,vi,0,0.25,0.4,0.75
+ប្រៀបផ្ទឹម,thlai phter,bam,0,0.09090909090909094,0.14285714285714288,0.9090909090909091
+កំភួនជើង,kamphuoncheung,kamng,0,0.3571428571428571,0.5263157894736842,0.6428571428571429
+ភ្លឺស្វាង,phlusveang,phleang,0,0.7,0.8235294117647058,0.3
+វិលមុខ,vilmoukh,viloukhoukhoukhoukhoukhoukhoukhoukhoukhoukhoukhou,0,0.1428571428571429,0.2456140350877193,5.25
+តម្កល់,tamkol,t,0,0.16666666666666663,0.2857142857142857,0.8333333333333334
+ធ្វើតាមបង្គាប់,kradeasa bangkeab,babababababababababababababababababababababababab,0,0.1428571428571429,0.21212121212121207,2.4705882352941178
+ទារុណ,kuor aoy sraleanh,toun,0,0.11764705882352944,0.2857142857142857,0.8823529411764706
+ជំនួយស្មារតី,chomnuoyosmartei,samromromromromromromromromromromromromromromromr,0,0.12244897959183676,0.24615384615384614,2.6875
+ចាក់ពុម្ព,chak bach,poumpoumpoumpoumpoumpoumpoumpoumpoumpoumpoumpoump,0,0.0,0.0,5.444444444444445
+ជាឯកតោភាគី,chea ektao pheak pheaki,eaoeaoeaoeaoeaoeaoeaoeaoeaoeaoeaoeaoeaoeaoeaoeaoe,0,0.18367346938775508,0.25,1.7391304347826086
+សាធារណមតិ,pheak mte,sathathathathathathathathathathathathathathathath,0,0.061224489795918324,0.10344827586206896,5.111111111111111
+ទានបារមី,ubatthamphothn,baneaneaneaneaneaneaneaneaneaneaneaneaneaneaneane,0,0.061224489795918324,0.12698412698412698,3.2857142857142856
+បន្ទោបង់,bantobng,baong,0,0.625,0.7692307692307693,0.375
+ថាទៅ,thatow,tow,0,0.5,0.6666666666666666,0.5
+ចារិត,charit,r,0,0.16666666666666663,0.2857142857142857,0.8333333333333334
+តិចតួចស្ដួចស្ដើង,techtuoch bamphot chbasa phout,dachachachachachachachachachachachachachachachach,0,0.22448979591836737,0.2784810126582279,1.2666666666666666
+បាយទឹក,baytuk,tuk,0,0.5,0.6666666666666666,0.5
+កូនជ្រូក,kaunochrouk,kaukaukaukaukaukaukaukaukaukaukaukaukaukaukaukauk,0,0.10204081632653061,0.16666666666666669,4.0
+សៀមរាប,sa,sam,0,0.6666666666666667,0.8,0.5
+កែត,ket,te,0,0.33333333333333337,0.8,0.6666666666666666
+ត្របែក,trabek,brak,0,0.5,0.8,0.5
+មមាយ,mmeay,m,0,0.19999999999999996,0.33333333333333337,0.8
+ដើមប្រាសាទ,daemobrasaeat,teaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaea,0,0.12244897959183676,0.2258064516129032,3.3076923076923075
+រូង,roung,roung,1,1.0,1.0,0.0
+ធ្វើឃាត,thveukheat,thveuthveuthveuthveuthveuthveuthveuthveuthveuthve,0,0.16326530612244894,0.27118644067796605,4.1
+សុត្ត,sott,sat,0,0.5,0.5714285714285715,0.5
+ចុះទៅ,chohtow,ch,0,0.2857142857142857,0.4444444444444445,0.7142857142857143
+ធាក់,theak,theatheatheatheatheatheatheatheatheatheatheatheat,0,0.08163265306122447,0.1481481481481481,9.0
+ល្បែងស៊ីសង,lbengsaisang,saing,0,0.41666666666666663,0.5882352941176471,0.5833333333333334
+ហើយបានជា,haey ban,bay,0,0.25,0.5454545454545454,0.75
+ដណ្ដាំ,dandam,damndamndamndamndamndamndamndamndamndamndamndamnd,0,0.12244897959183676,0.2181818181818182,7.166666666666667
+ទ្រាំង,treang,tromromromromromromromromromromromromromromromrom,0,0.04081632653061229,0.07272727272727272,7.833333333333333
+កណ្ដៀរ,kandier,kakakakakakakakakakakakakakakakakakakakakakakakak,0,0.04081632653061229,0.07142857142857142,6.714285714285714
+រលើប,rleub,rl,0,0.4,0.5714285714285715,0.6
+កុងស៊ី,kongsai,sai,0,0.4285714285714286,0.6,0.5714285714285714
+ខសន្យា,kh saem,khay,0,0.4285714285714286,0.5454545454545454,0.5714285714285714
+ម៉ូតូឌុប,mautaudoub,mout,0,0.30000000000000004,0.5714285714285715,0.7
+កំពីកកំពក,karosmei kam pom pk,kampikampikampikampikampikampikampikampikampikamp,0,0.22448979591836737,0.32352941176470584,2.0
+ក្រចេ,saharodthaamerik,chechechechechechechechechechechechechechechechec,0,0.061224489795918324,0.0923076923076923,2.875
+គគ្រុក,kokrouk,kokokokokokokokokokokokokokokokokokokokokokokokok,0,0.10204081632653061,0.17857142857142858,6.285714285714286
+មជ្ឈការ,mochchhodthean,chhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh,0,0.08163265306122447,0.15873015873015872,3.2142857142857144
+ក្រឡេកមើល,kralek meul,kralekralekralekralekralekralekralekralekralekral,0,0.16326530612244894,0.26666666666666666,3.727272727272727
+យ័ន្ត,ynt,ny,0,0.33333333333333337,0.8,0.6666666666666666
+សារមន្ទីរ,saromontir,mearororororororororororororororororororororororo,0,0.10204081632653061,0.20338983050847456,4.4
+ខ្លាញ់,khlanh,khlanhlanhlanhlanhlanhlanhlanhlanhlanhlanhlanhlan,0,0.12244897959183676,0.2181818181818182,7.166666666666667
+ឃ្មាតខ្មី,khum ta sie ei,khmeatatatatatatatatatatatatatatatatatatatatatata,0,0.08163265306122447,0.19047619047619047,3.2142857142857144
+បណ្ដោះ,loh,baoh,0,0.5,0.5714285714285715,0.6666666666666666
+លីត្រ,litr,trotrotrotrotrotrotrotrotrotrotrotrotrotrotrotrot,0,0.04081632653061229,0.07547169811320753,11.75
+ឥន្ទ្រីយ៍,intri rin,inininininininininininininininininininininininini,0,0.10204081632653061,0.1724137931034483,4.888888888888889
+ហោព្រះ,haopreah,praoh,0,0.375,0.7692307692307693,0.625
+ចំហ,chamh,chamhamhamhamhamhamhamhamhamhamhamhamhamhamhamham,0,0.10204081632653061,0.1851851851851852,8.8
+លែងតែ,nowsal te,leng,0,0.11111111111111116,0.46153846153846156,0.8888888888888888
+ស៊ូស្លាប់,saousleab,sasasasasasasasasasasasasasasasasasasasasasasasas,0,0.08163265306122447,0.13793103448275862,5.0
+កាត់សក់,katsak,sak,0,0.5,0.6666666666666666,0.5
+ល្បាត,lbeat,batatatatatatatatatatatatatatatatatatatatatatatat,0,0.04081632653061229,0.1111111111111111,9.4
+គ្មានប្រយោជន៍,kmean brayoch,brounounounounounounounounounounounounounounounou,0,0.04081632653061229,0.12903225806451613,3.6153846153846154
+ជាន់ខ្ពស់,uttam,khn,0,0.0,0.0,1.0
+រយាង,rluk,rng,0,0.25,0.28571428571428575,0.75
+ភ្លេចឈ្មោះ,phlechachhmoh,chlechlechlechlechlechlechlechlechlechlechlechlec,0,0.18367346938775508,0.2903225806451613,3.076923076923077
+ពិស្តារ,pi sta,sa,0,0.33333333333333337,0.5,0.6666666666666666
+ជេស,chesa,sa,0,0.4,0.5714285714285715,0.6
+មត៌ក,mtrk,mr,0,0.5,0.6666666666666666,0.5
+ឈ្នានីស,chhneanisa,chneaneaneaneaneaneaneaneaneaneaneaneaneaneaneane,0,0.1428571428571429,0.23728813559322035,4.2
+បូក,bauk,b,0,0.25,0.4,0.75
+វៀងចន្ទន៍,viengochanto,chang,0,0.33333333333333337,0.5882352941176471,0.6666666666666666
+បាក់ចិត្ត,bakchett,bat,0,0.375,0.5454545454545454,0.625
+ស្រឡាប,sr la bab,sa,0,0.2222222222222222,0.3636363636363636,0.7777777777777778
+សក្ក,sakk k,k,0,0.16666666666666663,0.2857142857142857,0.8333333333333334
+ពេលប្រជុំ,brachoum,broumpoumpoumpoumpoumpoumpoumpoumpoumpoumpoumpoum,0,0.10204081632653061,0.17543859649122806,5.5
+ទក្សិណ,toksaen,san,0,0.4285714285714286,0.6,0.5714285714285714
+គោលជំហរ,rochnea chomhr,chomhomhomhomhomhomhomhomhomhomhomhomhomhomhomhom,0,0.12244897959183676,0.22222222222222224,3.0714285714285716
+កើតមានឡើង,yut,kaeung ng ng ng ng ng ng ng ng ng ng ng ng ng ng ,0,0.020408163265306145,0.03846153846153846,16.0
+ទះកំផ្លៀង,teahkamphlieng,phtieng,0,0.4285714285714286,0.6666666666666666,0.5714285714285714
+លាតសន្ធឹង,leatasanthung,thoeang,0,0.23076923076923073,0.6,0.7692307692307693
+ស៊ីម៉ងត៍,saimng,sai,0,0.5,0.6666666666666666,0.5
+បាត់ខ្លួន,batkhluon,khluon,0,0.6666666666666667,0.8,0.3333333333333333
+ទាស,teasa,sa,0,0.4,0.5714285714285715,0.6
+ច្រឹប,chroeb,ch,0,0.33333333333333337,0.5,0.6666666666666666
+ហ្គីតា,hkeitea,kei,0,0.4285714285714286,0.6,0.5714285714285714
+ស្រស់ស្រូប,srasasraub,srasrasrasrasrasrasrasrasrasrasrasrasrasrasrasras,0,0.16326530612244894,0.27118644067796605,4.1
+បព្វជ្ជាចារ្យ,bapvochit che ri,chchchchchchchchchchchchchchchchchchchchchchchchc,0,0.08163265306122447,0.12307692307692307,2.8125
+សិវៈ,sa sie,visa,0,0.16666666666666663,0.6,0.8333333333333334
+ពីសី,pi kamnaet,sei,0,0.09999999999999998,0.30769230769230765,0.9
+ពន្ធនាគារ,khay,koneaneaneaneaneaneaneaneaneaneaneaneaneaneaneane,0,0.04081632653061229,0.07547169811320753,11.75
+កំហិត,kamhet,kamhet,1,1.0,1.0,0.0
+បម្រាម,ubaseka,bam,0,0.2857142857142857,0.4,0.7142857142857143
+ទឹកនោម,tuknom,tuk,0,0.5,0.6666666666666666,0.5
+អំពើព្រៃផ្សៃ,ampeupreiphsaai,prei,0,0.2666666666666667,0.4210526315789474,0.7333333333333333
+វញ្ច,vonhch,chvochvochvochvochvochvochvochvochvochvochvochvoc,0,0.10204081632653061,0.18181818181818182,7.333333333333333
+ព្រឺព្រួច,prupruoch,pruochruochruochruochruochruochruochruochruochruo,0,0.16326530612244894,0.27586206896551724,4.555555555555555
+ប្រិច,brech,bra,0,0.4,0.5,0.6
+ការឃោសនាបោះឆ្នោត,karkhosanea by,khhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh,0,0.04081632653061229,0.06349206349206349,3.357142857142857
+ម្ចាស់ទឹកម្ចាស់ដី,mcheasahang tuk,sameameameameameameameameameameameameameameameame,0,0.10204081632653061,0.1875,2.933333333333333
+ថ្មបាយក្រៀម,thmabeayokriem,bam,0,0.2142857142857143,0.35294117647058826,0.7857142857142857
+ឋិតនៅ,tilomnow e tti,now,0,0.2142857142857143,0.35294117647058826,0.7857142857142857
+ទឹកថ្លា,tukathla,thloeathloeathloeathloeathloeathloeathloeathloeat,0,0.12244897959183676,0.21052631578947364,5.375
+ព្នៅ,pnow,pow,0,0.75,0.8571428571428571,0.25
+ឆ្មូល,chhmaul,chhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh,0,0.061224489795918324,0.10714285714285714,6.571428571428571
+ខិង,kheng,khing,0,0.8,0.8000000000000002,0.2
+ឥស្សរជន,issaarochn,isansansansansansansansansansansansansansansansan,0,0.12244897959183676,0.20338983050847456,4.3
+សូទ្រ,sautr,tourourourourourourourourourourourourourourourour,0,0.04081632653061229,0.1111111111111111,9.4
+ពានរង្វាន់,rongvean,proneaneaneaneaneaneaneaneaneaneaneaneaneaneanean,0,0.12244897959183676,0.21052631578947364,5.375
+ទៀតហើយ,chamrieng,tey,0,0.11111111111111116,0.16666666666666666,0.8888888888888888
+ការសំរេចចិត្ត,kar saamrechchett,samramramramramramramramramramramramramramramramr,0,0.12244897959183676,0.21212121212121207,2.5294117647058822
+ក្រមុំចាស់,kramoumchasa,samromromromromromromromromromromromromromromromr,0,0.08163265306122447,0.19672131147540983,3.75
+សៀវភៅសរសេរ,sievphowsarser,sawsawsawsawsawsawsawsawsawsawsawsawsawsawsawsaws,0,0.10204081632653061,0.15873015873015872,3.142857142857143
+ល្ខោន,lkhon,khlon,0,0.6,1.0,0.4
+អប,ab,b,0,0.5,0.6666666666666666,0.5
+ចៅអធិការ,chawathikear,arow,0,0.08333333333333337,0.375,0.9166666666666666
+ជជុះ,koh,ch,0,0.33333333333333337,0.4,0.6666666666666666
+សំរាម,saamream,sam,0,0.375,0.5454545454545454,0.625
+អឺរ៉ុប,eurob,beu,0,0.19999999999999996,0.7499999999999999,0.8
+រំខាន,romkhan,kham,0,0.4285714285714286,0.7272727272727273,0.5714285714285714
+ព្រួល,pruol,pruol,1,1.0,1.0,0.0
+ផ្លែ,phle baom,phlelelelelelelelelelelelelelelelelelelelelelelel,0,0.08163265306122447,0.13793103448275862,5.0
+ដើមពោធិ៍,daempothi៍,dthem,0,0.30000000000000004,0.6666666666666666,0.7
+បង្កាន់,bangkean,bang,0,0.5,0.6666666666666666,0.5
+មោហ៍,mo,mh,0,0.5,0.5,0.5
+ជាអំណោយ,cheaamnaoy,amnamnamnamnamnamnamnamnamnamnamnamnamnamnamnamna,0,0.10204081632653061,0.1694915254237288,4.4
+បានសុខ,ban sokh,khan,0,0.125,0.6666666666666666,0.875
+ស្កក,skak,k,0,0.25,0.4,0.75
+ខែក្រោយ,be trao y,khekhekhekhekhekhekhekhekhekhekhekhekhekhekhekhek,0,0.020408163265306145,0.034482758620689655,5.333333333333333
+ឯកស័ក,eksak,ek,0,0.4,0.5714285714285715,0.6
+តន់,tn,nt,0,0.0,1.0,1.0
+ឆ្នាំមុន,kalpimoun,chnoum,0,0.2222222222222222,0.5333333333333333,0.7777777777777778
+ចាង,chang,chang,1,1.0,1.0,0.0
+ប្រទីបជ្វាលា,bratib b chvealea,babababababababababababababababababababababababab,0,0.12244897959183676,0.18181818181818182,2.5294117647058822
+វាក់,veak,veak,1,1.0,1.0,0.0
+បង្អួច,bangauoch,ang,0,0.33333333333333337,0.5,0.6666666666666666
+គ្រើម,kreum,krom,0,0.6,0.6666666666666665,0.4
+ត្រាក់,trak,kratratratratratratratratratratratratratratratrat,0,0.061224489795918324,0.15094339622641506,11.5
+ទឹក,tuk,tuk,1,1.0,1.0,0.0
+ក្តាប់,ktab,bat,0,0.25,0.8571428571428571,0.75
+អសោច,asaoch,aochaochaochaochaochaochaochaochaochaochaochaocha,0,0.10204081632653061,0.18181818181818182,7.333333333333333
+ត្រណម,tranm,m,0,0.19999999999999996,0.33333333333333337,0.8
+ដើមរឿង,rueng daem,dameng,0,0.19999999999999996,0.7499999999999999,0.8
+ប្រើប្រាស់,braebreasa,brabrabrabrabrabrabrabrabrabrabrabrabrabrabrabrab,0,0.1428571428571429,0.23728813559322035,4.2
+បញ្ចេញ,banhchenh,banhenhenhenhenhenhenhenhenhenhenhenhenhenhenhenh,0,0.16326530612244894,0.27586206896551724,4.555555555555555
+យ៉ង,yng,y,0,0.33333333333333337,0.5,0.6666666666666666
+ន៏,anakdoeknoam,a,0,0.08333333333333337,0.15384615384615385,0.9166666666666666
+ពស់កេងកង,psa kengokng,k,0,0.08333333333333337,0.15384615384615385,0.9166666666666666
+ចិត្តខ្មៅ,chettakhmaw,chaw,0,0.36363636363636365,0.5333333333333333,0.6363636363636364
+ចៀប,chieb,ch,0,0.4,0.5714285714285715,0.6
+ទាហានជើងទឹក,teaheancheungtuk,tung,0,0.25,0.4,0.75
+ស៊ីលេង,saileng,saing,0,0.7142857142857143,0.8333333333333333,0.2857142857142857
+គ្រហែម,krohem,krohe,0,0.8333333333333334,0.9090909090909091,0.16666666666666666
+ធីតា,thitea,theatheatheatheatheatheatheatheatheatheatheatheat,0,0.10204081632653061,0.18181818181818182,7.333333333333333
+ជាច្រើន,lekh,chachachachachachachachachachachachachachachachac,0,0.020408163265306145,0.037735849056603765,12.0
+ម៉្យាង,myea ngeang,yeayeayeayeayeayeayeayeayeayeayeayeayeayeayeayeay,0,0.10204081632653061,0.16666666666666669,4.0
+បំបង់,bambng,bng,0,0.5,0.6666666666666666,0.5
+ប្រឈមមុខនឹង,vobbathmr kamnaet,broukhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh,0,0.04081632653061229,0.15151515151515152,2.764705882352941
+រយាយ,ryeay,y,0,0.19999999999999996,0.33333333333333337,0.8
+ឱរស,aorsa,aosaosaosaosaosaosaosaosaosaosaosaosaosaosaosaosa,0,0.08163265306122447,0.1481481481481481,9.0
+រយីក,pheakory thom,ri,0,0.07692307692307687,0.13333333333333336,0.9230769230769231
+មានបំណង,meanbamnng,mneamneamneamneamneamneamneamneamneamneamneamneam,0,0.16326530612244894,0.27118644067796605,4.1
+គយ,ky,y,0,0.5,0.6666666666666666,0.5
+នែ,chuoy,n,0,0.0,0.0,1.0
+សិស្សសាលា,khnhom sala,sasasasasasasasasasasasasasasasasasasasasasasasas,0,0.061224489795918324,0.1,4.181818181818182
+អាយុតិច,ayou tech,at,0,0.2222222222222222,0.3636363636363636,0.7777777777777778
+សាច់ការ,sachkar,sak,0,0.4285714285714286,0.6,0.5714285714285714
+ក្លែម,klem,k,0,0.25,0.4,0.75
+ចំបង,chambaeng,chambambambambambambambambambambambambambambambam,0,0.12244897959183676,0.20689655172413793,4.777777777777778
+បំបោរ,bambaw,baombaombaombaombaombaombaombaombaombaombaombaomb,0,0.10204081632653061,0.18181818181818182,7.333333333333333
+គរុសិស្ស,krousessa,sa,0,0.2222222222222222,0.3636363636363636,0.7777777777777778
+អាញ់,a nh,anhanhanhanhanhanhanhanhanhanhanhanhanhanhanhanha,0,0.061224489795918324,0.11320754716981131,11.5
+ការយល់ឃើញ,kar kheattouk,kheuy,0,0.3076923076923077,0.4444444444444444,0.6923076923076923
+ជរាពាធ,chreapeath,pea,0,0.30000000000000004,0.4615384615384615,0.7
+អច្ចេក,achchek,chachachachachachachachachachachachachachachachac,0,0.10204081632653061,0.17857142857142858,6.285714285714286
+ខត្ត,khatt,khtatatatatatatatatatatatatatatatatatatatatatatat,0,0.10204081632653061,0.1851851851851852,8.8
+អសកម្ម,asakamm,am,0,0.2857142857142857,0.4444444444444445,0.7142857142857143
+សហ័ស,sahakar,sasasasasasasasasasasasasasasasasasasasasasasasas,0,0.08163265306122447,0.14285714285714285,6.428571428571429
+ផ្សិង,phsaeng,pheng,0,0.7142857142857143,0.8333333333333333,0.2857142857142857
+គំលាត,koumleat,kom,0,0.375,0.5454545454545454,0.625
+ប្រឡែង,snam braleak,brang,0,0.25,0.47058823529411764,0.75
+បន្ទប់ទទួលភ្ញៀវ,bantob ttuolophnhiev,ttttttttttttttttttttttttttttttttttttttttttttttttt,0,0.061224489795918324,0.08695652173913043,2.3
+ភ្ញាក់ព្រើត,bravotte preut,pheapheapheapheapheapheapheapheapheapheapheapheap,0,0.08163265306122447,0.12698412698412698,3.2142857142857144
+មេគយ,meky,y,0,0.25,0.4,0.75
+ព្រំប្រទល់,krong bray,bromromromromromromromromromromromromromromromrom,0,0.061224489795918324,0.13559322033898302,4.6
+កុំអី,kom brab,kam,0,0.25,0.5454545454545454,0.75
+អនិរន្តរ៍,anitechn,arorororororororororororororororororororororororo,0,0.020408163265306145,0.03508771929824561,6.0
+រសាប់,rsab,sab,0,0.75,0.8571428571428571,0.25
+ស្រីស្រស់,srei srasa,srasrasrasrasrasrasrasrasrasrasrasrasrasrasrasras,0,0.1428571428571429,0.23728813559322035,4.2
+បាញ់ឆែវ,banhchev,chhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh,0,0.04081632653061229,0.10526315789473682,5.875
+ប្រកបរបរ,brakabarobr,brararararararararararararararararararararararara,0,0.1428571428571429,0.23333333333333328,3.8181818181818183
+ដិត,det,det,1,1.0,1.0,0.0
+ងើយ,ngeuy,yeuyeuyeuyeuyeuyeuyeuyeuyeuyeuyeuyeuyeuyeuyeuyeuy,0,0.061224489795918324,0.1111111111111111,9.2
+ពិបាកចិត្ត,pibeakchett,battttttttttttttttttttttttttttttttttttttttttttttt,0,0.04081632653061229,0.13333333333333333,4.2727272727272725
+ប៉ាយ,bay,bay,1,1.0,1.0,0.0
+ទិវា,thngaichhb samreak,vi,0,0.05555555555555558,0.09999999999999999,0.9444444444444444
+អរិយសច្ច,ar hva karpit,achachachachachachachachachachachachachachachacha,0,0.08163265306122447,0.12903225806451613,3.4615384615384617
+ថ្លៃថ្លា,thlaithlea,thlalalalalalalalalalalalalalalalalalalalalalalal,0,0.12244897959183676,0.20338983050847456,4.3
+អាក់អន់,akan,ak,0,0.5,0.6666666666666666,0.5
+កេស,kesa,sek,0,0.25,0.8571428571428571,0.75
+ថាទៀត,noh tiet,teateateateateateateateateateateateateateateateat,0,0.061224489795918324,0.10526315789473682,5.75
+មិនដឹងខ្លួន,mindoeng khluon,dong,0,0.2666666666666667,0.4210526315789474,0.7333333333333333
+ថ្លា,thla,thla,1,1.0,1.0,0.0
+ច្រើនអនេក,chraenoanek,anananananananananananananananananananananananana,0,0.08163265306122447,0.13333333333333333,4.090909090909091
+ប៉ែក,bek,bek,1,1.0,1.0,0.0
+ពូជសាសន៍,pouchsasa,sauchauchauchauchauchauchauchauchauchauchauchauch,0,0.10204081632653061,0.20689655172413793,4.888888888888889
+រង្វង់,rongvong,rong,0,0.5,0.6666666666666666,0.5
+ជំរាបសួរ,suostei,romromromromromromromromromromromromromromromromr,0,0.020408163265306145,0.03571428571428571,6.857142857142857
+ស្អែកនេះ,saek knea,ahehehehehehehehehehehehehehehehehehehehehehehehe,0,0.04081632653061229,0.10344827586206896,5.222222222222222
+ទីងមោង,tingmong,ting,0,0.5,0.6666666666666666,0.5
+អញ្ចេះ,anhchih,anh,0,0.4285714285714286,0.6,0.5714285714285714
+ការខ្ចី,karokhchei brak,khakhakhakhakhakhakhakhakhakhakhakhakhakhakhakhak,0,0.1428571428571429,0.21874999999999997,2.8
+កោរ,kaor,rok,0,0.25,0.8571428571428571,0.75
+សណ្តូក,sa ntau k,sautautautautautautautautautautautautautautautaut,0,0.10204081632653061,0.1724137931034483,4.888888888888889
+យៅ,yow,yow,1,1.0,1.0,0.0
+សង្ហារ,sanghear,sang,0,0.5,0.6666666666666666,0.5
+ជាប់មាត់,cheabmeat,meat,0,0.4444444444444444,0.6153846153846153,0.5555555555555556
+បូព៌,baupr,baubaubaubaubaubaubaubaubaubaubaubaubaubaubaubaub,0,0.061224489795918324,0.1111111111111111,9.2
+ត្បិតត្បៀត,rutatbet seripheap,bat,0,0.11111111111111116,0.2857142857142857,0.8888888888888888
+ហិមាល័យ,hem he,mheal,0,0.16666666666666663,0.5454545454545454,0.8333333333333334
+រោគាពាធ,rokeapeath,korororororororororororororororororororororororor,0,0.04081632653061229,0.10169491525423728,4.7
+មិនដឹងជា,mindoengcha,meang,0,0.2727272727272727,0.625,0.7272727272727273
+ច្របល់,chrabeach,ch,0,0.2222222222222222,0.3636363636363636,0.7777777777777778
+ស្លាកស្នាម,slakasnam,saneaneaneaneaneaneaneaneaneaneaneaneaneaneaneane,0,0.10204081632653061,0.1724137931034483,4.888888888888889
+ថ្លាន់,thlan,thn,0,0.6,0.7499999999999999,0.4
+វិការ,vikear,vikear,1,1.0,1.0,0.0
+រំលោក,romlom,rom,0,0.5,0.6666666666666666,0.5
+ចាប,chab,chachachachachachachachachachachachachachachachac,0,0.061224489795918324,0.11320754716981131,11.5
+បន្ទុក,be,bountountountountountountountountountountountount,0,0.020408163265306145,0.039215686274509796,24.0
+លួចចូល,luochchaul,chaululululululululululululululululululululululul,0,0.08163265306122447,0.23728813559322035,4.5
+ដល់តែម្ដង,dltemtong,dang,0,0.33333333333333337,0.46153846153846156,0.6666666666666666
+បើដូច្នេះ,bae koumrou,ch,0,0.0,0.0,1.0
+ហង,hng,hang,0,0.75,0.8571428571428571,0.3333333333333333
+រាំវង់,reavng,romromromromromromromromromromromromromromromromr,0,0.020408163265306145,0.03636363636363636,8.0
+បារាំងសែស,barangsesa,sambambambambambambambambambambambambambambambamb,0,0.08163265306122447,0.1694915254237288,4.5
+ទេវិ,te vi,vi,0,0.4,0.5714285714285715,0.6
+ឥស្សរិយ,iriyeabth,isa,0,0.2222222222222222,0.3333333333333333,0.7777777777777778
+បិទភ្លើង,betophleung,bang,0,0.2727272727272727,0.39999999999999997,0.7272727272727273
+ក្រួស,kruosa,sa,0,0.33333333333333337,0.5,0.6666666666666666
+ខេមរភាសា,khemorphasa,sar,0,0.09090909090909094,0.42857142857142855,0.9090909090909091
+ដងនោះ,dangnoh,dang,0,0.5714285714285714,0.7272727272727273,0.42857142857142855
+ធ្វើពិធី,thveupithi,veuthi,0,0.6,0.7499999999999999,0.4
+រហូតដល់,ka,daurourourourourourourourourourourourourourourour,0,0.020408163265306145,0.039215686274509796,24.0
+ព្រះទ័យ,preahhri,preah,0,0.625,0.7692307692307693,0.375
+ក្លោងទ្វារ,klaong,trong,0,0.5,0.5454545454545454,0.5
+ពេន,pechr n,pen,0,0.4285714285714286,0.6,0.5714285714285714
+អសនី,asani,ani,0,0.6,0.7499999999999999,0.4
+ដន្លង,danlong,dang,0,0.5714285714285714,0.7272727272727273,0.42857142857142855
+វី,vi,vi,1,1.0,1.0,0.0
+ក្រុត,krot,kroutroutroutroutroutroutroutroutroutroutroutrout,0,0.08163265306122447,0.15094339622641506,11.25
+សម្រិត,samrit,sam,0,0.5,0.6666666666666666,0.5
+ហេតុផល,hetophl,phophophophophophophophophophophophophophophophop,0,0.08163265306122447,0.14285714285714285,6.428571428571429
+ក្រាស់ក្រៃ,krasakrai,krakrakrakrakrakrakrakrakrakrakrakrakrakrakrakrak,0,0.1428571428571429,0.24137931034482757,4.666666666666667
+វិហារស្ថាន,be hsaa,vi thea,0,0.2857142857142857,0.5714285714285714,0.7142857142857143
+រូបសំណាក,roubsaamnak,samnamnamnamnamnamnamnamnamnamnamnamnamnamnamnamn,0,0.10204081632653061,0.2,4.0
+ហៅ,haw,haw,1,1.0,1.0,0.0
+រញង់,ronhng,rng,0,0.5,0.6666666666666666,0.5
+វិស្សកម្ម,vissaakamm,sam,0,0.30000000000000004,0.4615384615384615,0.7
+ស្លៀក,sliek,salielielielielielielielielielielielielielielieli,0,0.08163265306122447,0.1481481481481481,9.0
+ប្រាជ្ញប្រាយ,brachnhobreay,bray,0,0.3076923076923077,0.47058823529411764,0.6923076923076923
+មានប្រសាសន៍,e,san,0,0.0,0.0,3.0
+គុណស្រ័យ,kounasry,sa,0,0.125,0.4,0.875
+ហាត់ប្រាណ,sokhpheap satv,batatatatatatatatatatatatatatatatatatatatatatatat,0,0.061224489795918324,0.09523809523809523,3.2857142857142856
+ចាម,cham,cham,1,1.0,1.0,0.0
+អង្គុយតែ,angkouyte,ang,0,0.33333333333333337,0.5,0.6666666666666666
+ពលករ,polokr,rol,0,0.33333333333333337,0.6666666666666666,0.6666666666666666
+ឆែប,chab,chhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh,0,0.04081632653061229,0.07547169811320753,11.75
+ឆៅ,chaw,chaw,1,1.0,1.0,0.0
+មុខមាត់ស្រស់បស់,moukhmeat srasabsa,sasasasasasasasasasasasasasasasasasasasasasasasas,0,0.1428571428571429,0.208955223880597,2.3333333333333335
+ប្រជល់,brachab,chl,0,0.2857142857142857,0.4,0.7142857142857143
+ណឺ,neu,n,0,0.33333333333333337,0.5,0.6666666666666666
+បរិច្ចាគ,brichcheak,chachachachachachachachachachachachachachachachac,0,0.10204081632653061,0.1694915254237288,4.4
+អង់អាច,angach,ang,0,0.5,0.6666666666666666,0.5
+លំហាត់,lomhat,lhamhamhamhamhamhamhamhamhamhamhamhamhamhamhamham,0,0.08163265306122447,0.14545454545454545,7.5
+ធ្លក,thlok,thlok,1,1.0,1.0,0.0
+ធំធេង,thomtheng,thom,0,0.4444444444444444,0.6153846153846153,0.5555555555555556
+រងគ្រោះថ្នាក់,karbengchek,kroh,0,0.2727272727272727,0.39999999999999997,0.7272727272727273
+បាដា,bada,da,0,0.5,0.6666666666666666,0.5
+ឲ្យឈ្មោះ,vea y,moy,0,0.19999999999999996,0.25,0.8
+ចម្ងាយ,chamngeay,chay,0,0.4444444444444444,0.6153846153846153,0.5555555555555556
+ហៅអី,haw ke,aw,0,0.33333333333333337,0.5,0.6666666666666666
+លោកតា,loktea,lotaotaotaotaotaotaotaotaotaotaotaotaotaotaotaota,0,0.08163265306122447,0.14545454545454545,7.5
+ស្ន,sn,sn,1,1.0,1.0,0.0
+អធិក,athik,ak,0,0.4,0.5714285714285715,0.6
+ដឹងការណ៍,bandoeng,doearoearoearoearoearoearoearoearoearoearoearoear,0,0.061224489795918324,0.14035087719298245,5.75
+កទ័ព,ktp,t,0,0.33333333333333337,0.5,0.6666666666666666
+ទន្ទេង,now kber,teng,0,0.0,0.3333333333333333,1.0
+ដាក់ជា,dakchea,dak,0,0.4285714285714286,0.6,0.5714285714285714
+សំរាន្ត,saam rea k,samramramramramramramramramramramramramramramramr,0,0.12244897959183676,0.20338983050847456,4.3
+បង្កូក,bangkouk,kaukaukaukaukaukaukaukaukaukaukaukaukaukaukaukauk,0,0.08163265306122447,0.14035087719298245,5.625
+ឆ្អៅ,chhaaw,chaw,0,0.6666666666666667,0.8,0.3333333333333333
+នាយរង,neayorng,ng,0,0.25,0.4,0.75
+ក្មេងស្រី,bet,seng,0,0.25,0.28571428571428575,1.0
+ផ្ទៃក្នុង,phtaiknong,phngongongongongongongongongongongongongongongong,0,0.12244897959183676,0.20338983050847456,4.3
+ប៉ិនប្រសប់,ben ph lb,brabrabrabrabrabrabrabrabrabrabrabrabrabrabrabrab,0,0.04081632653061229,0.06896551724137931,5.222222222222222
+ការរុករក,pyeabeal leu phtaimoukh,rkrkrkrkrkrkrkrkrkrkrkrkrkrkrkrkrkrkrkrkrkrkrkrkr,0,0.020408163265306145,0.02777777777777778,2.0869565217391304
+វិច្ឆិកា,vichchheka,chea,0,0.4,0.5714285714285715,0.6
+ថេរានុត្ថេរៈ,the rea nou kar phtal choun,therororororororororororororororororororororororo,0,0.1428571428571429,0.18421052631578946,1.5555555555555556
+ចំណេះ,bat,ch,0,0.0,0.0,1.0
+ខ្វោកខ្វាក,khvaokakhvak,khvaokhvaokhvaokhvaokhvaokhvaokhvaokhvaokhvaokhva,0,0.24489795918367352,0.39344262295081966,3.0833333333333335
+ត្រេក,trek,krakrakrakrakrakrakrakrakrakrakrakrakrakrakrakrak,0,0.04081632653061229,0.07547169811320753,11.75
+ពេលដេក,pel keng,dlekekekekekekekekekekekekekekekekekekekekekekeke,0,0.061224489795918324,0.14035087719298245,5.75
+សេចក្ដីជូនដំណឹង,sechaktei choundamnoeng,doeng,0,0.21739130434782605,0.3571428571428571,0.782608695652174
+អនុម័ត,anoumt,an,0,0.33333333333333337,0.5,0.6666666666666666
+រេពល,rochnea blang,rlelelelelelelelelelelelelelelelelelelelelelelele,0,0.061224489795918324,0.0967741935483871,3.5384615384615383
+តែ,te,te,1,1.0,1.0,0.0
+ទំលាប់ខ្លួន,tom leab khluon,khlololololololololololololololololololololololol,0,0.08163265306122447,0.1875,3.0
+អយស្ម័យយាន,ayosmyyean,ay,0,0.19999999999999996,0.33333333333333337,0.8
+ងាយស្រួល,ngeay,say,0,0.4,0.5,0.6
+មូលមតិគ្នា,moulomte khosaknea,meaumeaumeaumeaumeaumeaumeaumeaumeaumeaumeaumeaum,0,0.1428571428571429,0.208955223880597,2.3333333333333335
+ល្វេង,lngong,veng,0,0.33333333333333337,0.4,0.6666666666666666
+ណាត់,nat,t,0,0.33333333333333337,0.5,0.6666666666666666
+ថ្លែងសុន្ទរកថា,sechaktei thleng sontoroktha,thng,0,0.1428571428571429,0.25,0.8571428571428571
+ត្រឹង,troeng,troeng,1,1.0,1.0,0.0
+ផ្ចាល,phchal,pha,0,0.5,0.6666666666666666,0.5
+ប៉ោល,baol,l,0,0.25,0.4,0.75
+ចាញ់,mil,chanhanhanhanhanhanhanhanhanhanhanhanhanhanhanhan,0,0.0,0.0,16.333333333333332
+ភ័ន្ត,krueng sanghea rum,phn,0,0.05555555555555558,0.1904761904761905,0.9444444444444444
+ស្រករ,srakr,srararararararararararararararararararararararara,0,0.08163265306122447,0.1481481481481481,9.0
+ម៉ាគី,mea ha,mea,0,0.5,0.6666666666666666,0.5
+ពិរុទ្ធ,piroutth,thouthouthouthouthouthouthouthouthouthouthouthout,0,0.10204081632653061,0.17543859649122806,5.5
+ឈើខ្លឹម,chheukhloem,chhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh,0,0.08163265306122447,0.13333333333333333,4.090909090909091
+ពុទ្ធវចនៈ,poutthovochn,th,0,0.16666666666666663,0.2857142857142857,0.8333333333333334
+រត់រក,rt,rt,1,1.0,1.0,0.0
+កំណប់,kamnb,b,0,0.19999999999999996,0.33333333333333337,0.8
+ប្រសិទ្ធិនាម,brasetthineam,bratheatheatheatheatheatheatheatheatheatheatheath,0,0.18367346938775508,0.2903225806451613,3.076923076923077
+ទ្រលោម,troung lom,trolololololololololololololololololololololololo,0,0.10204081632653061,0.1694915254237288,4.4
+ឃ្លះ,khleah,kh,0,0.33333333333333337,0.5,0.6666666666666666
+អាឆ្កែ,achhke,chhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh,0,0.04081632653061229,0.1090909090909091,7.833333333333333
+ភ្នំដូនពេញ,phneasa romel penh,phn,0,0.16666666666666663,0.2857142857142857,0.8333333333333334
+ក្រាបសំពះ,krabsaampeah,bamprampramprampramprampramprampramprampramprampr,0,0.1428571428571429,0.2622950819672131,3.5
+ស្ថានការណ៍,sthankar,ka,0,0.25,0.4,0.75
+សូង,saung,saung,1,1.0,1.0,0.0
+ជួបពិភាក្សា,chuob hva sa,bapheapheapheapheapheapheapheapheapheapheapheaphe,0,0.08163265306122447,0.16393442622950824,3.75
+មានអាសន្ន,mean asann,an,0,0.19999999999999996,0.33333333333333337,0.8
+សូន្យឈឹង,saunyochhung,chng,0,0.33333333333333337,0.5,0.6666666666666666
+បន្លាស់,banlom,san,0,0.33333333333333337,0.4444444444444444,0.6666666666666666
+ធៀបគ្នា,phtoyoknea,kieaneaneaneaneaneaneaneaneaneaneaneaneaneaneanea,0,0.061224489795918324,0.13559322033898302,4.6
+យុទ្ធការ,youtthochn,thouthouthouthouthouthouthouthouthouthouthouthout,0,0.1428571428571429,0.23728813559322035,4.2
+ណាមួយ,yeangnakadaoy,muoy,0,0.15384615384615385,0.23529411764705882,0.8461538461538461
+គ្រឿងទូរស័ព្ទ,kruengtoursapt,trueng,0,0.3571428571428571,0.6,0.6428571428571429
+វារៈ,vear,v,0,0.25,0.4,0.75
+អបគមន៍,abaarsatr,an,0,0.11111111111111116,0.1818181818181818,0.8888888888888888
+វចនៈ,chn chea te,v,0,0.0,0.0,1.0
+សមុដ្ឋាន,samoudthean,sanounounounounounounounounounounounounounounouno,0,0.10204081632653061,0.16666666666666669,4.0
+ច្រម,chram,chram,1,1.0,1.0,0.0
+លាគ្នា,leaknea,kneaneaneaneaneaneaneaneaneaneaneaneaneaneaneanea,0,0.10204081632653061,0.21428571428571427,6.285714285714286
+ប្រញ៉ាប់,bre mea,babababababababababababababababababababababababab,0,0.04081632653061229,0.07142857142857142,6.714285714285714
+ខាងណា,khangna,khang,0,0.7142857142857143,0.8333333333333333,0.2857142857142857
+សៀវភៅរឿង,sievphowrueng,phow,0,0.3076923076923077,0.47058823529411764,0.6923076923076923
+ក្រពឹត,khchat,k,0,0.16666666666666663,0.2857142857142857,0.8333333333333334
+ពារ,ai,pea,0,0.0,0.4,1.5
+រុករ,vea y ry,rorororororororororororororororororororororororor,0,0.020408163265306145,0.03508771929824561,6.0
+ត្រួស,truosa,sa,0,0.33333333333333337,0.5,0.6666666666666666
+នឿយព្រួយ,nueyopruoy,pruey,0,0.4,0.6666666666666666,0.6
+រត់លឿន,damnaerkar loutleasa,ruen,0,0.15000000000000002,0.33333333333333337,0.85
+ព្រះជាម្ចាស់,minban,meach,0,0.16666666666666663,0.3636363636363636,0.8333333333333334
+ឆ្លូង,chhlaung,chloung,0,0.75,0.7999999999999999,0.25
+អស់អំណាច,asalok,aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,0,0.04081632653061229,0.07272727272727272,7.833333333333333
+អ្នកថ្លៃ,anakathlai,ai,0,0.19999999999999996,0.33333333333333337,0.8
+ដឹងផង,doengophng,phdong,0,0.30000000000000004,0.7499999999999999,0.7
+សង្សារ,sangsaear,sang,0,0.4444444444444444,0.6153846153846153,0.5555555555555556
+រាជទេពី,reach te a,pea,0,0.19999999999999996,0.30769230769230765,0.8
+ទេព,tep,te,0,0.6666666666666667,0.8,0.3333333333333333
+ប្រដាប់ប្រដា,bradeab bradea kmeng,brabrabrabrabrabrabrabrabrabrabrabrabrabrabrabrab,0,0.18367346938775508,0.2608695652173913,2.0
+ខ្វាត់,khvat,khvat,1,1.0,1.0,0.0
+របបចាស់,robabchasa,b,0,0.09999999999999998,0.18181818181818182,0.9
+ខ្ទី,khtei,khti,0,0.8,0.888888888888889,0.2
+ប្រិយភាព,breyphap,pheapheapheapheapheapheapheapheapheapheapheapheap,0,0.10204081632653061,0.17543859649122806,5.5
+តូច,tauch,chauchauchauchauchauchauchauchauchauchauchauchauc,0,0.08163265306122447,0.1481481481481481,9.0
+បន្សុត,b nsaou t,sanout,0,0.4444444444444444,0.8,0.5555555555555556
+ស្លត,slat,salalalalalalalalalalalalalalalalalalalalalalalal,0,0.061224489795918324,0.11320754716981131,11.5
+រ៉ី,rei,ri,0,0.6666666666666667,0.8,0.3333333333333333
+របៀង,rbieng,rieng,0,0.8333333333333334,0.9090909090909091,0.16666666666666666
+មជ្ឈិម,mochchhim,chm,0,0.33333333333333337,0.5,0.6666666666666666
+ប្លូច,blau thr,chaulouloulouloulouloulouloulouloulouloulouloulou,0,0.04081632653061229,0.14035087719298245,5.875
+កល,kl,l,0,0.5,0.6666666666666666,0.5
+ប្រកៀក,brakek,k,0,0.16666666666666663,0.2857142857142857,0.8333333333333334
+ឪឡឹក,auloek,auk,0,0.5,0.6666666666666666,0.5
+មនុស្សជា,mnoussachea,sa,0,0.18181818181818177,0.3076923076923077,0.8181818181818182
+គ្រែ,kre,kre,1,1.0,1.0,0.0
+យកនយោបាយ,yokanyobeay,yoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoy,0,0.10204081632653061,0.16666666666666669,4.0
+យន្តហោះកង្ហារ,yontohaoh kanghear,kanghnghnghnghnghnghnghnghnghnghnghnghnghnghnghng,0,0.12244897959183676,0.23880597014925373,2.388888888888889
+ពំនឹង,pomnung,png,0,0.4285714285714286,0.6,0.5714285714285714
+មុខស្រពោន,moukhasrapon,saoukhoukhoukhoukhoukhoukhoukhoukhoukhoukhoukhouk,0,0.10204081632653061,0.22950819672131142,3.6666666666666665
+កញ្ចក់ទូរទស្សន៍,kanhchok ekrang tourotossaa,sanhanhanhanhanhanhanhanhanhanhanhanhanhanhanhanh,0,0.16326530612244894,0.23684210526315788,1.5185185185185186
+សិប្បិយការ,sebbeykar kar,briy,0,0.15384615384615385,0.3529411764705882,0.8461538461538461
+លើសលប់,ch ri k lokkhan,saleuleuleuleuleuleuleuleuleuleuleuleuleuleuleule,0,0.020408163265306145,0.0625,3.2
+ស្យា,sya,say,0,0.33333333333333337,1.0,0.6666666666666666
+រាល់តែ,realte,realealealealealealealealealealealealealealealeal,0,0.10204081632653061,0.18181818181818182,7.333333333333333
+ភ្ជិត,phchit,phit,0,0.6666666666666667,0.8,0.3333333333333333
+សូភី,sauphi,sei,0,0.33333333333333337,0.4444444444444444,0.6666666666666666
+ណយ,ny,y,0,0.5,0.6666666666666666,0.5
+គិតក្នុងចិត្ត,kit knongchett,ktttttttttttttttttttttttttttttttttttttttttttttttt,0,0.08163265306122447,0.12698412698412698,3.2142857142857144
+ឲ្យគង់,vea kng,aoy,0,0.1428571428571429,0.2,0.8571428571428571
+សូត្រ,sautr,sautrautrautrautrautrautrautrautrautrautrautrautr,0,0.10204081632653061,0.1851851851851852,8.8
+មូរ,mour,rm,0,0.0,0.6666666666666666,1.0
+ពុទ្ធមន្ត,poutthosaeasanea,thouthouthouthouthouthouthouthouthouthouthouthout,0,0.12244897959183676,0.1846153846153846,2.6875
+ដេក,dek,dek,1,1.0,1.0,0.0
+បញ្ញាញាណ,banhnheanhean,banhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhn,0,0.18367346938775508,0.2903225806451613,3.076923076923077
+មគធៈ,mokth,th,0,0.4,0.5714285714285715,0.6
+ធ្លុញ,thleay,thouthouthouthouthouthouthouthouthouthouthouthout,0,0.04081632653061229,0.07272727272727272,7.833333333333333
+ស្ត្រា,st rea,sra,0,0.5,0.6666666666666666,0.5
+ក្បាក់,kbueng,k,0,0.16666666666666663,0.2857142857142857,0.8333333333333334
+មកបន្ទាប់ពី,mk lk,banti,0,0.0,0.0,1.0
+មាសា,measaea,sa,0,0.2857142857142857,0.4444444444444445,0.7142857142857143
+បិទផ្សាយ,photkamnt,pheay,0,0.33333333333333337,0.42857142857142855,0.6666666666666666
+ខកខាន,khe you,khakhakhakhakhakhakhakhakhakhakhakhakhakhakhakhak,0,0.04081632653061229,0.07142857142857142,6.714285714285714
+និយមន័យ,niyomny,y,0,0.1428571428571429,0.25,0.8571428571428571
+អប្បយស,abbabarmea ysa,ay,0,0.1428571428571429,0.25,0.8571428571428571
+ទ្រព្យធន,tropyothn,pronthonthonthonthonthonthonthonthonthonthonthont,0,0.12244897959183676,0.27586206896551724,4.777777777777778
+ច្រវាត់,chravat,chratratratratratratratratratratratratratratratra,0,0.12244897959183676,0.21428571428571427,6.142857142857143
+មហាយក្ស,mhayoksa,say,0,0.25,0.5454545454545454,0.75
+ប៉ប្រិម,bbrem,brambrambrambrambrambrambrambrambrambrambrambramb,0,0.08163265306122447,0.1481481481481481,9.0
+ដឺ,di,deu,0,0.33333333333333337,0.4,1.0
+អស់លោកអ្នក,asalokaanak,aokaokaokaokaokaokaokaokaokaokaokaokaokaokaokaoka,0,0.16326530612244894,0.26666666666666666,3.727272727272727
+គ្រហឹម,krohoem,m,0,0.1428571428571429,0.25,0.8571428571428571
+ឋិតថេរ,titeang koumrou,thethethethethethethethethethethethethethethethet,0,0.061224489795918324,0.09375,3.066666666666667
+មោះហ្មង,moh heung,mohmohmohmohmohmohmohmohmohmohmohmohmohmohmohmohm,0,0.08163265306122447,0.13793103448275862,5.0
+ធ្យាន,thyea nean,y,0,0.09999999999999998,0.18181818181818182,0.9
+គ្រោះថ្នាក់,krohthnak,kroh,0,0.4444444444444444,0.6153846153846153,0.5555555555555556
+កណ្ដោល,kandaol,kaolololololololololololololololololololololololo,0,0.08163265306122447,0.14285714285714285,6.428571428571429
+អវិជ្ជមាន,avichchman,an,0,0.19999999999999996,0.33333333333333337,0.8
+ខោក្នុង,khaoknong,khng,0,0.4444444444444444,0.6153846153846153,0.5555555555555556
+សុវណ្ណភូមិ,sovonnaphoumi,sauvouvouvouvouvouvouvouvouvouvouvouvouvouvouvouv,0,0.12244897959183676,0.2258064516129032,3.3076923076923075
+អន្សង,a ni ngng,ang,0,0.33333333333333337,0.5,0.6666666666666666
+ផ្លោង,phlaong,phlong,0,0.8571428571428572,0.923076923076923,0.14285714285714285
+សណ្ដាន់,sandan,san,0,0.5,0.6666666666666666,0.5
+អណ្ដើក,andaek,aeukaeukaeukaeukaeukaeukaeukaeukaeukaeukaeukaeuka,0,0.08163265306122447,0.14545454545454545,7.5
+ជាយព្រៃ,chea y prei,preay,0,0.2727272727272727,0.625,0.7272727272727273
+ត្បែង,tbeng,bang,0,0.6,0.6666666666666665,0.4
+បញ្ឆុក,banhchhouk,banhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh,0,0.12244897959183676,0.20338983050847456,4.3
+ទុកចោល,toukchaol,tolololololololololololololololololololololololol,0,0.08163265306122447,0.13793103448275862,5.0
+ឆើយ,chaw,chhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh,0,0.04081632653061229,0.07547169811320753,11.75
+អញ្ចឹង,anhchung,chang,0,0.5,0.7692307692307693,0.5
+ម៉ែត្រការ៉េ,metrakeare,rearearearearearearearearearearearearearearearear,0,0.1428571428571429,0.23728813559322035,4.2
+រណែល,rnel,rol,0,0.5,0.5714285714285715,0.5
+កូនកាត់,kaunkat,kaun,0,0.5714285714285714,0.7272727272727273,0.42857142857142855
+សមាជិកា,karnei angkokear,sa,0,0.0625,0.1111111111111111,0.9375
+មានឱកាស,be,aokaokaokaokaokaokaokaokaokaokaokaokaokaokaokaoka,0,0.0,0.0,24.5
+រាន់,rean,rean,1,1.0,1.0,0.0
+បញ្ច,banhchrasa,banh,0,0.4,0.5714285714285715,0.6
+គ្នី,kni bi,kni,0,0.5,0.6666666666666666,0.5
+យ៉ាងហោចក៏,baohbngchaol,ka da da da da da da da da da da da da da da da d,0,0.04081632653061229,0.06557377049180327,3.9166666666666665
+តាំងទី,ti ti,teateateateateateateateateateateateateateateateat,0,0.04081632653061229,0.07407407407407406,9.4
+ឮគេថា,tha puokke tha,ly,0,0.0,0.0,1.0
+ឡើងអ្នកតា,laeng skei n,ang,0,0.25,0.4,0.75
+កាលពីឆ្នាំទៅ,lok hveu r,chhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh,0,0.020408163265306145,0.033898305084745756,4.8
+ប្រហារ,brahearchivit,rarararararararararararararararararararararararar,0,0.08163265306122447,0.12903225806451613,3.4615384615384617
+អា៎,a’,a’,1,1.0,1.0,0.0
+កំណាយ,kamnay,kamnamnamnamnamnamnamnamnamnamnamnamnamnamnamnamn,0,0.10204081632653061,0.18181818181818182,7.333333333333333
+អត់ច្បាប់,atchbab,ababababababababababababababababababababababababa,0,0.08163265306122447,0.14285714285714285,6.428571428571429
+សំរាត,saamreak,samr,0,0.5,0.6666666666666666,0.5
+លោកបង,lokabng,baong,0,0.4285714285714286,0.8333333333333333,0.5714285714285714
+ផ្ទក់,phtak,pht,0,0.6,0.7499999999999999,0.4
+ប្រតិទិន,bratetin,britetetetetetetetetetetetetetetetetetetetetetete,0,0.10204081632653061,0.21052631578947364,5.5
+ប្រញិប,branhib,branh,0,0.7142857142857143,0.8333333333333333,0.2857142857142857
+មេលំ,m lngom,m,0,0.1428571428571429,0.25,0.8571428571428571
+ដៃអាវ,daiav,ai,0,0.4,0.5714285714285715,0.6
+ពហុកីឡាដ្ឋាន,phokeiladthan,kan,0,0.23076923076923073,0.375,0.7692307692307693
+គី,ki,ki,1,1.0,1.0,0.0
+បួង,buong,buong,1,1.0,1.0,0.0
+តតាត់,ttat,t,0,0.25,0.4,0.75
+ផ្សឹង,phsaoeng,phsa,0,0.5,0.6666666666666666,0.5
+ពងទឹក,pongtuk,tuk,0,0.4285714285714286,0.6,0.5714285714285714
+លលប,lolb,lblblblblblblblblblblblblblblblblblblblblblblblbl,0,0.061224489795918324,0.11320754716981131,11.5
+ស៊ាន,saan,san,0,0.75,0.8571428571428571,0.25
+យោក្ប័ត្រ,yie kesa,braotraotraotraotraotraotraotraotraotraotraotraot,0,0.020408163265306145,0.03508771929824561,6.0
+ផ្កាប់ផ្ងារ,phkabphngar,phkang,0,0.5454545454545454,0.7058823529411764,0.45454545454545453
+ប្រជានិករ,brachanou reastr,brearearearearearearearearearearearearearearearea,0,0.16326530612244894,0.24615384615384614,2.5625
+បរា,brea,r,0,0.25,0.4,0.75
+រត្នត្រៃ,rotn trai,trai,0,0.4444444444444444,0.6153846153846153,0.5555555555555556
+ក្បួនតម្រា,lomnoam koumrou a,baneaneaneaneaneaneaneaneaneaneaneaneaneaneaneane,0,0.061224489795918324,0.09090909090909091,2.7058823529411766
+វត្តិ,veasanea,vit,0,0.125,0.18181818181818182,0.875
+តាមទម្លាប់,tamorbieb,teateateateateateateateateateateateateateateateat,0,0.061224489795918324,0.10344827586206896,5.111111111111111
+បុព្វេ,bopve,bou,0,0.4,0.5,0.6
+វិបាក,vitou,vikea,0,0.4,0.4000000000000001,0.6
+ចាំតែ,chate,cham,0,0.6,0.6666666666666665,0.4
+ជាតិដី,dei cheate,deateateateateateateateateateateateateateateateat,0,0.12244897959183676,0.20338983050847456,4.3
+និយោជិត,niyochik chitkheang,yoteniyoteniyoteniyoteniyoteniyoteniyoteniyoteniy,0,0.18367346938775508,0.2647058823529412,2.1052631578947367
+មិនខាន,min yea,mean,0,0.2857142857142857,0.7272727272727273,0.7142857142857143
+បារ៉ាស់,bareasa,sasasasasasasasasasasasasasasasasasasasasasasasas,0,0.08163265306122447,0.14285714285714285,6.428571428571429
+ក៏បាន,ka,a,0,0.5,0.6666666666666666,0.5
+ព្រហ្មជាតិ,prohmcheate,m,0,0.09090909090909094,0.16666666666666669,0.9090909090909091
+ពិពិត,pi pit,pitepitepitepitepitepitepitepitepitepitepitepitep,0,0.10204081632653061,0.18181818181818182,7.333333333333333
+ក្រពុលមុខ,saam b ko lmou kh,khoukhoukhoukhoukhoukhoukhoukhoukhoukhoukhoukhouk,0,0.12244897959183676,0.18181818181818182,2.5294117647058822
+ខ្លែង,khleng,khleng,1,1.0,1.0,0.0
+បាក់សាច់,baksach,sab,0,0.2857142857142857,0.6,0.7142857142857143
+ជាបឋម,kahve,bam,0,0.19999999999999996,0.25,0.8
+ម៉ាន,mea nean,mean,0,0.5,0.6666666666666666,0.5
+បររទេះ,barortih,reh,0,0.25,0.36363636363636365,0.75
+ព្យោមា,pyomea,poy,0,0.33333333333333337,0.6666666666666666,0.6666666666666666
+អសារ,asar,ar,0,0.5,0.6666666666666666,0.5
+កម្មបថ,kammobth,bam,0,0.25,0.5454545454545454,0.75
+ម៉ោងជាង,maong now,chong,0,0.33333333333333337,0.42857142857142855,0.6666666666666666
+អស្មិ,a sme t,a,0,0.1428571428571429,0.25,0.8571428571428571
+ដឹងឮ,doeng,ly,0,0.0,0.0,1.0
+ការពង្រីក,baohbngchaol you,krearearearearearearearearearearearearearearearea,0,0.04081632653061229,0.061538461538461535,2.9375
+បរិស្ថានវិទ្យា,bristhean vityea,bra thea thea thea thea thea thea thea thea thea ,0,0.20408163265306123,0.3076923076923077,2.4375
+បណ្ដេញ,khchaw,banh,0,0.16666666666666663,0.4,0.8333333333333334
+ដើមដំបូង,daemkamnaet,dam,0,0.2727272727272727,0.42857142857142855,0.7272727272727273
+បុថុជ្ជន,bothochchon,chouchouchouchouchouchouchouchouchouchouchouchouc,0,0.16326530612244894,0.26666666666666666,3.727272727272727
+មានព្រះអង្គ,meanopreahangk,ang,0,0.2142857142857143,0.35294117647058826,0.7857142857142857
+ប្រមោក,bramath,braok,0,0.4285714285714286,0.5,0.5714285714285714
+សម្ភារៈនិយម,akar niym,momomomomomomomomomomomomomomomomomomomomomomomom,0,0.020408163265306145,0.034482758620689655,5.333333333333333
+សម្លាប់,pimoun,sameameameameameameameameameameameameameameameame,0,0.020408163265306145,0.03636363636363636,8.0
+ព្រះរាជបញ្ជា,preahreach banhchea,breahchchchchchchchchchchchchchchchchchchchchchch,0,0.18367346938775508,0.29411764705882354,2.1052631578947367
+អៀម,am,am,1,1.0,1.0,0.0
+បងប្រុស,bangobaaun,brobrobrobrobrobrobrobrobrobrobrobrobrobrobrobrob,0,0.061224489795918324,0.10169491525423728,4.6
+ដំណើរពាក្យ,damnaerpaky,peamnamnamnamnamnamnamnamnamnamnamnamnamnamnamnam,0,0.10204081632653061,0.23333333333333328,4.0
+វិញ្ញាណ,vinhnhean,vinhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhn,0,0.1428571428571429,0.24137931034482757,4.666666666666667
+ល្អឯក,laek,lakakakakakakakakakakakakakakakakakakakakakakakak,0,0.061224489795918324,0.11320754716981131,11.5
+ភ័ព្វ,phpv,phphphphphphphphphphphphphphphphphphphphphphphphp,0,0.061224489795918324,0.11320754716981131,11.5
+ហេងស៊យ,hengsay,saing,0,0.1428571428571429,0.6666666666666666,0.8571428571428571
+អាចយ,ach,ay,0,0.33333333333333337,0.4,0.6666666666666666
+ព្យគ្ឃរាជ,pyokkhoreach,khy,0,0.16666666666666663,0.4,0.8333333333333334
+បទកាកគតិ,batkakakte,kteakteakteakteakteakteakteakteakteakteakteakteak,0,0.18367346938775508,0.30508474576271183,4.0
+ហេតុនេះ,bdeseth,h,0,0.1428571428571429,0.25,0.8571428571428571
+ចំអិនអាហារ,chamenaahar,amhamhamhamhamhamhamhamhamhamhamhamhamhamhamhamha,0,0.1428571428571429,0.23333333333333328,3.8181818181818183
+ម៉ាស៊ីន,measain,sai,0,0.4285714285714286,0.6,0.5714285714285714
+នៅពេលដែល,nowpel del,dlelelelelelelelelelelelelelelelelelelelelelelele,0,0.08163265306122447,0.1694915254237288,4.5
+ពើបប្រទះ,peub bramat,bah,0,0.18181818181818177,0.28571428571428575,0.8181818181818182
+ត្រាទុក,tratouk,troutroutroutroutroutroutroutroutroutroutroutrout,0,0.10204081632653061,0.17857142857142858,6.285714285714286
+ការប្រពន្ធ,braponth,brararararararararararararararararararararararara,0,0.061224489795918324,0.10526315789473682,5.75
+ខាត់,khat,khat,1,1.0,1.0,0.0
+ទ្រាប់អង្គុយ,treabangkouy,ang,0,0.25,0.4,0.75
+បញ្ចុះបញ្ចូល,banhchouhbanhchoul,banhchchchchchchchchchchchchchchchchchchchchchchc,0,0.20408163265306123,0.2985074626865672,2.1666666666666665
+អគ្គមហាសេនា,akkiphy se sena,a,0,0.06666666666666665,0.125,0.9333333333333333
+ត្រាប់,trab,bratratratratratratratratratratratratratratratrat,0,0.061224489795918324,0.15094339622641506,11.5
+ក្រីក្រ,kreikr,krakrakrakrakrakrakrakrakrakrakrakrakrakrakrakrak,0,0.08163265306122447,0.14545454545454545,7.5
+កូឡា,kaula,kaukaukaukaukaukaukaukaukaukaukaukaukaukaukaukauk,0,0.08163265306122447,0.1481481481481481,9.0
+គន,kn,kn,1,1.0,1.0,0.0
+សាលាស្រុក,salasrok,sasasasasasasasasasasasasasasasasasasasasasasasas,0,0.08163265306122447,0.14035087719298245,5.625
+ផួយ,phau you,phuoy,0,0.5,0.7692307692307693,0.5
+អ្នកត្រួតពិនិត្យ,anakatruot pinity,anitttttttttttttttttttttttttttttttttttttttttttttt,0,0.10204081632653061,0.18181818181818182,2.588235294117647
+មុត,mout,mout,1,1.0,1.0,0.0
+កម្ពុជ,bech,pouk,0,0.0,0.0,1.0
+ក្រសោប,krasaob,saok,0,0.4285714285714286,0.7272727272727273,0.5714285714285714
+អៃ,aiy,ai,0,0.6666666666666667,0.8,0.3333333333333333
+ងងឹតងងល់,ngngutangongl,ng,0,0.15384615384615385,0.2666666666666667,0.8461538461538461
+វរ្ម័ន,vormn,von,0,0.6,0.7499999999999999,0.4
+អនុរដ្ឋលេខាធិការ,anourodth lekheathikear,arodthearodthearodthearodthearodthearodthearodthe,0,0.326530612244898,0.4444444444444445,1.434782608695652
+តាំងនៅ,tang bat,ng,0,0.25,0.4,0.75
+ទៅទល់នឹង,kar rik realdal,tow,0,0.0,0.0,1.0
+មេទោ,meto,temememememememememememememememememememememememem,0,0.04081632653061229,0.11320754716981131,11.75
+កំលា,kam lea,leam,0,0.2857142857142857,0.7272727272727273,0.7142857142857143
+សន្មតិ,sanmote,samit,0,0.5714285714285714,0.6666666666666666,0.42857142857142855
+សព្វសារពើ,sechaktei preangochbab,prea,0,0.18181818181818177,0.3076923076923077,0.8181818181818182
+យោន,yon,n,0,0.33333333333333337,0.5,0.6666666666666666
+ប៊ីយ៉ា,biyea,bai,0,0.19999999999999996,0.7499999999999999,0.8
+ប៉ូលិសក្រុង,bangobaaun krong,saung,0,0.25,0.38095238095238093,0.75
+លុបលាង,loubleang,lolololololololololololololololololololololololol,0,0.061224489795918324,0.10344827586206896,5.111111111111111
+ថ្វាយ,atthmot,thy,0,0.2857142857142857,0.4,0.7142857142857143
+ចម្រុះ,pnr,ch,0,0.0,0.0,1.0
+យកជ័យ,yokchy,y,0,0.16666666666666663,0.2857142857142857,0.8333333333333334
+ស្គាល់ចិត្ត,skal,sattttttttttttttttttttttttttttttttttttttttttttttt,0,0.020408163265306145,0.07547169811320753,12.0
+តបនឹង,chhlaeynung,bang,0,0.2727272727272727,0.39999999999999997,0.7272727272727273
+សមាជជាតិ,bratesacheate,meacheacheacheacheacheacheacheacheacheacheacheach,0,0.16326530612244894,0.25806451612903225,3.1538461538461537
+ដកថយ,dakathy,day,0,0.4285714285714286,0.6,0.5714285714285714
+សាងផ្នួស,sangophnuosa,sang,0,0.33333333333333337,0.5,0.6666666666666666
+តំរៀប,tam rieb,riet,0,0.375,0.6666666666666666,0.625
+ឆ្លុះបញ្ចាំង,trekatraaeal,chanhanhanhanhanhanhanhanhanhanhanhanhanhanhanhan,0,0.08163265306122447,0.13114754098360654,3.75
+វាសរ,veasar,sar,0,0.5,0.6666666666666666,0.5
+ក្ទម្ព,ktamp,pram,0,0.4,0.6666666666666665,0.6
+រពុះ,rpouh,pouh,0,0.8,0.888888888888889,0.2
+អុញន៏,aphsaok,anhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnh,0,0.04081632653061229,0.07142857142857142,6.714285714285714
+សង្វៀន,sangvien,sang,0,0.5,0.6666666666666666,0.5
+ដកទង,dakatng,dng,0,0.4285714285714286,0.6,0.5714285714285714
+ជំនន់,chomnn,chn,0,0.5,0.6666666666666666,0.5
+សុន្ទរ៍ទាន,karosamrouhsamruol,tountountountountountountountountountountountount,0,0.10204081632653061,0.1492537313432836,2.4444444444444446
+រំឭក,romlyk,k,0,0.16666666666666663,0.2857142857142857,0.8333333333333334
+បៀតបៀន,bietbien,biebiebiebiebiebiebiebiebiebiebiebiebiebiebiebieb,0,0.12244897959183676,0.21052631578947364,5.375
+ស្រូល,sraul,sroulouloulouloulouloulouloulouloulouloulouloulou,0,0.08163265306122447,0.1481481481481481,9.0
+កេរមរតក,kerti៍ r rotk,r,0,0.07692307692307687,0.14285714285714288,0.9230769230769231
+ច្រណែន,chranen,chan,0,0.5714285714285714,0.7272727272727273,0.42857142857142855
+កំណ,kamnapy,kamnamnamnamnamnamnamnamnamnamnamnamnamnamnamnamn,0,0.10204081632653061,0.17857142857142858,6.285714285714286
+លាំ,loam,leam,0,0.75,0.75,0.25
+រាក់ជ្រៅ,reakchrow,chraw,0,0.4444444444444444,0.7142857142857143,0.5555555555555556
+អាចម៍ផ្កាយ,achphkay,akakakakakakakakakakakakakakakakakakakakakakakaka,0,0.061224489795918324,0.10526315789473682,5.75
+គ្រឿងភ្លេង,kruengophleng,phleng,0,0.46153846153846156,0.631578947368421,0.5384615384615384
+មនោរម្យ,mnoromy,moyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoy,0,0.08163265306122447,0.14285714285714285,6.428571428571429
+ចំរៀក,chamriek,cham,0,0.5,0.6666666666666666,0.5
+ពស់វែក,psavek,veasasasasasasasasasasasasasasasasasasasasasasasa,0,0.04081632653061229,0.14545454545454545,7.833333333333333
+អន់ខ្សោយ,an nan,aoy,0,0.16666666666666663,0.2222222222222222,0.8333333333333334
+ឧបមា,ubay mea,ubam,0,0.5,0.6666666666666666,0.5
+ដើមទុន,daemtoun,daeun,0,0.625,0.7692307692307693,0.375
+ឆែល,chel,chl,0,0.75,0.8571428571428571,0.25
+ឧបករណ៍,ubakar,ubar,0,0.6666666666666667,0.8,0.3333333333333333
+ក្រោមអំណាច,kraom cheng,am,0,0.18181818181818177,0.3076923076923077,0.8181818181818182
+ប្រកាន់បក្សពួក,denh damri,bakakakakakakakakakakakakakakakakakakakakakakakak,0,0.020408163265306145,0.033898305084745756,4.8
+ទីង,ting,ting,1,1.0,1.0,0.0
+ក្នុងមណ្ឌល,knong mondal,mong,0,0.25,0.5,0.75
+បោកបក់,baokabk,b,0,0.1428571428571429,0.25,0.8571428571428571
+សំរក់,saam r k,samromromromromromromromromromromromromromromromr,0,0.08163265306122447,0.14035087719298245,5.625
+ឧបសគ្គ,meay,uba,0,0.25,0.28571428571428575,0.75
+ធ្វើពុត,thveupout,veuthveuthveuthveuthveuthveuthveuthveuthveuthveut,0,0.1428571428571429,0.24137931034482757,4.666666666666667
+ឆា,karnachaul,chhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh,0,0.020408163265306145,0.06779661016949151,4.8
+ប្រជាសាស្ត្រ,brachacheate,srasrasrasrasrasrasrasrasrasrasrasrasrasrasrasras,0,0.08163265306122447,0.13114754098360654,3.75
+ម្ហា,atthabt,hamhamhamhamhamhamhamhamhamhamhamhamhamhamhamhamh,0,0.061224489795918324,0.10714285714285714,6.571428571428571
+វិឡា,vilea,vilea,1,1.0,1.0,0.0
+ថ្នាំងថ្នាក់,thnang chek,thnananananananananananananananananananananananan,0,0.10204081632653061,0.16666666666666669,4.0
+ឋិតិ,thete e,thithithithithithithithithithithithithithithithit,0,0.061224489795918324,0.10714285714285714,6.571428571428571
+រត់ចោលស្រុក,rtchaolosrok,rolololololololololololololololololololololololol,0,0.10204081632653061,0.16393442622950824,3.6666666666666665
+ច្រុង,chrong,chroung,0,0.8571428571428572,0.923076923076923,0.16666666666666666
+ច្រងាង,chr ngea ngeang,chrang,0,0.4,0.5714285714285715,0.6
+ប្រី,brei,brei,1,1.0,1.0,0.0
+គំ,koum rb,kom,0,0.4285714285714286,0.6,0.5714285714285714
+កាត់ចេញ,katchenh,keanheanheanheanheanheanheanheanheanheanheanheanh,0,0.12244897959183676,0.21052631578947364,5.375
+ម៉ោច,maoch,chaochaochaochaochaochaochaochaochaochaochaochaoc,0,0.08163265306122447,0.1481481481481481,9.0
+សក្យមុនី,sakyamouni,samouyouyouyouyouyouyouyouyouyouyouyouyouyouyouyo,0,0.10204081632653061,0.20338983050847456,4.4
+អំពាវ,kolbamnng,am,0,0.2222222222222222,0.3636363636363636,0.7777777777777778
+ព្រហូត,prohaut,prout,0,0.7142857142857143,0.8333333333333333,0.2857142857142857
+ពិសាល,pisaeal,sa,0,0.2857142857142857,0.4444444444444445,0.7142857142857143
+ដំបូក,dambauk,dam,0,0.4285714285714286,0.6,0.5714285714285714
+រាជោវាទ,reachoveat,veaoreaoreaoreaoreaoreaoreaoreaoreaoreaoreaoreaor,0,0.12244897959183676,0.23728813559322035,4.3
+មែកឈើ,mekchheu,chhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh,0,0.04081632653061229,0.10526315789473682,5.875
+អារាម,areab,ar,0,0.4,0.5714285714285715,0.6
+លាច,leach,chal,0,0.19999999999999996,0.888888888888889,0.8
+លានជាង,lean lean,cheang,0,0.2222222222222222,0.4,0.7777777777777778
+របះ,rbah,rbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrbr,0,0.04081632653061229,0.07547169811320753,11.75
+ខ្មាញ់,khmaochasatv,khmanhmanhmanhmanhmanhmanhmanhmanhmanhmanhmanhman,0,0.1428571428571429,0.22950819672131142,3.5
+ផ្អូម,phaaum,aum,0,0.5,0.6666666666666666,0.5
+ការទាក់ទងគ្នា,tomneaktomnng,kang,0,0.23076923076923073,0.47058823529411764,0.7692307692307693
+រតនត្រ័យ,rotanotry,rotrotrotrotrotrotrotrotrotrotrotrotrotrotrotrotr,0,0.12244897959183676,0.20689655172413793,4.777777777777778
+ខ្សែក្រវាត់,khsaekravat,khveakhveakhveakhveakhveakhveakhveakhveakhveakhve,0,0.16326530612244894,0.26666666666666666,3.727272727272727
+ការរចនា,tesachar,r,0,0.125,0.2222222222222222,0.875
+ដម្លូង,d mlou ng,dauloulouloulouloulouloulouloulouloulouloulouloul,0,0.08163265306122447,0.13793103448275862,5.0
+តវៀង,tvieng,vong,0,0.5,0.6,0.5
+ធ្វើជា,thveuchea mcheasaphteah,theutheutheutheutheutheutheutheutheutheutheutheut,0,0.24489795918367352,0.3333333333333333,1.608695652173913
+ទិដ្ឋាការ,tidtheakar,theatheatheatheatheatheatheatheatheatheatheatheat,0,0.12244897959183676,0.20338983050847456,4.3
+ខំរៀន,kh damri,kham,0,0.5,0.6666666666666666,0.5
+សំរាយ,saam reay,samromromromromromromromromromromromromromromromr,0,0.08163265306122447,0.13793103448275862,5.0
+ភ័ក,phk,ph,0,0.6666666666666667,0.8,0.3333333333333333
+រតនវត្ថុ,rotanovottho,t,0,0.08333333333333337,0.15384615384615385,0.9166666666666666
+គ្រលួច,kroluoch,ch,0,0.25,0.4,0.75
+ខ្ជោក,khchaok,khokhokhokhokhokhokhokhokhokhokhokhokhokhokhokhok,0,0.10204081632653061,0.17857142857142858,6.285714285714286
+ពោន,pon,pon,1,1.0,1.0,0.0
+ល្អដាច់គេ,laodeachke,ak,0,0.19999999999999996,0.33333333333333337,0.8
+ស៊យ,say,say,1,1.0,1.0,0.0
+រលាប,rleab,rl,0,0.4,0.5714285714285715,0.6
+រអៀសខ្លួន,riesakhluon,an,0,0.18181818181818177,0.3076923076923077,0.8181818181818182
+ស្ថិរភាព,brakchamnenh,pheapheapheapheapheapheapheapheapheapheapheapheap,0,0.10204081632653061,0.16393442622950824,3.6666666666666665
+មេទ័ព,metp,mpeampeampeampeampeampeampeampeampeampeampeampeam,0,0.061224489795918324,0.11320754716981131,11.5
+ស្រៈ,sr,sa,0,0.5,0.5,0.5
+មានកម្លាំង,mean kamleang,m,0,0.07692307692307687,0.14285714285714288,0.9230769230769231
+បង្អែបង្អង់,bangaeb ngkh,anganganganganganganganganganganganganganganganga,0,0.12244897959183676,0.19672131147540983,3.5833333333333335
+គាំង,keang,kom,0,0.19999999999999996,0.25,0.8
+ជាល,cheal,chl,0,0.6,0.7499999999999999,0.4
+ហាក់ដូចជា,chab,chachachachachachachachachachachachachachachachac,0,0.061224489795918324,0.11320754716981131,11.5
+ឆេញ,chenh,chenhenhenhenhenhenhenhenhenhenhenhenhenhenhenhen,0,0.10204081632653061,0.1851851851851852,8.8
+ប្រុងប្រយ័ត្ន,cheamuoyoknea,brangrangrangrangrangrangrangrangrangrangrangrang,0,0.061224489795918324,0.0967741935483871,3.5384615384615383
+សុភនិច្ឆ័យ,sokte abrom,sanichnichnichnichnichnichnichnichnichnichnichnic,0,0.020408163265306145,0.06666666666666667,4.363636363636363
+ស្ថាបនា,atethechn,ba,0,0.0,0.1818181818181818,1.0
+កាត់ខោអាវ,katkhaoav,aokhaokhaokhaokhaokhaokhaokhaokhaokhaokhaokhaokha,0,0.1428571428571429,0.24137931034482757,4.666666666666667
+ខ្ទង់,khtang,khtang,1,1.0,1.0,0.0
+បុក,bok,bouk,0,0.75,0.8571428571428571,0.3333333333333333
+ឈ្លើង,chhleung,chleung,0,0.875,0.9333333333333333,0.125
+ចាត់វិធានការ,theaneareabrng,vithathathathathathathathathathathathathathathath,0,0.10204081632653061,0.15873015873015872,3.142857142857143
+ស្វាយព្រៃ,svayoprei,pray,0,0.2222222222222222,0.6153846153846153,0.7777777777777778
+ច្របូក,chrabauk,brauchauchauchauchauchauchauchauchauchauchauchauc,0,0.10204081632653061,0.2456140350877193,5.5
+និស្សារណកម្ម,nissay n kamm,samoneamoneamoneamoneamoneamoneamoneamoneamoneamo,0,0.12244897959183676,0.2258064516129032,3.3076923076923075
+សិង្ហបូរី,tear kb,baung,0,0.1428571428571429,0.3333333333333333,0.8571428571428571
+ឥរាវ័ត,ireavt,it phea phea phea phea phea phea phea phea phea p,0,0.061224489795918324,0.14545454545454545,7.666666666666667
+ថាតាម,thatam,thathathathathathathathathathathathathathathathat,0,0.10204081632653061,0.18181818181818182,7.333333333333333
+មាសសុទ្ធ,measa sotth,sathosathosathosathosathosathosathosathosathosath,0,0.16326530612244894,0.26666666666666666,3.727272727272727
+ទ្រេត,tret,tretretretretretretretretretretretretretretretret,0,0.08163265306122447,0.15094339622641506,11.25
+ជម្រើស,chomreusa,saeusaeusaeusaeusaeusaeusaeusaeusaeusaeusaeusaeus,0,0.08163265306122447,0.13793103448275862,5.0
+ក្លាហាន,khao,l,0,0.0,0.0,1.0
+លោជា,lochea,chl,0,0.33333333333333337,0.6666666666666666,0.6666666666666666
+ក្បាច់,kbach,chak,0,0.19999999999999996,0.888888888888889,0.8
+ម្ជុល,mchoul,choulouloulouloulouloulouloulouloulouloulouloulou,0,0.08163265306122447,0.18181818181818182,7.5
+ឃ្លៀង,khlieng,khlieng,1,1.0,1.0,0.0
+ប្លាស្ទិក,bla ste kek,sa,0,0.09090909090909094,0.3076923076923077,0.9090909090909091
+និមិត្ត,nimittaroub,mitetetetetetetetetetetetetetetetetetetetetetetet,0,0.061224489795918324,0.13333333333333333,4.181818181818182
+ខ្នាច,khnach,khan,0,0.5,0.8,0.5
+វ៉ាស៊ីនតោន,venta khaoav,saon,0,0.16666666666666663,0.375,0.8333333333333334
+ស្រមូម,sramoum,sam,0,0.4285714285714286,0.6,0.5714285714285714
+សេ,se,se,1,1.0,1.0,0.0
+អាជិ,pea ne chchi,a,0,0.08333333333333337,0.15384615384615385,0.9166666666666666
+ភិក្ខុនី,phikkhoni,khikhikhikhikhikhikhikhikhikhikhikhikhikhikhikhik,0,0.12244897959183676,0.20689655172413793,4.777777777777778
+រាជហឫទ័យ,reach,ry hy hy hy hy hy hy hy hy hy hy hy hy hy hy hy h,0,0.04081632653061229,0.07407407407407406,9.4
+ខ្ញាល់,khnhal,khlanhlanhlanhlanhlanhlanhlanhlanhlanhlanhlanhlan,0,0.12244897959183676,0.2181818181818182,7.166666666666667
+បំពាន់,bampean,b,0,0.1428571428571429,0.25,0.8571428571428571
+ហ្អេះ,haeh,ah,0,0.5,0.6666666666666666,0.5
+មគ្គុទ្ទេសក៍,mokkouttesa,touktouktouktouktouktouktouktouktouktouktouktoukt,0,0.1428571428571429,0.23333333333333328,3.8181818181818183
+អម្បាលម៉ាន,ambealmean,an,0,0.19999999999999996,0.33333333333333337,0.8
+ជំទាវ,vy vea,tom,0,0.0,0.0,1.0
+ព្រាងទុក,he dth,kang,0,0.0,0.0,1.0
+រួតរឹត,ruotrut,ruot,0,0.5714285714285714,0.7272727272727273,0.42857142857142855
+ខ្លី,khlei,khli,0,0.8,0.888888888888889,0.2
+ភក្សា,phoktei,sak,0,0.1428571428571429,0.2,0.8571428571428571
+ផ្សំសាច់,phsaamsach,saaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,0,0.061224489795918324,0.13559322033898302,4.6
+សួរមើល,suormeul,samuomuomuomuomuomuomuomuomuomuomuomuomuomuomuomu,0,0.10204081632653061,0.17543859649122806,5.5
+យោគយល់,yoki t,yoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoy,0,0.04081632653061229,0.07272727272727272,7.833333333333333
+សព្ទ,peaky,sa,0,0.19999999999999996,0.28571428571428575,0.8
+សង្គាយនា,sangkeaynea,kng,0,0.18181818181818177,0.42857142857142855,0.8181818181818182
+បិទមុខ,betmoukh,boukhoukhoukhoukhoukhoukhoukhoukhoukhoukhoukhoukh,0,0.10204081632653061,0.17543859649122806,5.5
+ស្ទាប,strib,ba,0,0.0,0.28571428571428575,1.0
+កន្ធាត់,kantheat,thnthnthnthnthnthnthnthnthnthnthnthnthnthnthnthnt,0,0.08163265306122447,0.14035087719298245,5.625
+យីន,yin,y,0,0.33333333333333337,0.5,0.6666666666666666
+អ្ហ,aw,ahahahahahahahahahahahahahahahahahahahahahahahaha,0,0.020408163265306145,0.039215686274509796,24.0
+ដាប់,dab,dab,1,1.0,1.0,0.0
+បានដៃ,bandai,bai,0,0.5,0.6666666666666666,0.5
+ម្រាក់,mreak,krameameameameameameameameameameameameameameameam,0,0.061224489795918324,0.1851851851851852,9.2
+ប្រសិនបើ,.,braen,0,0.0,0.0,5.0
+ច្រើនលើស,chraenleusa,chaeuleuleuleuleuleuleuleuleuleuleuleuleuleuleule,0,0.12244897959183676,0.23333333333333328,3.909090909090909
+ថាំ,tham,tham,1,1.0,1.0,0.0
+និបាត,nibeat,ban,0,0.33333333333333337,0.6666666666666666,0.6666666666666666
+ចម្កួត,chamkear,chamuot,0,0.5,0.5333333333333333,0.5
+អតិផរណា,atepharna,ar,0,0.2222222222222222,0.3636363636363636,0.7777777777777778
+សត្វល្អិត,satvalait,at,0,0.2222222222222222,0.3636363636363636,0.7777777777777778
+យូរយារ,youryear,ry,0,0.25,0.4,0.75
+ត្រឹមត្រូវ,troemotrauv,trotrotrotrotrotrotrotrotrotrotrotrotrotrotrotrot,0,0.12244897959183676,0.2,3.909090909090909
+បុគ្គលិកលក្ខណៈ,bokkolik lokkhan,kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk,0,0.10204081632653061,0.15384615384615385,2.75
+យាចក,yeachk,chay,0,0.16666666666666663,0.8,0.8333333333333334
+មរណៈ,morn,r,0,0.25,0.4,0.75
+ហាណូយ,hanauy,haunaunaunaunaunaunaunaunaunaunaunaunaunaunaunaun,0,0.10204081632653061,0.18181818181818182,7.333333333333333
+ធូររលុង,thourorloung,rourourourourourourourourourourourourourourourour,0,0.1428571428571429,0.22950819672131142,3.5
+ទ្រទូង,troung toung,toung,0,0.41666666666666663,0.5882352941176471,0.5833333333333334
+ព្យុហយាត្រា,pyouhyeatra,py,0,0.18181818181818177,0.3076923076923077,0.8181818181818182
+ច្នោះ,chnaoh,chnohnohnohnohnohnohnohnohnohnohnohnohnohnohnohno,0,0.10204081632653061,0.18181818181818182,7.333333333333333
+វិហារកាល,be l kal,vikeal,0,0.25,0.5714285714285715,0.75
+អតីតប្រធាន,ateit kruosaear,athathathathathathathathathathathathathathathatha,0,0.10204081632653061,0.15625,2.933333333333333
+កម្មវាចា,kammoveachea,cham,0,0.16666666666666663,0.5,0.8333333333333334
+ស្ដីបន្ទោស,bantouk kamleang saamat,santosantosantosantosantosantosantosantosantosant,0,0.24489795918367352,0.3333333333333333,1.608695652173913
+មុនដំបូង,moun bopv,m,0,0.11111111111111116,0.19999999999999998,0.8888888888888888
+កម្ដៅ,lan bangobaaun,kdaw,0,0.0714285714285714,0.11111111111111112,0.9285714285714286
+ដីកាចាប់ខ្លួន,deika chabkhluon,khakhakhakhakhakhakhakhakhakhakhakhakhakhakhakhak,0,0.12244897959183676,0.1846153846153846,2.6875
+លោះខ្ញុំ,loh hva,kh,0,0.1428571428571429,0.22222222222222224,0.8571428571428571
+មានតែ,e,meaneaneaneaneaneaneaneaneaneaneaneaneaneaneanean,0,0.020408163265306145,0.039999999999999994,48.0
+បូស,bausa,saub,0,0.4,0.888888888888889,0.6
+ពិតហើយ,pithaey,pitey,0,0.7142857142857143,0.8333333333333333,0.2857142857142857
+តួរង,tuo rng,ruong,0,0.5714285714285714,0.8333333333333333,0.42857142857142855
+លើកយកមកនិយាយ,leukayokamokniyay,ykykykykykykykykykykykykykykykykykykykykykykykyky,0,0.12244897959183676,0.18181818181818182,2.5294117647058822
+កងកម្លាំង,bet,kangkangkangkangkangkangkangkangkangkangkangkangk,0,0.0,0.0,16.333333333333332
+ម៉ាញ់,meanh,meanhmeanhmeanhmeanhmeanhmeanhmeanhmeanhmeanhmean,0,0.10204081632653061,0.1851851851851852,8.8
+បោះគោល,baohkol,baoh,0,0.5714285714285714,0.7272727272727273,0.42857142857142855
+ទទួលចុះចាញ់,ttuol yk chohchanh,tuoh,0,0.2222222222222222,0.3636363636363636,0.7777777777777778
+រដ្ឋបាល,rodthabal,brodthal,0,0.6666666666666667,0.9411764705882353,0.3333333333333333
+ឪកាស,auloek,auk,0,0.5,0.6666666666666666,0.5
+មិនរាប់,minreab,mean,0,0.4285714285714286,0.7272727272727273,0.5714285714285714
+ប្រកែ,brake,brak,0,0.8,0.888888888888889,0.2
+ស្ទុះភ្លែត,stohphlet,teateateateateateateateateateateateateateateateat,0,0.061224489795918324,0.10344827586206896,5.111111111111111
+សាយ,say,say,1,1.0,1.0,0.0
+ស្រាល់,sr la l,sral,0,0.5714285714285714,0.7272727272727273,0.42857142857142855
+ងាវ,ngeav,veang,0,0.19999999999999996,1.0,0.8
+ក្រាក់,krak,krakrakrakrakrakrakrakrakrakrakrakrakrakrakrakrak,0,0.08163265306122447,0.15094339622641506,11.25
+ច្រងេងច្រងាង,chrangengochrangang,chrang,0,0.3157894736842105,0.4799999999999999,0.6842105263157895
+សំរូប,saamroub,sam,0,0.375,0.5454545454545454,0.625
+សាស្ត្រចារ្យ,vityea sa sr t cha,srasrasrasrasrasrasrasrasrasrasrasrasrasrasrasras,0,0.12244897959183676,0.17910447761194032,2.388888888888889
+គាល់,koul la,k,0,0.1428571428571429,0.25,0.8571428571428571
+ខ្មែរដើម,pheasaeakhmer daem,daemememememememememememememememememememememememe,0,0.12244897959183676,0.23880597014925373,2.388888888888889
+ដកដង្ហើមធំ,dakadangheumthom,damhamhamhamhamhamhamhamhamhamhamhamhamhamhamhamh,0,0.16326530612244894,0.24615384615384614,2.5625
+មុខមន្ត្រី,moukh,moukhmoukhmoukhmoukhmoukhmoukhmoukhmoukhmoukhmouk,0,0.10204081632653061,0.1851851851851852,8.8
+ប៉ប៉ោច,bbaoch,baochbaochbaochbaochbaochbaochbaochbaochbaochbaoc,0,0.12244897959183676,0.2181818181818182,7.166666666666667
+ស្គាំងស្គម,skangoskam,sam,0,0.30000000000000004,0.4615384615384615,0.7
+មានឈ្មោះ,saamnuor,mohhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh,0,0.0,0.07017543859649122,6.125
+ល្វែង,lveng,veng,0,0.8,0.888888888888889,0.2
+ភួងមាលា,phuongmealea,muong,0,0.33333333333333337,0.5882352941176471,0.6666666666666666
+មហានទី,m,mhean,0,0.19999999999999996,0.33333333333333337,4.0
+ផុងខ្លួន,phong nosa,phluong,0,0.30000000000000004,0.588235294117647,0.7
+ដំរៀប,dam rieb,r,0,0.125,0.2222222222222222,0.875
+បំពាក់,khaoav,b,0,0.0,0.0,1.0
+ដោល,daol,dl,0,0.5,0.6666666666666666,0.5
+វិរាគ,vireak,vir,0,0.5,0.6666666666666666,0.5
+បណ្ដៅ,law,baw,0,0.6666666666666667,0.6666666666666666,0.3333333333333333
+វិលត្រឡប់,vil trabek,lalalalalalalalalalalalalalalalalalalalalalalalal,0,0.04081632653061229,0.06779661016949151,4.7
+បែបបទ,saamnom bebabt,b,0,0.0714285714285714,0.13333333333333333,0.9285714285714286
+ស្នាក់ការ,kar leukastuoy,kakakakakakakakakakakakakakakakakakakakakakakakak,0,0.08163265306122447,0.12698412698412698,3.2142857142857144
+អីចឹង,ei  v,chang,0,0.0,0.0,1.0
+គង្វាល,kongveal,veang,0,0.25,0.7692307692307693,0.75
+មួយចំណែកទៀត,kamnaen sedthakechch,tetetetetetetetetetetetetetetetetetetetetetetetet,0,0.08163265306122447,0.11594202898550723,2.25
+ល្អូក,laouk,aulaulaulaulaulaulaulaulaulaulaulaulaulaulaulaula,0,0.061224489795918324,0.1111111111111111,9.2
+ពន្លៃ,ponlei,prai,0,0.33333333333333337,0.4,0.6666666666666666
+សាមន្តរដ្ឋ,sa mont rodthabal,santhanthanthanthanthanthanthanthanthanthanthanth,0,0.16326530612244894,0.24242424242424243,2.411764705882353
+រហើប,rhek,rhaeub,0,0.5,0.6,0.75
+រូបសម្បត្តិ,roub samrosa,bautrautrautrautrautrautrautrautrautrautrautrautr,0,0.10204081632653061,0.19672131147540983,3.6666666666666665
+អាស័យ,asaaphasa,asasasasasasasasasasasasasasasasasasasasasasasasa,0,0.1428571428571429,0.24137931034482757,4.666666666666667
+កត្តិក,kattek,kt,0,0.33333333333333337,0.5,0.6666666666666666
+ម្សៅស៊ុប,msaowsaoub,saw,0,0.30000000000000004,0.4615384615384615,0.7
+ស្លាប,slab,salalalalalalalalalalalalalalalalalalalalalalalal,0,0.061224489795918324,0.11320754716981131,11.5
+លង់លក់,lnglk,lng,0,0.6,0.7499999999999999,0.4
+សាឡាង,salang,sang,0,0.6666666666666667,0.8,0.3333333333333333
+បង្ហើរ,bangheur,braeung,0,0.25,0.9333333333333333,0.75
+កញ្ឆក់,kanhchhok,k,0,0.11111111111111116,0.19999999999999998,0.8888888888888888
+រូបវន្តបុគ្គល,roubavont bokkolik,bouvouvouvouvouvouvouvouvouvouvouvouvouvouvouvouv,0,0.12244897959183676,0.208955223880597,2.388888888888889
+បវរ,bavr,r,0,0.25,0.4,0.75
+ឆឹង,choeng,chung,0,0.6666666666666667,0.7272727272727272,0.3333333333333333
+មានផ្ទៃ,phlitaphl,meai,0,0.11111111111111116,0.30769230769230765,0.8888888888888888
+រទេះ,rtih,teh,0,0.5,0.5714285714285715,0.5
+គេជាច្រើន,puokke sai,chechechechechechechechechechechechechechechechec,0,0.020408163265306145,0.033898305084745756,4.8
+ខ្វង់,khvang,khvang,1,1.0,1.0,0.0
+ឧកញ៉ា,uknhea,uk,0,0.33333333333333337,0.5,0.6666666666666666
+ដាក់ឈ្មោះ,dakchhmoh ban,daohhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh,0,0.10204081632653061,0.1935483870967742,3.3846153846153846
+ក្រុមចំរុះ,krom chamrouh,kroumroumroumroumroumroumroumroumroumroumroumroum,0,0.16326530612244894,0.25806451612903225,3.1538461538461537
+សាធារណរដ្ឋ,satharonarodth,rodtharodtharodtharodtharodtharodtharodtharodthar,0,0.24489795918367352,0.38095238095238093,2.642857142857143
+អត់បាយ,atbay,at,0,0.4,0.5714285714285715,0.6
+វាយជួង,veaychuong,veay,0,0.4,0.5714285714285715,0.6
+ផលិតផល,phlitaphl,phl,0,0.33333333333333337,0.5,0.6666666666666666
+ទឹកក្រូច,tukakrauch,k,0,0.09999999999999998,0.18181818181818182,0.9
+នឹកអាល័យ,nuk aly,al,0,0.2857142857142857,0.4444444444444445,0.7142857142857143
+ធម៌ព្រះពុទ្ធ,preah preahpoutth,proth,0,0.2941176470588235,0.45454545454545453,0.7058823529411765
+សេចក្តីពេញចិត្ត,sechaktei penhchett,sechechechechechechechechechechechechechechechech,0,0.20408163265306123,0.29411764705882354,2.0526315789473686
+ភាពគ្រោតគ្រាត,pheap krueng krueng,krotrotrotrotrotrotrotrotrotrotrotrotrotrotrotrot,0,0.04081632653061229,0.08823529411764705,2.473684210526316
+ពិសុទ្ធ,pisedth,sa,0,0.1428571428571429,0.22222222222222224,0.8571428571428571
+ហ្មឺន,he mit,m,0,0.16666666666666663,0.2857142857142857,0.8333333333333334
+ល្មើយ,tanha,meuy,0,0.0,0.0,1.0
+ពីងពង់,pingopng,ping,0,0.5,0.6666666666666666,0.5
+ស្លោ,slau v,slolololololololololololololololololololololololo,0,0.04081632653061229,0.07272727272727272,7.833333333333333
+ក្រេម,krem,krekrekrekrekrekrekrekrekrekrekrekrekrekrekrekrek,0,0.061224489795918324,0.11320754716981131,11.5
+ហោរា,haora,rhao,0,0.4,0.888888888888889,0.6
+ការសងសឹក,tesachar ng soek,saroearoearoearoearoearoearoearoearoearoearoearoe,0,0.12244897959183676,0.2153846153846154,2.6875
+គុំគួន,koumkuon,kouououououououououououououououououououououououou,0,0.10204081632653061,0.17543859649122806,5.5
+វិធីការ,vithi,vikearikearikearikearikearikearikearikearikearike,0,0.061224489795918324,0.1111111111111111,9.2
+ល្អិត,lait,alalalalalalalalalalalalalalalalalalalalalalalala,0,0.04081632653061229,0.07547169811320753,11.75
+ងា,riebcham,ng,0,0.0,0.0,1.0
+ថ្លើម,thlaem,thla,0,0.6666666666666667,0.8,0.3333333333333333
+លត់ដំ,ltdam,dam,0,0.6,0.7499999999999999,0.4
+ទិសស្លោក,tisaslaok,saosaosaosaosaosaosaosaosaosaosaosaosaosaosaosaos,0,0.10204081632653061,0.1724137931034483,4.888888888888889
+ច្រម៉ក់,chram k,ch,0,0.2857142857142857,0.4444444444444445,0.7142857142857143
+ពិរុណ,pi roh,roun,0,0.16666666666666663,0.4,0.8333333333333334
+ចិត្តស្រាល,chettasral,satratratratratratratratratratratratratratratratr,0,0.10204081632653061,0.20338983050847456,4.4
+អ៊ូអរ,aouar,au,0,0.4,0.5714285714285715,0.6
+ទទួលរង,brikkhear,tuong,0,0.0,0.0,1.0
+បោះឆ្នោតសកល,baohchhnaotasakl,chhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh,0,0.061224489795918324,0.12307692307692307,2.875
+អ្នកមានទ្រព្យ,anakmean tropy,anty,0,0.2857142857142857,0.4444444444444445,0.7142857142857143
+ប្រអូស,brav,aubaubaubaubaubaubaubaubaubaubaubaubaubaubaubauba,0,0.04081632653061229,0.07547169811320753,11.75
+មានធម៌,meanothmr,mr,0,0.2222222222222222,0.3636363636363636,0.7777777777777778
+វិសាលភាព,visaealpheap tomham,pheapheapheapheapheapheapheapheapheapheapheapheap,0,0.20408163265306123,0.29411764705882354,2.0526315789473686
+ទ្រព្យ,tropy,pray,0,0.4,0.6666666666666665,0.6
+ផ្ទះ,phteah,phtahtahtahtahtahtahtahtahtahtahtahtahtahtahtahta,0,0.10204081632653061,0.18181818181818182,7.333333333333333
+មូលមិត្រ,moul montir sne,moumoumoumoumoumoumoumoumoumoumoumoumoumoumoumoum,0,0.10204081632653061,0.15625,2.933333333333333
+ហាលងៀត,halngiet,lhang,0,0.375,0.7692307692307693,0.625
+បន្សាប,bansaeab,ban,0,0.375,0.5454545454545454,0.625
+នែ៎,sau m’,na’,0,0.33333333333333337,0.4444444444444444,0.6666666666666666
+រត់មាត់,rtmeat,t,0,0.16666666666666663,0.2857142857142857,0.8333333333333334
+ក្រាសសិតសក់,krasasetasak,sasasasasasasasasasasasasasasasasasasasasasasasas,0,0.1428571428571429,0.22950819672131142,3.5
+អាយូស,ay sai,ausausausausausausausausausausausausausausausausa,0,0.061224489795918324,0.1090909090909091,7.666666666666667
+គំរោង,pi,kom,0,0.0,0.0,1.5
+លោ,lo,lolololololololololololololololololololololololol,0,0.04081632653061229,0.07843137254901959,23.5
+វិស្វករ,visvakr,viviviviviviviviviviviviviviviviviviviviviviviviv,0,0.061224489795918324,0.10714285714285714,6.571428571428571
+ឫទ្ធា,rytthea,rythea,0,0.8571428571428572,0.923076923076923,0.14285714285714285
+មធុរស,mthour,southouthouthouthouthouthouthouthouthouthouthouth,0,0.08163265306122447,0.14545454545454545,7.5
+ទាំង,teang,tom,0,0.19999999999999996,0.25,0.8
+អគ្គី,phleung ki,aki,0,0.19999999999999996,0.30769230769230765,0.8
+ភោ,santhakar,pho,0,0.11111111111111116,0.16666666666666666,0.8888888888888888
+ឈ្នាន,chhnean,chn,0,0.4285714285714286,0.6,0.5714285714285714
+រតនគិរី,rotankiri,ririririririririririririririririririririririririr,0,0.08163265306122447,0.13793103448275862,5.0
+រដូវប្រាំង,rdauvobrang,rouvouvouvouvouvouvouvouvouvouvouvouvouvouvouvouv,0,0.08163265306122447,0.13333333333333333,4.090909090909091
+អំណាច,amnach,chamnamnamnamnamnamnamnamnamnamnamnamnamnamnamnam,0,0.08163265306122447,0.2181818181818182,7.5
+រ៉ាដា,rea hv,da,0,0.16666666666666663,0.25,0.8333333333333334
+ជាទីបញ្ចប់,belaroussa,babababababababababababababababababababababababab,0,0.061224489795918324,0.10169491525423728,4.6
+អន្តរកាល,chonphiesakhluon,anananananananananananananananananananananananana,0,0.061224489795918324,0.0923076923076923,2.875
+អតិសុខុមប្រាណ,at to mealea,aroukhoukhoukhoukhoukhoukhoukhoukhoukhoukhoukhouk,0,0.04081632653061229,0.06557377049180327,3.9166666666666665
+រឹង,rung,rung,1,1.0,1.0,0.0
+ស្រួច,sruoch,ch,0,0.33333333333333337,0.5,0.6666666666666666
+ឲ្យថ្លៃ,aoy thlai,thlaoy,0,0.33333333333333337,0.8,0.6666666666666666
+អឹង,oeng,ang,0,0.5,0.5714285714285715,0.5
+មធ្យមសិក្សា,mothyom,sameameameameameameameameameameameameameameameame,0,0.04081632653061229,0.07142857142857142,6.714285714285714
+ថ្មី,thmei,thm,0,0.6,0.7499999999999999,0.4
+ទូរគមនាគមន៍,tourokomneakom,moumoumoumoumoumoumoumoumoumoumoumoumoumoumoumoum,0,0.1428571428571429,0.22222222222222224,3.0
+ហែង,heng,heng,1,1.0,1.0,0.0
+ព្យុះ,pyouh,pyouyouyouyouyouyouyouyouyouyouyouyouyouyouyouyou,0,0.08163265306122447,0.1481481481481481,9.0
+ប្រអប់,braab,brabrabrabrabrabrabrabrabrabrabrabrabrabrabrabrab,0,0.10204081632653061,0.1851851851851852,8.8
+តែងច្បាប់,koumrou chbab,babababababababababababababababababababababababab,0,0.061224489795918324,0.0967741935483871,3.5384615384615383
+ឡាក,lak,k,0,0.33333333333333337,0.5,0.6666666666666666
+រចនាបថ,rochneabth,bar,0,0.09999999999999998,0.4615384615384615,0.9
+ផាសុក,phasok,phok,0,0.6666666666666667,0.8,0.3333333333333333
+អ្នកស្រុកអាយ,brachapolorodththin ay ta,akakakakakakakakakakakakakakakakakakakakakakakaka,0,0.08163265306122447,0.10810810810810809,1.8
+ជំពាក់,chompeak,cheampeampeampeampeampeampeampeampeampeampeampeam,0,0.12244897959183676,0.21052631578947364,5.375
+រឹតរួត,rutatbet,ruot,0,0.375,0.5,0.625
+ការផ្ទះ,phteah,phteahteahteahteahteahteahteahteahteahteahteahtea,0,0.12244897959183676,0.2181818181818182,7.166666666666667
+ជើងទឹក,cheungtuk,tung,0,0.33333333333333337,0.6153846153846153,0.6666666666666666
+គណិតសាស្ត្រ,knkammeathikear,sa,0,0.06666666666666665,0.11764705882352941,0.9333333333333333
+ប្ដូរ,lok,daubraubraubraubraubraubraubraubraubraubraubraubr,0,0.0,0.0,16.333333333333332
+យាវ,yeav,veay,0,0.5,1.0,0.5
+ខែន,khen,khen,1,1.0,1.0,0.0
+ចូលឆ្នាំ,chaulochhnam,chaulouloulouloulouloulouloulouloulouloulouloulou,0,0.12244897959183676,0.19672131147540983,3.5833333333333335
+ភ្ញាក់,ateitkal,pheanheanheanheanheanheanheanheanheanheanheanhean,0,0.061224489795918324,0.10526315789473682,5.75
+ឃាត់ទុក,kheattouk,t,0,0.11111111111111116,0.19999999999999998,0.8888888888888888
+គីត,kit,ki,0,0.6666666666666667,0.8,0.3333333333333333
+ភោគី,phoki,phi,0,0.6,0.7499999999999999,0.4
+រត់លូន,rtloun,rourourourourourourourourourourourourourourourour,0,0.061224489795918324,0.1090909090909091,7.666666666666667
+សា,sa,sa,1,1.0,1.0,0.0
+ចុះឈ្មោះ,chohchhmoh,ch,0,0.19999999999999996,0.33333333333333337,0.8
+សស្រាញ់,sasrauv,sasasasasasasasasasasasasasasasasasasasasasasasas,0,0.08163265306122447,0.14285714285714285,6.428571428571429
+កិត្តិគុណ,khao ni kounpheap,kounitttttttttttttttttttttttttttttttttttttttttttt,0,0.04081632653061229,0.15151515151515152,2.764705882352941
+បុណ្យទាន,amnaoytan,ban,0,0.2222222222222222,0.3333333333333333,0.7777777777777778
+អព្យាក្រឹត,apyeakroet sar,ay,0,0.1428571428571429,0.25,0.8571428571428571
+ក្រអូម,kraaum,aukaukaukaukaukaukaukaukaukaukaukaukaukaukaukauka,0,0.08163265306122447,0.14545454545454545,7.5
+អម្រឹត,amrut,aoem,0,0.19999999999999996,0.4444444444444445,0.8
+ត្រូវរ៉ូវ,trauvrauv,rauveauveauveauveauveauveauveauveauveauveauveauve,0,0.12244897959183676,0.24137931034482757,4.777777777777778
+ឃ្លៀច,khliech,chl,0,0.2857142857142857,0.6,0.7142857142857143
+សិង្ហបុរី,song,bri,0,0.0,0.0,1.0
+អនុសេនីយ៍ត្រី,anouseni trei,ani ni ni ni ni ni ni ni ni ni ni ni ni ni ni ni ,0,0.12244897959183676,0.1935483870967742,3.3076923076923075
+ក្រាល,kral,kralealealealealealealealealealealealealealealeal,0,0.08163265306122447,0.15094339622641506,11.25
+ហ្ម,hem,hmhmhmhmhmhmhmhmhmhmhmhmhmhmhmhmhmhmhmhmhmhmhmhmh,0,0.04081632653061229,0.07692307692307691,15.666666666666666
+អព្យា,apyeakroet,ay,0,0.19999999999999996,0.33333333333333337,0.8
+ឯករាជ្យ,ekreachy,ekayow ekayow ekayow ekayow ekayow ekayow ekayow ,0,0.10204081632653061,0.17543859649122806,5.5
+បាក់,bak,b,0,0.33333333333333337,0.5,0.6666666666666666
+ហស្តិន,h ste nn,san,0,0.25,0.36363636363636365,0.75
+ប្រើស,braesa,saeubraeubraeubraeubraeubraeubraeubraeubraeubraeu,0,0.10204081632653061,0.2181818181818182,7.333333333333333
+ពពាក់ពពូន,ppeakppoun,poupoupoupoupoupoupoupoupoupoupoupoupoupoupoupoup,0,0.12244897959183676,0.20338983050847456,4.3
+បែកឈាម,bekchheam,chhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh,0,0.04081632653061229,0.10344827586206896,5.222222222222222
+សព្រាត,sapreat,sa,0,0.2857142857142857,0.4444444444444445,0.7142857142857143
+អ្នកភូមិសាស្ត្រ,anak phoumisaeastr choncheate,sasasasasasasasasasasasasasasasasasasasasasasasas,0,0.1428571428571429,0.1794871794871795,1.4482758620689655
+កូដកម្ម,kaudakamm,kam,0,0.33333333333333337,0.5,0.6666666666666666
+ខ្មែរ,khmer,khm,0,0.6,0.7499999999999999,0.4
+ហេរ,he rau,r,0,0.16666666666666663,0.2857142857142857,0.8333333333333334
+ស្រាក្រហម,sa .  sa . y,sarararararararararararararararararararararararar,0,0.061224489795918324,0.09836065573770492,3.8333333333333335
+កញ្ចប់,kanhchob,banhchchchchchchchchchchchchchchchchchchchchchchc,0,0.10204081632653061,0.21052631578947364,5.5
+អាប៉ោង,abaong,aong,0,0.6666666666666667,0.8,0.3333333333333333
+កាព្យ,ka lin,peay,0,0.0,0.2,1.0
+ជាដាច់ខាត,cheadeachkhat,dachachachachachachachachachachachachachachachach,0,0.16326530612244894,0.2903225806451613,3.1538461538461537
+ក្រម,kram,kram,1,1.0,1.0,0.0
+ទាប,teab,teabababababababababababababababababababababababa,0,0.08163265306122447,0.15094339622641506,11.25
+មនុស្សដទៃ,mnoussaadtei,sai,0,0.25,0.4,0.75
+ព្រះអនុជ,moulnithi setthi cheankhpasa,ah,0,0.0714285714285714,0.13333333333333333,0.9285714285714286
+អារ,areab,ar,0,0.4,0.5714285714285715,0.6
+រាជហង្ស,reachohangsa,sang,0,0.25,0.5,0.75
+ភូមិគ្រឹះ,phoumikruah,ph,0,0.18181818181818177,0.3076923076923077,0.8181818181818182
+ទាន់ចិត្ត,teanchett,ttttttttttttttttttttttttttttttttttttttttttttttttt,0,0.061224489795918324,0.10344827586206896,5.111111111111111
+ទ្រនេស,tronesa,santrosantrosantrosantrosantrosantrosantrosantros,0,0.12244897959183676,0.21428571428571427,6.142857142857143
+ស្ទើរគ្រប់,phneasa,braeu,0,0.1428571428571429,0.3333333333333333,0.8571428571428571
+ជាក់,cheaksteng,cheak,0,0.5,0.6666666666666666,0.5
+គំរង់,ubnissay,komromromromromromromromromromromromromromromromr,0,0.0,0.0,6.125
+ខាងដើម,khangdaem,daeukhaeukhaeukhaeukhaeukhaeukhaeukhaeukhaeukhaeu,0,0.10204081632653061,0.20689655172413793,4.888888888888889
+ជា,chea,chea,1,1.0,1.0,0.0
+ខ្វល់ខ្វាយ,khvalkhvay,khvayayayayayayayayayayayayayayayayayayayayayayay,0,0.12244897959183676,0.20338983050847456,4.3
+មាត,meat,t,0,0.25,0.4,0.75
+ខ្នង,khnang,khng,0,0.6666666666666667,0.8,0.3333333333333333
+សមភាគ,sampheak,sam,0,0.375,0.5454545454545454,0.625
+មនុស្សចាស់,mnoussacheasa,sasasasasasasasasasasasasasasasasasasasasasasasas,0,0.12244897959183676,0.1935483870967742,3.3076923076923075
+តិ,te,te,1,1.0,1.0,0.0
+វិបុលភាព,vibolphap,phophophophophophophophophophophophophophophophop,0,0.08163265306122447,0.13793103448275862,5.0
+ឡោមព័ទ្ធ,laomptth,th,0,0.25,0.4,0.75
+អើង,aeng,aeung,0,0.8,0.888888888888889,0.25
+ប្រណាំងទូក,braneangtouk,bang,0,0.33333333333333337,0.5,0.6666666666666666
+ទទួលមរណភាព,ttuolomoronpheap,topheapheapheapheapheapheapheapheapheapheapheaphe,0,0.12244897959183676,0.2153846153846154,2.6875
+អ្នកបំភ្លឺ,anak ponlu,anananananananananananananananananananananananana,0,0.08163265306122447,0.13559322033898302,4.5
+និច្ចកាល,nichchkeal,chan,0,0.30000000000000004,0.5714285714285715,0.7
+លុយកាក់,louykak,k,0,0.1428571428571429,0.25,0.8571428571428571
+ខ្យា,khya,khy,0,0.75,0.8571428571428571,0.25
+ញ៉ិល,nhel,l,0,0.25,0.4,0.75
+មានដំណើរ,meandamnaer,damnamnamnamnamnamnamnamnamnamnamnamnamnamnamnamn,0,0.1428571428571429,0.26666666666666666,3.8181818181818183
+សង្កត់ធ្ងន់,sangkot khnang,thngongongongongongongongongongongongongongongong,0,0.12244897959183676,0.25396825396825395,3.0714285714285716
+អដ្ឋសីល,a hv hvie l,al,0,0.18181818181818177,0.3076923076923077,0.8181818181818182
+ផលិតករ,anak phlit,phl,0,0.30000000000000004,0.4615384615384615,0.7
+ពុំមែន,min mean,m,0,0.125,0.2222222222222222,0.875
+ការសំរេច,kar saamrech,samreamreamreamreamreamreamreamreamreamreamreamre,0,0.1428571428571429,0.2622950819672131,3.5
+ផាឌិប,pha vi e b,phea,0,0.30000000000000004,0.5714285714285715,0.7
+ជំនះ,chomneah,ch,0,0.25,0.4,0.75
+ចឺម,cheum,ch,0,0.4,0.5714285714285715,0.6
+រំសេវ,romsev,samromromromromromromromromromromromromromromromr,0,0.061224489795918324,0.14545454545454545,7.666666666666667
+ព្រហ្មចារី,prohmcheari,mhararararararararararararararararararararararara,0,0.061224489795918324,0.16666666666666669,4.181818181818182
+អំណាចតុលាការ,amnach chonhching,amnamnamnamnamnamnamnamnamnamnamnamnamnamnamnamna,0,0.12244897959183676,0.18181818181818182,2.5294117647058822
+អ្នកបកស្រាយ,anakabakasray,akakakakakakakakakakakakakakakakakakakakakakakaka,0,0.16326530612244894,0.25806451612903225,3.1538461538461537
+សុធី,son,southouthouthouthouthouthouthouthouthouthouthouth,0,0.04081632653061229,0.07692307692307691,15.666666666666666
+អង្គុលី,angkouli,ang,0,0.375,0.5454545454545454,0.625
+បច្ចេកទេស,bachchektesa,bak,0,0.25,0.4,0.75
+ភោគវតី,phokovtei,vot,0,0.2222222222222222,0.5,0.7777777777777778
+សាញ,sa nh,sa,0,0.4,0.5714285714285715,0.6
+សព,krom phnhiev,sa,0,0.0,0.0,1.0
+កុងត្រា,kongotra,kroutroutroutroutroutroutroutroutroutroutroutrout,0,0.10204081632653061,0.17543859649122806,5.5
+តាមមិនទាន់,tammintean,mean,0,0.4,0.5714285714285715,0.6
+អគ្គរាជ,akkoreach,akokokokokokokokokokokokokokokokokokokokokokokoko,0,0.08163265306122447,0.13793103448275862,5.0
+ពួកកុម្មុយនិស្ត,puokke kommouynist,samououououououououououououououououououououououou,0,0.10204081632653061,0.208955223880597,2.4444444444444446
+អ្នកចរចា,anakacharchea,achachachachachachachachachachachachachachachacha,0,0.18367346938775508,0.2903225806451613,3.076923076923077
+ពេញច្បាប់,penhochbab,babababababababababababababababababababababababab,0,0.061224489795918324,0.10169491525423728,4.6
+បរិវារ,belaroussa,r,0,0.09999999999999998,0.18181818181818182,0.9
+ជាហេតុ,chea karpit,hea,0,0.2727272727272727,0.42857142857142855,0.7272727272727273
+តាមកាល,tam pel,mealealealealealealealealealealealealealealealeal,0,0.061224489795918324,0.14285714285714285,6.571428571428571
+យ៉ាក,yeak,y,0,0.25,0.4,0.75
+កន្ទោក,kantuot,kaokaokaokaokaokaokaokaokaokaokaokaokaokaokaokaok,0,0.061224489795918324,0.10714285714285714,6.571428571428571
+ជាតិ,cheate,cheateateateateateateateateateateateateateateatea,0,0.12244897959183676,0.2181818181818182,7.166666666666667
+តោន,taon,n,0,0.25,0.4,0.75
+ក្រៃពេក,krasa phtai,kai,0,0.2727272727272727,0.42857142857142855,0.7272727272727273
+អាធ្រាត្រ,a thrim,athathathathathathathathathathathathathathathatha,0,0.061224489795918324,0.10714285714285714,6.571428571428571
+ខែកន្លងទៅ,khe kanlongtow,khng,0,0.2857142857142857,0.4444444444444445,0.7142857142857143
+រោងគោ,rongko,kong,0,0.5,0.8,0.5
+អង្វរករ,anakdoeknoam,arorororororororororororororororororororororororo,0,0.061224489795918324,0.09836065573770492,3.8333333333333335
+ដំរី,damri,dei,0,0.4,0.5,0.6
+ស្មៀន,smei sa,sam,0,0.1428571428571429,0.6,0.8571428571428571
+គ្រាំគ្រា,kreakrea,krearearearearearearearearearearearearearearearea,0,0.1428571428571429,0.2456140350877193,5.25
+រោលរាល,rolreal,rlolololololololololololololololololololololololo,0,0.08163265306122447,0.14285714285714285,6.428571428571429
+ថ្លើមធំ,thlaemthom,thom,0,0.4,0.5714285714285715,0.6
+កញ្ចូញគូទ,kanhchung nh kout,kounh,0,0.23529411764705888,0.45454545454545453,0.7647058823529411
+សំណក,saamnk,samnamnamnamnamnamnamnamnamnamnamnamnamnamnamnamn,0,0.10204081632653061,0.18181818181818182,7.333333333333333
+ទន្សង,tonsaong,sang,0,0.5,0.6666666666666666,0.5
+កត្រង់,katrang,krang,0,0.7142857142857143,0.8333333333333333,0.2857142857142857
+ខ្ញុំ,khnhom,khoukhoukhoukhoukhoukhoukhoukhoukhoukhoukhoukhouk,0,0.08163265306122447,0.14545454545454545,7.5
+បស្ចិមបូរី,baschem bdei,bauchauchauchauchauchauchauchauchauchauchauchauch,0,0.08163265306122447,0.13114754098360654,3.75
+វ៉ង់,vng,vng,1,1.0,1.0,0.0
+ធម្មបទដ្ឋកថា,thommobatodthaktha,thathathathathathathathathathathathathathathathat,0,0.20408163265306123,0.2985074626865672,2.1666666666666665
+បញ្ចស័ក,banhchosak,banhchchchchchchchchchchchchchchchchchchchchchchc,0,0.12244897959183676,0.20338983050847456,4.3
+ថាម្ដេច,tha daoh,da,0,0.25,0.4,0.75
+មហាលោតផ្លោះមហាអស្ចារ្យ,mhalotaphlaoh mha a chht,aohaohaohaohaohaohaohaohaohaohaohaohaohaohaohaoha,0,0.26530612244897955,0.35616438356164387,1.5
+ស្រូវ,srauv,srouv,0,0.8,0.8000000000000002,0.2
+ខ្ពស់,khpasa,kh,0,0.33333333333333337,0.5,0.6666666666666666
+ចង្អុលដៃ,changaouldai,ai,0,0.16666666666666663,0.2857142857142857,0.8333333333333334
+ឲ្យទឹក,aoy tuk,tuk,0,0.4285714285714286,0.6,0.5714285714285714
+ផ្សារភ្ជាប់,he,pheab,0,0.4,0.5714285714285715,1.5
+សំរឹង,saam rung,samromromromromromromromromromromromromromromromr,0,0.08163265306122447,0.13793103448275862,5.0
+ឥតស្រាក,it srauv,itak,0,0.375,0.5,0.625
+មារាធិរាជ,meareathireach,rearearearearearearearearearearearearearearearear,0,0.16326530612244894,0.25396825396825395,2.9285714285714284
+ទ្រុល,troul,troul,1,1.0,1.0,0.0
+ស្ទាក់,stak,sak,0,0.75,0.8571428571428571,0.25
+ទីធ្លា,ti trea,theatheatheatheatheatheatheatheatheatheatheatheat,0,0.08163265306122447,0.14285714285714285,6.428571428571429
+នែបនិត្យ,nebnity,beniyoniyoniyoniyoniyoniyoniyoniyoniyoniyoniyoniy,0,0.08163265306122447,0.21428571428571427,6.428571428571429
+វង្វេងផ្លូវ,vongvengophlauv,vongvongvongvongvongvongvongvongvongvongvongvongv,0,0.18367346938775508,0.28125,2.6666666666666665
+គំរាមកំហែង,han,komheamheamheamheamheamheamheamheamheamheamheamhe,0,0.04081632653061229,0.07692307692307691,15.666666666666666
+ដាក់ពាក្យបណ្ដឹង,dakpeaky bandoeng,dang,0,0.23529411764705888,0.38095238095238093,0.7647058823529411
+តម្រង,tamrong,trang,0,0.5714285714285714,0.8333333333333333,0.42857142857142855
+សំណួរ,saamnuor,samn,0,0.5,0.6666666666666666,0.5
+បំភិត,bamphit,bam,0,0.4285714285714286,0.6,0.5714285714285714
+អយ្យកោ,ayyokao,ayoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyo,0,0.10204081632653061,0.17857142857142858,6.285714285714286
+សួស,suosa,sa,0,0.4,0.5714285714285715,0.6
+បន្ទាន់,thveu aoy teansamy,b,0,0.0,0.0,1.0
+ប្រាកដជា,brakadchea,kacheacheacheacheacheacheacheacheacheacheacheache,0,0.12244897959183676,0.23728813559322035,4.3
+អាវុធហត្ថ,avouthohatth,thothothothothothothothothothothothothothothothot,0,0.16326530612244894,0.2622950819672131,3.4166666666666665
+ដាក់ទណ្ឌកម្ម,daktondakamm,damondamondamondamondamondamondamondamondamondamo,0,0.18367346938775508,0.2950819672131148,3.3333333333333335
+កូនបង្កើត,kaunobangkeut,kaungkaungkaungkaungkaungkaungkaungkaungkaungkaun,0,0.18367346938775508,0.2903225806451613,3.076923076923077
+មាសស្នេហ៍,measasne,sa,0,0.25,0.4,0.75
+ខ្នាប់,khnaey,khn,0,0.5,0.6666666666666666,0.5
+ខ្វេរ,khver,khvevevevevevevevevevevevevevevevevevevevevevevev,0,0.08163265306122447,0.1481481481481481,9.0
+គង្គ,kongk,kong,0,0.8,0.888888888888889,0.2
+ទក,tk,tok,0,0.6666666666666667,0.8,0.5
+ឃើញស្រាប់,kheunhosrab,sa,0,0.18181818181818177,0.3076923076923077,0.8181818181818182
+ពេលណាក៏ដោយ,pelvelea,pea da da da da da da da da da da da da da da da ,0,0.061224489795918324,0.10526315789473682,5.75
+បរិយាយ,pheap khosaknea,y,0,0.0,0.0,1.0
+ឧបសម្ពន្ធ,viniyokin mp nth,ubampon,0,0.1875,0.34782608695652173,0.8125
+នន្ត,n nenam,nt,0,0.1428571428571429,0.22222222222222224,0.8571428571428571
+ឧឡារិក,ularik,ukra,0,0.33333333333333337,0.8,0.6666666666666666
+ព្រឹកព្រលឹម,vichchheka prolum,prolololololololololololololololololololololololo,0,0.04081632653061229,0.12121212121212122,2.764705882352941
+ខោ,khao,khao,1,1.0,1.0,0.0
+សុរិយេ,sokonth,sey,0,0.1428571428571429,0.2,0.8571428571428571
+ដីឥដ្ឋ,deiidth,idth,0,0.5714285714285714,0.7272727272727273,0.42857142857142855
+ការដាក់រាជ្យ,kar banteab reach,krakrakrakrakrakrakrakrakrakrakrakrakrakrakrakrak,0,0.1428571428571429,0.21212121212121207,2.4705882352941178
+អតិរេក,aterek,aritetetetetetetetetetetetetetetetetetetetetetete,0,0.08163265306122447,0.18181818181818182,7.5
+ធុន,thoun,thounounounounounounounounounounounounounounounou,0,0.10204081632653061,0.1851851851851852,8.8
+ទាំងគូ,teangkou,toung,0,0.375,0.7692307692307693,0.625
+បដិញាណ,choncheate81,banhenhenhenhenhenhenhenhenhenhenhenhenhenhenhenh,0,0.10204081632653061,0.19672131147540983,3.6666666666666665
+យល់សប្តិឃើញ,ylsabte kheunh,sanheuy,0,0.3571428571428571,0.6666666666666666,0.6428571428571429
+តាងនាម,tangnam,meang,0,0.2857142857142857,0.6666666666666666,0.7142857142857143
+សម្ពុទ្ធ,saambk sotth,sa,0,0.16666666666666663,0.2857142857142857,0.8333333333333334
+សកាយទិដ្ឋិ,sakaytidthe,theatheatheatheatheatheatheatheatheatheatheatheat,0,0.12244897959183676,0.2,3.909090909090909
+មុនម៉ោង,moun maong,mong,0,0.4,0.5714285714285715,0.6
+អយុត្តិធម៌,a yosah pnth,athithithithithithithithithithithithithithithithi,0,0.08163265306122447,0.13114754098360654,3.75
+លោកេស្វរ,lo ke ke svar,saolololololololololololololololololololololololo,0,0.04081632653061229,0.12903225806451613,3.6153846153846154
+មីនាង,mineang,meang,0,0.7142857142857143,0.8333333333333333,0.2857142857142857
+ប្រលូក,bralouk,kaubraubraubraubraubraubraubraubraubraubraubraubr,0,0.08163265306122447,0.17857142857142858,6.428571428571429
+ប៉ុណ្ណា,da na,ba,0,0.19999999999999996,0.28571428571428575,0.8
+មហាលោតផ្លោះ,mhalotaphlaoh,mohlohlohlohlohlohlohlohlohlohlohlohlohlohlohlohl,0,0.16326530612244894,0.25806451612903225,3.1538461538461537
+ស៊ីក្លូ,sai na rou,sai,0,0.30000000000000004,0.4615384615384615,0.7
+ធ្វើរួចហើយ,thveu aoy hey,chaeuoy,0,0.3846153846153846,0.6,0.6153846153846154
+អនុមោទនា,kar anoumotnea,an,0,0.1428571428571429,0.25,0.8571428571428571
+ផលិតភាព,phlitpheap,phlphlphlphlphlphlphlphlphlphlphlphlphlphlphlphlp,0,0.12244897959183676,0.20338983050847456,4.3
+ជំងឺ,chomngu,chomng,0,0.8571428571428572,0.923076923076923,0.14285714285714285
+លើកតែ,leukte,teu,0,0.33333333333333337,0.6666666666666666,0.6666666666666666
+អភិជន,aphichn,an,0,0.2857142857142857,0.4444444444444445,0.7142857142857143
+ឧស្សាហ៍,ussaa pyeayeam,usa,0,0.2142857142857143,0.35294117647058826,0.7857142857142857
+ប្រឡងជាប់,rochnea cheab,brabrabrabrabrabrabrabrabrabrabrabrabrabrabrabrab,0,0.08163265306122447,0.12903225806451613,3.4615384615384617
+និវត្តន៍,bdevott,vot,0,0.4285714285714286,0.6,0.5714285714285714
+បស្ចិម,baschem,sam,0,0.2857142857142857,0.6,0.7142857142857143
+ផ្ទៃក្នុងបក្ស,phtaiknong baksa,bangongongongongongongongongongongongongongongong,0,0.08163265306122447,0.1846153846153846,2.8125
+ក្មេងខ្ចី,kmengokhchei,khengkhengkhengkhengkhengkhengkhengkhengkhengkhen,0,0.16326530612244894,0.2622950819672131,3.4166666666666665
+ចប់ចុងចប់ដើម,banhchob chong chb daem,chabababababababababababababababababababababababa,0,0.10204081632653061,0.19444444444444445,1.9130434782608696
+ផ្ទះសំណាក់,phteah rsa,phtaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,0,0.10204081632653061,0.1694915254237288,4.4
+ឆ្លាត,chhlat,chlat,0,0.8333333333333334,0.9090909090909091,0.16666666666666666
+ម្សៀ,kta li,sa,0,0.16666666666666663,0.25,0.8333333333333334
+ចានឆ្នាំង,chanochhnang,chneaneaneaneaneaneaneaneaneaneaneaneaneaneaneane,0,0.1428571428571429,0.22950819672131142,3.5
+ជាជាង,cheacheang,cheacheacheacheacheacheacheacheacheacheacheacheac,0,0.16326530612244894,0.27118644067796605,4.1
+ស្រមើ,srameu,saeu,0,0.6666666666666667,0.8,0.3333333333333333
+មសូរ,msaur,saurourourourourourourourourourourourourourourour,0,0.061224489795918324,0.1481481481481481,9.2
+ជាយា,mea la yea,cheay,0,0.19999999999999996,0.4,0.8
+ចោល,baohbng,chaochaochaochaochaochaochaochaochaochaochaochaoc,0,0.061224489795918324,0.10714285714285714,6.571428571428571
+កកេរ,kker,k,0,0.25,0.4,0.75
+យំសោកបោកខ្លួន,yomsaokbaokakhluon,kaokaokaokaokaokaokaokaokaokaokaokaokaokaokaokaok,0,0.20408163265306123,0.2985074626865672,2.1666666666666665
+ខាងក្រៅ,khangokraw,khaw,0,0.4,0.5714285714285715,0.6
+ល្មោភ,tanha,phlomomomomomomomomomomomomomomomomomomomomomomom,0,0.0,0.03703703703703703,9.8
+ស៊ីតូច,saitauch,sauchauchauchauchauchauchauchauchauchauchauchauch,0,0.12244897959183676,0.21052631578947364,5.375
+ភ្ញោច,phnhoch,phochochochochochochochochochochochochochochochoc,0,0.12244897959183676,0.21428571428571427,6.142857142857143
+វេជ្ជបញ្ជា,vechchobanhchea,chchchchchchchchchchchchchchchchchchchchchchchchc,0,0.1428571428571429,0.21874999999999997,2.8
+អ៊ែម,aem,ai,0,0.33333333333333337,0.4,0.6666666666666666
+នៅក្មេង,nowkmeng,ng,0,0.25,0.4,0.75
+ការបោះឆ្នោត,baohbng,baohhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh,0,0.08163265306122447,0.14285714285714285,6.428571428571429
+ស្រឡូន,sralaun,saun,0,0.5714285714285714,0.7272727272727273,0.42857142857142855
+ព័រ,pr,rprprprprprprprprprprprprprprprprprprprprprprprpr,0,0.04081632653061229,0.07843137254901959,23.5
+ចចុះ,chchoh,ch,0,0.33333333333333337,0.5,0.6666666666666666
+លោម,lom,lolololololololololololololololololololololololol,0,0.04081632653061229,0.07692307692307691,15.666666666666666
+ក្រលុក,kr louk,k,0,0.1428571428571429,0.25,0.8571428571428571
+អ្នកថ្មើរជើង,anakathmaercheung,aeung,0,0.2941176470588235,0.45454545454545453,0.7058823529411765
+ចុះបើ,chohthlai,ch,0,0.2222222222222222,0.3636363636363636,0.7777777777777778
+លសិកា,lsekea,sal,0,0.16666666666666663,0.6666666666666666,0.8333333333333334
+វង,vieng,vng,0,0.6,0.7499999999999999,0.4
+ចំណែកខ្ញុំ,chamnekakhnhom,khamnhamnhamnhamnhamnhamnhamnhamnhamnhamnhamnhamn,0,0.18367346938775508,0.31746031746031744,2.857142857142857
+ករី,kri,ri,0,0.6666666666666667,0.8,0.3333333333333333
+កើតហេតុ,kanleng kaetheto,ketetetetetetetetetetetetetetetetetetetetetetetet,0,0.12244897959183676,0.1846153846153846,2.6875
+យស,ysa,say,0,0.33333333333333337,1.0,0.6666666666666666
+បន្តិច,bantich,ban,0,0.4285714285714286,0.6,0.5714285714285714
+បណ្ដាច់,lleakbal,chabababababababababababababababababababababababa,0,0.061224489795918324,0.10526315789473682,5.75
+មិនយូរមិនឆាប់,minmen chea mitt minola chab,miyoumiyoumiyoumiyoumiyoumiyoumiyoumiyoumiyoumiyo,0,0.16326530612244894,0.20779220779220778,1.4642857142857142
+បើមិនអញ្ចឹងទេ,baeminoanhchungte,ang,0,0.17647058823529416,0.3,0.8235294117647058
+ប្អូន,baaunobrosa,aubaubaubaubaubaubaubaubaubaubaubaubaubaubaubauba,0,0.12244897959183676,0.2,3.909090909090909
+ទីប្រជុំ,ti kamnaet,broum,0,0.09999999999999998,0.13333333333333333,0.9
+ចុងក្រោយបំផុត,chongokraoy bamphot,bongongongongongongongongongongongongongongongong,0,0.12244897959183676,0.20588235294117646,2.263157894736842
+ខ្វែក,khvek,khvekhvekhvekhvekhvekhvekhvekhvekhvekhvekhvekhvek,0,0.10204081632653061,0.1851851851851852,8.8
+រស,rsa,sar,0,0.33333333333333337,1.0,0.6666666666666666
+ច្រើនប្រការ,chraenobrakear,brararararararararararararararararararararararara,0,0.12244897959183676,0.22222222222222224,3.0714285714285716
+ទីពីរ,kamnt,ri,0,0.0,0.0,1.0
+ឆ្នាំទៅមួយ,chhnatowmuoy,muoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyoyo,0,0.061224489795918324,0.16393442622950824,3.8333333333333335
+អរិយ,ariy,ariy,1,1.0,1.0,0.0
+លម្ហែ,lomhe,lhemhemhemhemhemhemhemhemhemhemhemhemhemhemhemhem,0,0.08163265306122447,0.1481481481481481,9.0
+សុំច្បាប់ឈប់,somchbab chhb,chb,0,0.23076923076923073,0.375,0.7692307692307693
+ចបកាប់,chchesa,b,0,0.0,0.0,1.0
+អរូបី,aroubei,aubaubaubaubaubaubaubaubaubaubaubaubaubaubaubauba,0,0.061224489795918324,0.10714285714285714,6.571428571428571
+ផ្ដួច,phdek,ph,0,0.4,0.5714285714285715,0.6
+មៀម,miem,m,0,0.25,0.4,0.75
+តម្រួត,tamruot,truotruotruotruotruotruotruotruotruotruotruotruot,0,0.10204081632653061,0.17857142857142858,6.285714285714286
+អតិថិ,ka be,athithithithithithithithithithithithithithithithi,0,0.0,0.03703703703703703,9.8
+បន្សាយ,karosamrob samruol,say,0,0.11111111111111116,0.1904761904761905,0.8888888888888888
+ឈ្នួល,chhli,chhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh,0,0.061224489795918324,0.1111111111111111,9.2
+ឧបការ,ub kr na,ubar,0,0.375,0.6666666666666666,0.625
+នូវ,lau,vouvouvouvouvouvouvouvouvouvouvouvouvouvouvouvouv,0,0.020408163265306145,0.03846153846153846,16.0
+ស្អាង,saak,ang,0,0.25,0.28571428571428575,0.75
+នរនាថ,norneath,r,0,0.125,0.2222222222222222,0.875
+កំព្រើល,sai dri chek,kam,0,0.08333333333333337,0.26666666666666666,0.9166666666666666
+ហិត,het,he,0,0.6666666666666667,0.8,0.3333333333333333
+ទេវបុត្ត,tevbott thi,t,0,0.09090909090909094,0.16666666666666669,0.9090909090909091
+តជើង,tcheung,cheung,0,0.8571428571428572,0.923076923076923,0.14285714285714285
+ដើមពេល,daem pel,memememememememememememememememememememememememem,0,0.061224489795918324,0.10526315789473682,5.75
+មេសា,mesaea,sa,0,0.33333333333333337,0.5,0.6666666666666666
+ជុំរុំ,choumroum,choum,0,0.5555555555555556,0.7142857142857143,0.4444444444444444
+ប៉ុស្តិ៍,roubpheap,se,0,0.11111111111111116,0.1818181818181818,0.8888888888888888
+វិលមកវិញ,vilotralb mokvinh,vil,0,0.17647058823529416,0.3,0.8235294117647058
+ថ្ករ,thkar,th,0,0.4,0.5714285714285715,0.6
+វោហារសាស្ត្រ,vohearsastr,sarararararararararararararararararararararararar,0,0.08163265306122447,0.16666666666666669,4.090909090909091
+អាត្មានិយម,ataum brachathibteyy,ameameameameameameameameameameameameameameameamea,0,0.12244897959183676,0.17391304347826086,2.15
+រេញ,renh,r,0,0.25,0.4,0.75
+យង់,yng,yong,0,0.75,0.8571428571428571,0.3333333333333333
+ហ៊ឹម,hum,m,0,0.33333333333333337,0.5,0.6666666666666666
+ប្ដូរជីវិត,chivit,bauvitrouvitrouvitrouvitrouvitrouvitrouvitrouvitr,0,0.08163265306122447,0.14545454545454545,7.5
+គ្រុប,kroub,broubroubroubroubroubroubroubroubroubroubroubroub,0,0.08163265306122447,0.1481481481481481,9.0
+ជយមង្គល,chem,chong,0,0.4,0.4444444444444445,0.75
+ពិធីបុណ្យ,di,bouniyouniyouniyouniyouniyouniyouniyouniyouniyoun,0,0.020408163265306145,0.039215686274509796,24.0
+អ្នកទស្សនា,anakatossaana,anananananananananananananananananananananananana,0,0.16326530612244894,0.25806451612903225,3.1538461538461537
+ដាក់គ្នា,dakknea,dakakakakakakakakakakakakakakakakakakakakakakakak,0,0.10204081632653061,0.17857142857142858,6.285714285714286
+មោក,mok,k,0,0.33333333333333337,0.5,0.6666666666666666
+តាមផ្លូវច្បាប់,tamophlauv chbab,babababababababababababababababababababababababab,0,0.10204081632653061,0.15384615384615385,2.75
+បារាយណ៍,baray,bay,0,0.6,0.7499999999999999,0.4
+ជាពិសេស,cheapisesa,seseseseseseseseseseseseseseseseseseseseseseseses,0,0.08163265306122447,0.13559322033898302,4.5
+សុផល,sophl,phl,0,0.6,0.7499999999999999,0.4
+គ្រជីវ,kristeal,vi,0,0.125,0.2,0.875
+រអុជ,rau och,arouchouchouchouchouchouchouchouchouchouchouchouc,0,0.10204081632653061,0.21428571428571427,6.285714285714286
+តាត,tat,t,0,0.33333333333333337,0.5,0.6666666666666666
+រំលស់,romlsa,samromromromromromromromromromromromromromromromr,0,0.061224489795918324,0.18181818181818182,7.666666666666667
+ក្រឡាបញ្ជី,kraleabanhchi,branheanheanheanheanheanheanheanheanheanheanheanh,0,0.16326530612244894,0.2903225806451613,3.1538461538461537
+រស់រវើក,rsarveuk,rsarsarsarsarsarsarsarsarsarsarsarsarsarsarsarsar,0,0.08163265306122447,0.14035087719298245,5.625
+ចៅហ្វាយខេត្ត,chawhvaynay khemorphoumint,khawhawhawhawhawhawhawhawhawhawhawhawhawhawhawhaw,0,0.16326530612244894,0.24000000000000002,1.5769230769230769
+ខ្ទប់,khtab,b,0,0.19999999999999996,0.33333333333333337,0.8
+រុំ,roum,roum,1,1.0,1.0,0.0
+អភ័យឯកសិទ្ធិ,aphy eksetthi,ekthi thi thi thi thi thi thi thi thi thi thi thi,0,0.12244897959183676,0.25806451612903225,3.3076923076923075
+យ៉ាងទៀតទាត់,yeang chabrhsa,ttttttttttttttttttttttttttttttttttttttttttttttttt,0,0.0,0.0,3.5
+លម្អិត,lomait,al,0,0.16666666666666663,0.5,0.8333333333333334
+ធារនា,thear nea,tharearearearearearearearearearearearearearearear,0,0.1428571428571429,0.24137931034482757,4.666666666666667
+ម្ចាស់ការ,mcheasa kammosetthi,sakakakakakakakakakakakakakakakakakakakakakakakak,0,0.08163265306122447,0.14705882352941177,2.3684210526315788
+ឡក,lak,k,0,0.33333333333333337,0.5,0.6666666666666666
+ប្រេះ,breh,breh,1,1.0,1.0,0.0
+ស្មោកគ្រោក,smei lngo k,kaokaokaokaokaokaokaokaokaokaokaokaokaokaokaokaok,0,0.04081632653061229,0.06666666666666667,4.2727272727272725
+អង្ករសំរូប,bay saamroub,aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,0,0.061224489795918324,0.09836065573770492,3.8333333333333335
+ពាន់,pean,pean,1,1.0,1.0,0.0
+រកខុសត្រូវ,roksaasetthi,khouvouvouvouvouvouvouvouvouvouvouvouvouvouvouvou,0,0.020408163265306145,0.09836065573770492,4.0
+តុងកឹង,tongkoeng,tong,0,0.4444444444444444,0.6153846153846153,0.5555555555555556
+ឡាតាំង,latang,tang,0,0.6666666666666667,0.8,0.3333333333333333
+ម្នាក់ទៀត,mneaktiet,teateateateateateateateateateateateateateateateat,0,0.10204081632653061,0.1724137931034483,4.888888888888889
+ពាំ,poam,peampeampeampeampeampeampeampeampeampeampeampeamp,0,0.061224489795918324,0.11320754716981131,11.5
+ឧច្ចារៈ,uchchar,uch,0,0.4285714285714286,0.6,0.5714285714285714
+បន្ទោស,bantosa,baosaosaosaosaosaosaosaosaosaosaosaosaosaosaosaos,0,0.10204081632653061,0.17857142857142858,6.285714285714286
+សាច់ដុំ,sachdom,damdamdamdamdamdamdamdamdamdamdamdamdamdamdamdamd,0,0.061224489795918324,0.10714285714285714,6.571428571428571
+សង់,sang,sang,1,1.0,1.0,0.0
+កំពង់ឆ្នាំង,kampngchhnang,kang,0,0.3076923076923077,0.47058823529411764,0.6923076923076923
+កំណាញ់,kamnanh,kamnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnh,0,0.12244897959183676,0.21428571428571427,6.142857142857143
+យល់ស្រប,ylsrab,say,0,0.33333333333333337,0.6666666666666666,0.6666666666666666
+បានតែ,bante,beaneaneaneaneaneaneaneaneaneaneaneaneaneaneanean,0,0.08163265306122447,0.1481481481481481,9.0
+សុជាត,sochata,sout,0,0.4285714285714286,0.5454545454545454,0.5714285714285714
+អត់អាហារ,atahar,at,0,0.33333333333333337,0.5,0.6666666666666666
+ជញ្ជឹង,chonhching,choeng,0,0.5,0.625,0.5
+ជីងចក់,chingochk,chchchchchchchchchchchchchchchchchchchchchchchchc,0,0.08163265306122447,0.13793103448275862,5.0
+សុមេរុ,somerou,soumoumoumoumoumoumoumoumoumoumoumoumoumoumoumoum,0,0.10204081632653061,0.17857142857142858,6.285714285714286
+ចមពង្ស,chamopongsa,sang,0,0.2727272727272727,0.5333333333333333,0.7272727272727273
+ឧត្តរិភង្គ,uttariphongk,ubttttttttttttttttttttttttttttttttttttttttttttttt,0,0.061224489795918324,0.09836065573770492,3.8333333333333335
+ពិភេក,belaroussa,phephephephephephephephephephephephephephephephep,0,0.020408163265306145,0.033898305084745756,4.8
+លិចលង់,lichalng,lng,0,0.375,0.5454545454545454,0.625
+ជាដុំ,cheadom,doum,0,0.2857142857142857,0.5454545454545454,0.7142857142857143
+ក្រឡុក,kralok,krakrakrakrakrakrakrakrakrakrakrakrakrakrakrakrak,0,0.08163265306122447,0.14545454545454545,7.5
+ដូរដេញ,tesachar denh,daurdaurdaurdaurdaurdaurdaurdaurdaurdaurdaurdaurd,0,0.08163265306122447,0.12903225806451613,3.4615384615384617
+សូ,sau,sausausausausausausausausausausausausausausausaus,0,0.061224489795918324,0.11538461538461538,15.333333333333334
+សប្បាយរីករាយ,rikreay,bray,0,0.4285714285714286,0.5454545454545454,0.5714285714285714
+របួស,rbuosa,sa,0,0.33333333333333337,0.5,0.6666666666666666
+ដើម្បីអ្វី,daembi daoh,aei,0,0.2727272727272727,0.42857142857142855,0.7272727272727273
+ទេសាភិបាល,roubtamnang,sea,0,0.09090909090909094,0.14285714285714288,0.9090909090909091
+ករណីយ,karneiy,kay,0,0.4285714285714286,0.6,0.5714285714285714
+សះស្បើយ,saahsbaey,saeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeae,0,0.10204081632653061,0.1724137931034483,4.888888888888889
+ទឹកអនាម័យ,tukaaneamy,an,0,0.19999999999999996,0.33333333333333337,0.8
+ក្រហូង,krahaung,kraung,0,0.75,0.8571428571428571,0.25
+ខែត្រមាត់ជ្រូក,khetr meatchrouk,kheatratratratratratratratratratratratratratratra,0,0.16326530612244894,0.24615384615384614,2.5625
+ត្រូវលើ,ku now leu,trouveuveuveuveuveuveuveuveuveuveuveuveuveuveuveu,0,0.061224489795918324,0.13559322033898302,4.6
+ហ៊ិះ,hu,h,0,0.5,0.6666666666666666,0.5
+ចន្ទាស់,chanteasa,santontontontontontontontontontontontontontontont,0,0.04081632653061229,0.13793103448275862,5.222222222222222
+ដីកាកោះ,deikakaoh,deaoh,0,0.5555555555555556,0.7142857142857143,0.4444444444444444
+សុំអញ្ជើញ,som aoy,am,0,0.1428571428571429,0.4444444444444445,0.8571428571428571
+មូលធន,moulothn,thoulouloulouloulouloulouloulouloulouloulouloulou,0,0.08163265306122447,0.21052631578947364,5.625
+ប្រសិទ្ធពរ,brasetthopr,brothothothothothothothothothothothothothothothot,0,0.12244897959183676,0.2,3.909090909090909
+ទេព្រក្ស,teproksa,sa,0,0.25,0.4,0.75
+រកឫសគល់,reavork sakl,rysak,0,0.33333333333333337,0.47058823529411764,0.6666666666666666
+សរុបសេចក្តីទៅ,rbaykar choun tow,saw toukaw toukaw toukaw toukaw toukaw toukaw tou,0,0.20408163265306123,0.30303030303030304,2.2941176470588234
+មិនគ្រាន់តែ,minmen kreante,meaneaneaneaneaneaneaneaneaneaneaneaneaneaneanean,0,0.16326530612244894,0.25396825396825395,2.9285714285714284
+គ្រាន់,kreante,kreaneaneaneaneaneaneaneaneaneaneaneaneaneaneanea,0,0.12244897959183676,0.21428571428571427,6.142857142857143
+រអាង,rochnea maud,ang,0,0.08333333333333337,0.26666666666666666,0.9166666666666666
+ប្រតោង,veaylouk,baotraotraotraotraotraotraotraotraotraotraotraotr,0,0.04081632653061229,0.07017543859649122,5.875
+ម៉េ្លះ,me lleah,meh,0,0.375,0.5454545454545454,0.625
+ផរុស,phrousa,phor,0,0.4285714285714286,0.7272727272727273,0.5714285714285714
+ផ្ទុញ,saambk kng,phtonhtonhtonhtonhtonhtonhtonhtonhtonhtonhtonhton,0,0.020408163265306145,0.033898305084745756,4.8
+ក្អេងក្អាង,kaengokaang,ang,0,0.2727272727272727,0.42857142857142855,0.7272727272727273
+ជួរភ្នំ,sratab phnom,chom,0,0.25,0.375,0.75
+ឆ្កួត,chhkuot,chhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh,0,0.061224489795918324,0.10714285714285714,6.571428571428571
+ជំនាងផ្ទះ,chomneangophteah,phteahteahteahteahteahteahteahteahteahteahteahtea,0,0.16326530612244894,0.27692307692307694,2.5625
+ធ្វើអ្វី,tosa,veu,0,0.0,0.0,1.0
+ស្នែហា,sne ha,sa,0,0.33333333333333337,0.5,0.6666666666666666
+ខ្លួនឯង,khluoneng,eng,0,0.33333333333333337,0.5,0.6666666666666666
+ភូម,phoumisaeastr,phoum,0,0.3846153846153846,0.5555555555555556,0.6153846153846154
+នៅទំនេរ,now chom rer,now,0,0.25,0.4,0.75
+កំរាល,kam o,rom,0,0.19999999999999996,0.5,0.8
+ដកពិសោធ,dk puor,saothothothothothothothothothothothothothothothot,0,0.020408163265306145,0.03571428571428571,6.857142857142857
+ចេញមុន,chenhmoun,mounh,0,0.33333333333333337,0.7142857142857143,0.6666666666666666
+រលូតកូន,rloutkaun,rourourourourourourourourourourourourourourourour,0,0.08163265306122447,0.13793103448275862,5.0
+បង្ខាន,bangkheang,khng,0,0.4,0.5714285714285715,0.6
+អាកុល,akol,al,0,0.5,0.6666666666666666,0.5
+ឆែក,chek,chhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh,0,0.04081632653061229,0.07547169811320753,11.75
+តោ,tao,t,0,0.33333333333333337,0.5,0.6666666666666666
+ដូច្នេះ,dauchneh,dauch,0,0.625,0.7692307692307693,0.375
+ស្ទាត់,stat,t,0,0.25,0.4,0.75
+ដៀល,diel,diel,1,1.0,1.0,0.0
+លញ្ច,l suor,chl,0,0.0,0.2222222222222222,1.0
+នាំឲ្យស្គាល់,yeung saum,sam am am am am am am am am am am am am am am am ,0,0.061224489795918324,0.13559322033898302,4.6
+ឃ្លុំ,khloum,khloulouloulouloulouloulouloulouloulouloulouloulo,0,0.10204081632653061,0.18181818181818182,7.333333333333333
+ធម្មទេសនា,thommotesanea,theameameameameameameameameameameameameameameamea,0,0.16326530612244894,0.25806451612903225,3.1538461538461537
+រណប,ronb,r,0,0.25,0.4,0.75
+អភិបាល,aphibeal,apheapheapheapheapheapheapheapheapheapheapheaphea,0,0.10204081632653061,0.17543859649122806,5.5
+ទាំ,toam,tom,0,0.75,0.8571428571428571,0.25
+វប្បកម្ម,vobbathmr kamm,bam,0,0.2142857142857143,0.35294117647058826,0.7857142857142857
+ប្រែសំដី,bresaamdei,sam,0,0.30000000000000004,0.4615384615384615,0.7
+បង្វែង,chamnatarothayont,bang,0,0.11764705882352944,0.19047619047619047,0.8823529411764706
+មានផ្ទៃពោះ,meanophtaipoh,phteaneaneaneaneaneaneaneaneaneaneaneaneaneaneane,0,0.08163265306122447,0.2258064516129032,3.4615384615384617
+រឭក,rouk,r,0,0.25,0.4,0.75
+រសើប,rsaeb,saeubaeubaeubaeubaeubaeubaeubaeubaeubaeubaeubaeub,0,0.061224489795918324,0.1481481481481481,9.2
+ស្អិត,saet,at,0,0.5,0.6666666666666666,0.5
+កត្តា,katta,tatatatatatatatatatatatatatatatatatatatatatatatat,0,0.08163265306122447,0.1481481481481481,9.0
+លលាដ៏,lleada,a dl,0,0.16666666666666663,0.6,0.8333333333333334
+ស្លូត,slaut,sautautautautautautautautautautautautautautautaut,0,0.08163265306122447,0.1481481481481481,9.0
+ព្រះហរិ,preah neachenh,proh,0,0.2142857142857143,0.3333333333333333,0.7857142857142857
+សំរុង,saamroung,samroumroumroumroumroumroumroumroumroumroumroumro,0,0.12244897959183676,0.20689655172413793,4.777777777777778
+ជាមុន,baek,moun,0,0.0,0.0,1.0
+រដ្ឋប្បវេណី,rodthabbavenei,brodthanei,0,0.5714285714285714,0.8333333333333333,0.42857142857142855
+បដិញ្ញា,bdevott,banheanheanheanheanheanheanheanheanheanheanheanhe,0,0.04081632653061229,0.07142857142857142,6.714285714285714
+ធុញទ្រាន់,thounhotrean,thouthouthouthouthouthouthouthouthouthouthouthout,0,0.1428571428571429,0.22950819672131142,3.5
+ប្រស្រី,brasrei,brararararararararararararararararararararararara,0,0.08163265306122447,0.14285714285714285,6.428571428571429
+គយគន់,khyou ri,kn,0,0.125,0.2,0.875
+មកឃើញ,mk meul,kheunheunheunheunheunheunheunheunheunheunheunheun,0,0.04081632653061229,0.10714285714285714,6.714285714285714
+ធ្វើមាន,thveumean,vea,0,0.33333333333333337,0.5,0.6666666666666666
+ដាច់សាច់,dachsach,dachachachachachachachachachachachachachachachach,0,0.1428571428571429,0.2456140350877193,5.25
+មហាសាល,mhasaeal,sal,0,0.375,0.5454545454545454,0.625
+ស្នាដៃ,rochnea,sai,0,0.0,0.2,1.0
+ឆ្លង,chhlang,chlong,0,0.7142857142857143,0.7692307692307692,0.2857142857142857
+វរមិត្ត,vormitt,vitrotrotrotrotrotrotrotrotrotrotrotrotrotrotrotr,0,0.10204081632653061,0.21428571428571427,6.285714285714286
+ជាខ្មែរ,chea pheasaeakhmer,khea,0,0.16666666666666663,0.3636363636363636,0.8333333333333334
+ឌិន,din,dendendendendendendendendendendendendendendendend,0,0.04081632653061229,0.07692307692307691,15.666666666666666
+កៃ,kai,kai,1,1.0,1.0,0.0
+ហ្សឺណែវ,hsaeunev,sa,0,0.25,0.4,0.75
+ទៅដើរ,towdaer leng,tow,0,0.25,0.4,0.75
+យុថ្កា,youthkea,thoukay,0,0.25,0.9333333333333333,0.75
+ពន្លូត,ponlout,pouloulouloulouloulouloulouloulouloulouloulouloul,0,0.10204081632653061,0.17857142857142858,6.285714285714286
+ឆ្នាំងដី,chhnangdei,chng,0,0.4,0.5714285714285715,0.6
+ឡាប,lab,lalalalalalalalalalalalalalalalalalalalalalalalal,0,0.04081632653061229,0.07692307692307691,15.666666666666666
+អាត្មាភាព,atmn,aphaphaphaphaphaphaphaphaphaphaphaphaphaphaphapha,0,0.020408163265306145,0.037735849056603765,12.0
+ផ្ដែ,phdek,phde,0,0.8,0.888888888888889,0.2
+អន្តរា,antora,anananananananananananananananananananananananana,0,0.061224489795918324,0.1090909090909091,7.666666666666667
+ឆក់ប្លន់,moukh blan,chhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh,0,0.020408163265306145,0.033898305084745756,4.8
+ជីតាទួត,chiteatuot,teateateateateateateateateateateateateateateateat,0,0.10204081632653061,0.1694915254237288,4.4
+គីឡូ,kilaukram,ki,0,0.2222222222222222,0.3636363636363636,0.7777777777777778
+ស្ថានទូត,yut,toutoutoutoutoutoutoutoutoutoutoutoutoutoutoutout,0,0.04081632653061229,0.07692307692307691,15.666666666666666
+និកាយ,nikeay,niy,0,0.5,0.6666666666666666,0.5
+ទៀបភ្លឺ,tiebaphlu,phleubieubieubieubieubieubieubieubieubieubieubieu,0,0.08163265306122447,0.24137931034482757,5.0
+អារាមភូមិ,aramphoumi,ameameameameameameameameameameameameameameameamea,0,0.08163265306122447,0.13559322033898302,4.5
+បង្កើច,bangkဟစ်,chaeung,0,0.0,0.39999999999999997,1.0
+ចិត្តលោភ,chettalopholn,chetttttttttttttttttttttttttttttttttttttttttttttt,0,0.10204081632653061,0.16129032258064516,3.3846153846153846
+ចង្ក្រាន,changkran,krang,0,0.33333333333333337,0.7142857142857143,0.6666666666666666
+បួ,buo,buobuobuobuobuobuobuobuobuobuobuobuobuobuobuobuob,0,0.061224489795918324,0.11538461538461538,15.333333333333334
+ស្រពេចស្រពិល,srapech srapil,sechechechechechechechechechechechechechechechech,0,0.08163265306122447,0.12698412698412698,3.2142857142857144
+ចំហាយ,chamhay,chamhamhamhamhamhamhamhamhamhamhamhamhamhamhamham,0,0.12244897959183676,0.21428571428571427,6.142857142857143
+យីហោ,yihao,hi,0,0.19999999999999996,0.5714285714285715,0.8
+បង្កក,bangkok,k,0,0.1428571428571429,0.25,0.8571428571428571
+អញឯង,au y ekao,ng,0,0.0,0.0,1.0
+ដំណែល,damnel,damn,0,0.6666666666666667,0.8,0.3333333333333333
+ដោយសំងាត់,daoy saamngeat,daomng,0,0.4285714285714286,0.6,0.5714285714285714
+កាន់គ្នាទៅវិញទៅមក,khaoav kmeng,tow kanow kanow kanow kanow kanow kanow kanow kan,0,0.1428571428571429,0.22950819672131142,3.5
+រណ,rn,r,0,0.5,0.6666666666666666,0.5
+រវាង,rveang,veang,0,0.8333333333333334,0.9090909090909091,0.16666666666666666
+ដូចយ៉ាង,dauch anhchung,daung,0,0.3571428571428571,0.5263157894736842,0.6428571428571429
+សរសេរខុស,sarserkhosa,sarsarsarsarsarsarsarsarsarsarsarsarsarsarsarsars,0,0.1428571428571429,0.23333333333333328,3.8181818181818183
+រួមរក្ស,ruomoroksa,saruoruoruoruoruoruoruoruoruoruoruoruoruoruoruoru,0,0.12244897959183676,0.27118644067796605,4.3
+បាត់មុខបាត់មាត់,batmoukhbeatmeat,bmeat,0,0.3125,0.47619047619047616,0.6875
+ស្វាង,svang,sang,0,0.8,0.888888888888889,0.2
+កន្លងមក,kanleng viniyok,kang,0,0.2666666666666667,0.4210526315789474,0.7333333333333333
+ត្រីមុខ,treimoukh,khoukhoukhoukhoukhoukhoukhoukhoukhoukhoukhoukhouk,0,0.08163265306122447,0.13793103448275862,5.0
+កិត្តិយស,ketteysa,settttttttttttttttttttttttttttttttttttttttttttttt,0,0.061224489795918324,0.14035087719298245,5.75
+ឯកតោភាគី,ektaophaki,ek ek ek ek ek ek ek ek ek ek ek ek ek ek ek ek e,0,0.061224489795918324,0.10169491525423728,4.6
+ឆ្អឹងជំនីរផុត,chhaoengchomnir hi,chngomromromromromromromromromromromromromromromr,0,0.12244897959183676,0.23880597014925373,2.388888888888889
+អស់ចិត្ត,asachett,atttttttttttttttttttttttttttttttttttttttttttttttt,0,0.061224489795918324,0.10526315789473682,5.75
+កន្ទ្រាញ,kantuot dek,kranhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnh,0,0.061224489795918324,0.1,4.181818181818182
+សមុច្ឆេទប្បហាន,samitthi phl metrei,baneaneaneaneaneaneaneaneaneaneaneaneaneaneaneane,0,0.061224489795918324,0.08823529411764705,2.4210526315789473
+អមនុស្ស,amnoussa,sanosanosanosanosanosanosanosanosanosanosanosanos,0,0.12244897959183676,0.21052631578947364,5.375
+ដោះស្រី,daohsrei,dei,0,0.375,0.5454545454545454,0.625
+រង្វាន់លួងចិត្ត,rongveanluongchett,ttttttttttttttttttttttttttttttttttttttttttttttttt,0,0.04081632653061229,0.05970149253731343,2.611111111111111
+ទិតៀន,titien,tietietietietietietietietietietietietietietietiet,0,0.10204081632653061,0.18181818181818182,7.333333333333333
+វិសុទ្ធិ,banhcheak,sa,0,0.11111111111111116,0.1818181818181818,0.8888888888888888
+ណេះ,neh,neh,1,1.0,1.0,0.0
+ពិគ្រោះពិភាក្សា,tesachar sbasa,pheapheapheapheapheapheapheapheapheapheapheapheap,0,0.12244897959183676,0.19047619047619047,3.0714285714285716
+ថាច្បាស់,thachbasa,sa,0,0.2222222222222222,0.3636363636363636,0.7777777777777778
+ព្រិច,prich,proch,0,0.8,0.8000000000000002,0.2
+ជនជាតិភាគតិច,choncheatephaktech,cheacheacheacheacheacheacheacheacheacheacheacheac,0,0.24489795918367352,0.35820895522388063,2.0555555555555554
+ទីប្រជុំជន,ti chn chn,choumroumroumroumroumroumroumroumroumroumroumroum,0,0.0,0.06779661016949151,4.9
+ជានិច្ចកាល,cheanichchkeal,chachachachachachachachachachachachachachachachac,0,0.16326530612244894,0.25396825396825395,2.9285714285714284
+ភាសាបរទេស,pheasaeabartesa,sa,0,0.1333333333333333,0.23529411764705882,0.8666666666666667
+ថ្មោង,thmaong,thm,0,0.4285714285714286,0.6,0.5714285714285714
+ព្រះរាជវាំង,preahreachveang,preahreahreahreahreahreahreahreahreahreahreahreah,0,0.22448979591836737,0.34375,2.533333333333333
+ប៉ប៉ាប់,bbab,babababababababababababababababababababababababab,0,0.08163265306122447,0.15094339622641506,11.25
+ជ្រលួស,chroluosa,sa,0,0.2222222222222222,0.3636363636363636,0.7777777777777778
+អំពើឧក្រិដ្ឋ,ampeuukredth,ubam,0,0.08333333333333337,0.375,0.9166666666666666
+រាជបន្ទូល,reach sak,broun,0,0.0,0.14285714285714285,1.0
+សាលាបឋមសិក្សា,sala bdei,sasasasasasasasasasasasasasasasasasasasasasasasas,0,0.061224489795918324,0.10344827586206896,5.111111111111111
+សារធម្ម,sarothomm,sam,0,0.33333333333333337,0.5,0.6666666666666666
+ទៀង,tieng,tieng,1,1.0,1.0,0.0
+រពុយ,rpouy,pouy,0,0.8,0.888888888888889,0.2
+អ្នកស្រាវជ្រាវ,phneakngear saeubaangket,avovovovovovovovovovovovovovovovovovovovovovovovo,0,0.0,0.027397260273972598,2.0416666666666665
+ទេសនា,roubasanhnhea,sa,0,0.15384615384615385,0.2666666666666667,0.8461538461538461
+មីនី,mini,mi,0,0.5,0.6666666666666666,0.5
+សង្កិលេស,sangkilesa,seng,0,0.30000000000000004,0.5714285714285715,0.7
+ថ្កោលទោស,thkao lo l tosa,thothothothothothothothothothothothothothothothot,0,0.12244897959183676,0.1875,2.8666666666666667
+បង្អាច,bangkhamchett,ang,0,0.23076923076923073,0.375,0.7692307692307693
+ពុំ,kmean,poumpoumpoumpoumpoumpoumpoumpoumpoumpoumpoumpoump,0,0.020408163265306145,0.03703703703703703,9.6
+ជ្រះថ្លា,chreahthla,thlahlahlahlahlahlahlahlahlahlahlahlahlahlahlahla,0,0.12244897959183676,0.23728813559322035,4.3
+ដំរា,dam rea,dam,0,0.4285714285714286,0.6,0.5714285714285714
+ខ្មាសគេ,khmasake,khea,0,0.375,0.6666666666666666,0.625
+ខ្វើក,kh . khchak,khveukhveukhveukhveukhveukhveukhveukhveukhveukhve,0,0.12244897959183676,0.2,3.909090909090909
+ហត្ថពល,hvi chchea chiv,hl,0,0.06666666666666665,0.11764705882352941,0.9333333333333333
+តបៈ,chhlaey tha,b,0,0.0,0.0,1.0
+លោភលន់,lopholn,lolololololololololololololololololololololololol,0,0.08163265306122447,0.14285714285714285,6.428571428571429
+ស៊ីញេ,sainhe,sai,0,0.5,0.6666666666666666,0.5
+មុសា,mousaea,soumoumoumoumoumoumoumoumoumoumoumoumoumoumoumoum,0,0.061224489795918324,0.14285714285714285,6.571428571428571
+កណ្ដាលយប់,lev,kay,0,0.0,0.0,1.0
+ស្វែងយល់,rochnea,sayong,0,0.1428571428571429,0.4615384615384615,0.8571428571428571
+ផ្លប់,phlab,phlalalalalalalalalalalalalalalalalalalalalalalal,0,0.08163265306122447,0.1481481481481481,9.0
+ឈ្មោះ,chhmoh,chmohmohmohmohmohmohmohmohmohmohmohmohmohmohmohmo,0,0.12244897959183676,0.2181818181818182,7.166666666666667
+កីឡាដ្ឋាន,suon ussaahakamm,kan,0,0.125,0.3157894736842105,0.875
+កាត់ចិត្ត,katchett,ktttttttttttttttttttttttttttttttttttttttttttttttt,0,0.08163265306122447,0.14035087719298245,5.625
+ពិជិតមារ,pichitmear,miteareareareareareareareareareareareareareareare,0,0.08163265306122447,0.20338983050847456,4.5
+ស្រេក,sre kek,sa,0,0.1428571428571429,0.22222222222222224,0.8571428571428571
+ឆាឆៅ,sachchaw,chaw,0,0.5,0.6666666666666666,0.5
+ពុទ្ធប្រវត្តិ,poutthosaeasanea,ttttttttttttttttttttttttttttttttttttttttttttttttt,0,0.04081632653061229,0.061538461538461535,2.9375
+តែអុង,teong,ang,0,0.4,0.5,0.6
+ចងក្រង,changokrang,chrang,0,0.5454545454545454,0.7058823529411764,0.45454545454545453
+ដៃឆ្វេង,daichhveng,chvengongongongongongongongongongongongongongongo,0,0.04081632653061229,0.20338983050847456,4.7
+ស្រពាប,srapab,ba,0,0.16666666666666663,0.5,0.8333333333333334
+រៀបនឹង,riebnung,roeng,0,0.5,0.6153846153846154,0.5
+ស្រេចហើយ,srechchett,chaey,0,0.30000000000000004,0.4,0.7
+ជើងកាព្យ,cheungkapy,peuy,0,0.30000000000000004,0.5714285714285715,0.7
+ខ្វក,khvak,khv,0,0.6,0.7499999999999999,0.4
+កម្រាល,kamreal,kral,0,0.5714285714285714,0.7272727272727273,0.42857142857142855
+ប៉ុននេះ,teanh yk,beh,0,0.25,0.36363636363636365,0.75
+ស្យង់,syang,sang,0,0.8,0.888888888888889,0.2
+ទិព្វ,tipv,viviviviviviviviviviviviviviviviviviviviviviviviv,0,0.04081632653061229,0.07547169811320753,11.75
+សង្ក្រាន្ត,sanghea kaunokmeng,kang,0,0.2222222222222222,0.3636363636363636,0.7777777777777778
+កាលណា,na na,l,0,0.0,0.0,1.0
+ខណ្ឌសីមា,khand mitt meay,monda,0,0.19999999999999996,0.4,0.8
+គ្រុឌ,kroud,koud,0,0.8,0.888888888888889,0.2
+ហេមន្ត,hemont,mhenenenenenenenenenenenenenenenenenenenenenenene,0,0.061224489795918324,0.14545454545454545,7.666666666666667
+រង្វាស់,rongveasa,sang,0,0.2222222222222222,0.6153846153846153,0.7777777777777778
+មេឃ,mekh,mekhekhekhekhekhekhekhekhekhekhekhekhekhekhekhekh,0,0.08163265306122447,0.15094339622641506,11.25
+ធ្លាប់ទៅ,thleabtow,thow,0,0.4444444444444444,0.6153846153846153,0.5555555555555556
+ប្រោក,braok,braok,1,1.0,1.0,0.0
+មេគុណ,mekoun,moune,0,0.5,0.9090909090909091,0.5
+រ៉ាយរ៉ាប់,reayreab,rearearearearearearearearearearearearearearearear,0,0.12244897959183676,0.21052631578947364,5.375
+ខារ,khar,khar,1,1.0,1.0,0.0
+ឥស្សរៈ,issaar,isa,0,0.5,0.6666666666666666,0.5
+ប្រដៅ,aupouk mteay,raw,0,0.08333333333333337,0.13333333333333333,0.9166666666666666
+រកាំរកូស,rkarkausa,kamroukamroukamroukamroukamroukamroukamroukamrouk,0,0.16326530612244894,0.27586206896551724,4.555555555555555
+សេដ្ឋ,sedthei,sedth,0,0.7142857142857143,0.8333333333333333,0.2857142857142857
+សមហេតុសមផល,samhetosamophl,samosamosamosamosamosamosamosamosamosamosamosamos,0,0.16326530612244894,0.25396825396825395,2.9285714285714284
+ខ្លោចផ្សា,khlaochaphsaa,khaochaochaochaochaochaochaochaochaochaochaochaoc,0,0.20408163265306123,0.3225806451612903,3.0
+អង្កាញ់,v n steur,ang,0,0.11111111111111116,0.16666666666666666,0.8888888888888888
+ជន្លេញ,chonlenh,chnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhnhn,0,0.10204081632653061,0.17543859649122806,5.5
+នភាល័យ,nphealy,phn,0,0.2857142857142857,0.6,0.7142857142857143
+ប្រុងនឹងទៅ,brongnungtow,tong,0,0.25,0.5,0.75
+ដើម្បីកុំឲ្យ,daembi kom aoy,m m m m m m m m m m m m m m m m m m m m m m m m m,0,0.08163265306122447,0.12698412698412698,3.2142857142857144
+មើលគំនិត,meulkoumnit,m,0,0.09090909090909094,0.16666666666666669,0.9090909090909091
+សម្ពោធិញ្ញាណ,chr li nhnhean,sanheanheanheanheanheanheanheanheanheanheanheanhe,0,0.16326530612244894,0.25396825396825395,2.9285714285714284
+ថ្នក់,thnak,thnthnthnthnthnthnthnthnthnthnthnthnthnthnthnthnt,0,0.061224489795918324,0.1111111111111111,9.2
+ល្ហ,lh,lhlhlhlhlhlhlhlhlhlhlhlhlhlhlhlhlhlhlhlhlhlhlhlhl,0,0.04081632653061229,0.07843137254901959,23.5
+ស្លាបចក្រ,slab karosmei,salalalalalalalalalalalalalalalalalalalalalalalal,0,0.08163265306122447,0.12903225806451613,3.4615384615384617
+ហោរាសាស្ត្រ,haorasastr,srararararararararararararararararararararararara,0,0.10204081632653061,0.20338983050847456,4.4
+ជនរួមជាតិ,chonruomcheate,cheacheacheacheacheacheacheacheacheacheacheacheac,0,0.1428571428571429,0.22222222222222224,3.0
+បិណ្ឌមួយ,bendamuoy,moy,0,0.33333333333333337,0.5,0.6666666666666666
+ប៉ិល,bal,bel,0,0.6666666666666667,0.6666666666666666,0.3333333333333333
+បព្វជ្ជា,bapvochit,chchchchchchchchchchchchchchchchchchchchchchchchc,0,0.04081632653061229,0.06896551724137931,5.222222222222222
+វត្ថិ,ve,vithvithvithvithvithvithvithvithvithvithvithvithv,0,0.020408163265306145,0.039215686274509796,24.0
+គ្រាប់រំសេវ,kreabromsev,samromromromromromromromromromromromromromromromr,0,0.08163265306122447,0.2,4.090909090909091
+ស្លន់ស្លោ,slanslao,slolololololololololololololololololololololololo,0,0.08163265306122447,0.14035087719298245,5.625
+របាំ,thoung bam,rom,0,0.19999999999999996,0.30769230769230765,0.8
+ក្បាច់រចនា,kbach rom rit,chachachachachachachachachachachachachachachachac,0,0.061224489795918324,0.0967741935483871,3.5384615384615383
+ក្ដៀប,kdieb,k,0,0.19999999999999996,0.33333333333333337,0.8
+ត្រូវអំពើ,trauv ampeu,aut,0,0.18181818181818177,0.42857142857142855,0.8181818181818182
+ម៉ុងហ្គោល,mongohkaol,mong,0,0.4,0.5714285714285715,0.6
+ប្រកាសន៍,karpisaoth,barararararararararararararararararararararararar,0,0.061224489795918324,0.10169491525423728,4.6
+ពិតមែនហើយ,pit chettala,menitenitenitenitenitenitenitenitenitenitenitenit,0,0.10204081632653061,0.16393442622950824,3.6666666666666665
+ជននី,chn ni ni,chnininininininininininininininininininininininin,0,0.1428571428571429,0.24137931034482757,4.666666666666667
+ផ្ងូត,phngaut,phoung,0,0.2857142857142857,0.7692307692307692,0.7142857142857143
+ក្រិត,kret,kratratratratratratratratratratratratratratratrat,0,0.061224489795918324,0.11320754716981131,11.5
+លន់នល់,lnnl,nlnlnlnlnlnlnlnlnlnlnlnlnlnlnlnlnlnlnlnlnlnlnlnln,0,0.08163265306122447,0.15094339622641506,11.25
+សាក់,sak,sak,1,1.0,1.0,0.0
+ឆ្នាំកុរ,chhnakor,chhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh,0,0.061224489795918324,0.10526315789473682,5.75
+ព្យូហ៍,pyou,py,0,0.5,0.6666666666666666,0.5
+រអ៊ូ,raou,r,0,0.25,0.4,0.75
+រកអ្វីប្រៀបពុំបាន,rk ar brieb poum bartesa,ambambambambambambambambambambambambambambambamba,0,0.1428571428571429,0.1917808219178082,1.75
+ខ្សែ,khsae,sae,0,0.6,0.7499999999999999,0.4
+ពលទេព,poltep,pepepepepepepepepepepepepepepepepepepepepepepepep,0,0.061224489795918324,0.1090909090909091,7.666666666666667
+វិសមិត,visamit,vit,0,0.4285714285714286,0.6,0.5714285714285714
+នីឡុង,vilea,ng,0,0.0,0.0,1.0
+ប្រជាប្រិយ,be,brayobrayobrayobrayobrayobrayobrayobrayobrayobray,0,0.020408163265306145,0.039215686274509796,24.0
+វ៉,v,v,1,1.0,1.0,0.0
+ហ៊,h,haou,0,0.25,0.4,3.0
+ព្រហ្មចារ្យ,prohmcheari,pray,0,0.2727272727272727,0.39999999999999997,0.7272727272727273
+ហាល,hal,l,0,0.33333333333333337,0.5,0.6666666666666666
+មានកម្ម,meanokamm,mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm,0,0.061224489795918324,0.10344827586206896,5.111111111111111
+រូ,krong,rourourourourourourourourourourourourourourourour,0,0.04081632653061229,0.07407407407407406,9.4
+អង្រឹង,angrung,roeng,0,0.2857142857142857,0.5,0.7142857142857143
+ដូចដឹងស្រាប់,dauch phenkar srab,doeaung,0,0.16666666666666663,0.4,0.8333333333333334
+ពារាំង,pr,peampeampeampeampeampeampeampeampeampeampeampeamp,0,0.020408163265306145,0.039215686274509796,24.0
+នេន,nen,n,0,0.33333333333333337,0.5,0.6666666666666666
+ថេរ,ther,r,0,0.25,0.4,0.75
+ឥតគណនា,itakonnea,ineaneaneaneaneaneaneaneaneaneaneaneaneaneaneanea,0,0.12244897959183676,0.20689655172413793,4.777777777777778
+ធំដុំ,thomdom,dom,0,0.4285714285714286,0.6,0.5714285714285714
+រោង,rong,rong,1,1.0,1.0,0.0
+ទឡ្ហីកម្ម,tolheikamm,ti,0,0.19999999999999996,0.33333333333333337,0.8
+អស់ពីចិត្ត,asapi chett,atttttttttttttttttttttttttttttttttttttttttttttttt,0,0.061224489795918324,0.1,4.181818181818182
+អន្ទះអន្ទែង,antit a nteng,tentententententententententententententententent,0,0.1428571428571429,0.2258064516129032,3.230769230769231
+កោសខ្យល់,kaosakhyal,khlokhlokhlokhlokhlokhlokhlokhlokhlokhlokhlokhlok,0,0.10204081632653061,0.1694915254237288,4.4
+តយង៉យ,tei ngy,y,0,0.1428571428571429,0.25,0.8571428571428571
+ទម្រង់,avea,trong,0,0.0,0.0,1.25
+សំរុះសំរួល,saam rouh saamruol,samromromromromromromromromromromromromromromromr,0,0.16326530612244894,0.23880597014925373,2.2777777777777777
+ប្រសិទ្ធ,brasetthphap,brathothothothothothothothothothothothothothothot,0,0.1428571428571429,0.22950819672131142,3.5
+ចាំ,cham,cham,1,1.0,1.0,0.0
+ក្នុងរយៈ,chamngeay,krong,0,0.2222222222222222,0.2857142857142857,0.7777777777777778
+ឆៃថាវ,chaithav,veai,0,0.25,0.5,0.75
+យើងខ្ញុំ,yeung,khng,0,0.4,0.4444444444444445,0.6
+សីតា,seita,satei,0,0.19999999999999996,1.0,0.8
+ទធាក់,ttheak,theatheatheatheatheatheatheatheatheatheatheatheat,0,0.10204081632653061,0.18181818181818182,7.333333333333333
+ខោស្លីប,khaosleib,saolololololololololololololololololololololololo,0,0.04081632653061229,0.13793103448275862,5.222222222222222
+ត្រែ,tre,tre,1,1.0,1.0,0.0
+សែត,set,sae,0,0.33333333333333337,0.6666666666666666,0.6666666666666666
+ក្រាយ,kray,kray,1,1.0,1.0,0.0
+សំបកឈើ,saambk chheu,sambambambambambambambambambambambambambambambamb,0,0.10204081632653061,0.16393442622950824,3.6666666666666665
+ថែមទៅទៀត,koumrong aschary,tow,0,0.0625,0.10526315789473684,0.9375
+គួច,kuoch,ch,0,0.4,0.5714285714285715,0.6
+ច្បាប់ព្រហ្មទណ្ឌ,chbabprohmatond,babababababababababababababababababababababababab,0,0.08163265306122447,0.125,3.0
+តួយ៉ាងដូចជា,tuo yosbe k,chauong,0,0.09090909090909094,0.2222222222222222,0.9090909090909091
+ឈាម,chheam,chhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh,0,0.061224489795918324,0.1090909090909091,7.666666666666667
+មហិទ្ធិឫទ្ធិ,mhetthirytthi,rythithithithithithithithithithithithithithithith,0,0.18367346938775508,0.3548387096774194,3.076923076923077
+ឆាវ,chav,chhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh,0,0.04081632653061229,0.07547169811320753,11.75
+អស់គេ,asahaey,ak,0,0.1428571428571429,0.22222222222222224,0.8571428571428571
+ល្វក់,lvok,vok,0,0.75,0.8571428571428571,0.25
+ឧទរិយំ,uteahar ka rom,ubtom,0,0.2142857142857143,0.4210526315789473,0.7857142857142857
+ទំនើបនិយម,tomneubniym,mniy,0,0.36363636363636365,0.5333333333333333,0.6363636363636364
+មុជ,mouch,choumoumoumoumoumoumoumoumoumoumoumoumoumoumoumou,0,0.061224489795918324,0.1851851851851852,9.2
+ពៃ,pei,pei,1,1.0,1.0,0.0
+អ្នកជាប់ចោទ,anak cheab atthabt,aochaochaochaochaochaochaochaochaochaochaochaocha,0,0.16326530612244894,0.23880597014925373,2.2777777777777777
+ធារ,thearea,thear,0,0.7142857142857143,0.8333333333333333,0.2857142857142857
+គ្រូក,krouk,kroukroukroukroukroukroukroukroukroukroukroukrouk,0,0.10204081632653061,0.1851851851851852,8.8
+អ្នកកាន់អំណាច,anak phlit,anananananananananananananananananananananananana,0,0.061224489795918324,0.10169491525423728,4.6
+ចែកចាយ,chekchay,chay,0,0.5,0.6666666666666666,0.5
+ចម្លាក់,chakraphp,chal,0,0.33333333333333337,0.46153846153846156,0.6666666666666666
+អនិច្ច,anichchea,chan,0,0.2222222222222222,0.6153846153846153,0.7777777777777778
+ថ្លាឈ្វេង,thla vibol,thleang,0,0.30000000000000004,0.47058823529411764,0.7
+ហ្អី,haei,ahahahahahahahahahahahahahahahahahahahahahahahaha,0,0.04081632653061229,0.07547169811320753,11.75
+ខាម,kham,kham,1,1.0,1.0,0.0
+ល្វឹងល្វើយ,lvungolveuy,lveulveulveulveulveulveulveulveulveulveulveulveul,0,0.1428571428571429,0.23333333333333328,3.8181818181818183
+ធ្វើត្រាប់,thveutreab,thveathveathveathveathveathveathveathveathveathve,0,0.1428571428571429,0.23728813559322035,4.2
+ច្បង,chbang,chbang,1,1.0,1.0,0.0
+វិបុល,vibol,vibouvibouvibouvibouvibouvibouvibouvibouvibouvibo,0,0.08163265306122447,0.1481481481481481,9.0
+បបរមាន់,babarmean,b,0,0.11111111111111116,0.19999999999999998,0.8888888888888888
+ជាមធ្យម,rompung,y,0,0.0,0.0,1.0
+ឡាយឡុង,laylong,lalalalalalalalalalalalalalalalalalalalalalalalal,0,0.061224489795918324,0.10714285714285714,6.571428571428571
+និយាយ​,niyeay,yeayeayeayeayeayeayeayeayeayeayeayeayeayeayeayeay,0,0.08163265306122447,0.14545454545454545,7.5
+សច្ចំ,sachcham,cham,0,0.5,0.6666666666666666,0.5
+ការលំបាក,kar lombak,kam,0,0.30000000000000004,0.4615384615384615,0.7
+ក្រគរ,krakr,krokrokrokrokrokrokrokrokrokrokrokrokrokrokrokrok,0,0.08163265306122447,0.1481481481481481,9.0
+អំឡុង,amlong pel,ang,0,0.30000000000000004,0.4615384615384615,0.7
+បរិស្ថាន,bristhean,bra,0,0.33333333333333337,0.5,0.6666666666666666
+ច្រអូស,chraausa,auchauchauchauchauchauchauchauchauchauchauchaucha,0,0.12244897959183676,0.21052631578947364,5.375
+ពន្លះ,ponleah,pronleah,0,0.875,0.9333333333333333,0.14285714285714285
+សូញសាញ,saunhsaanh,saunhaunhaunhaunhaunhaunhaunhaunhaunhaunhaunhaunh,0,0.18367346938775508,0.30508474576271183,4.0
+សុន្ទរ,so n br,sanounounounounounounounounounounounounounounouno,0,0.061224489795918324,0.10714285714285714,6.571428571428571
+ក្រឡា,kralea,kralalalalalalalalalalalalalalalalalalalalalalala,0,0.10204081632653061,0.18181818181818182,7.333333333333333
+កាហ្វេ,kahve,kea,0,0.19999999999999996,0.7499999999999999,0.8
+ប្រពន្ធ,braponth,branthonthonthonthonthonthonthonthonthonthonthont,0,0.1428571428571429,0.2456140350877193,5.25
+និរោធសមាបត្តិ,nirontor samothmr,bratheatheatheatheatheatheatheatheatheatheatheath,0,0.08163265306122447,0.15151515151515152,2.6470588235294117
+ថ្នាក់ឧត្តម,thnak uttam,utttttttttttttttttttttttttttttttttttttttttttttttt,0,0.061224489795918324,0.13333333333333333,4.181818181818182
+ឯកោ,ekao,ekaokaokaokaokaokaokaokaokaokaokaokaokaokaokaokao,0,0.08163265306122447,0.15094339622641506,11.25
+ចានដែក,chandek,dan,0,0.2857142857142857,0.6,0.7142857142857143
+តុល្យភាព,tolyphap,phloutyoutyoutyoutyoutyoutyoutyoutyoutyoutyoutyou,0,0.061224489795918324,0.21052631578947364,5.75
+រុករាន,vea ri rean,roukroukroukroukroukroukroukroukroukroukroukroukr,0,0.04081632653061229,0.06666666666666667,4.2727272727272725
+ជលសា,cholsa,sa,0,0.33333333333333337,0.5,0.6666666666666666
+វិញទៀត,vinhtiet,tievievievievievievievievievievievievievievieviev,0,0.08163265306122447,0.17543859649122806,5.625
+មានការ,mean,mear,0,0.75,0.75,0.25
+ចិត្តរីករាយ,rikreay,kritritritritritritritritritritritritritritritrit,0,0.061224489795918324,0.14285714285714285,6.571428571428571
+ឥតន័យ,itny,it nt nt nt nt nt nt nt nt nt nt nt nt nt nt nt n,0,0.061224489795918324,0.11320754716981131,11.5
+អស់ចង់,asachng ban,ang,0,0.2727272727272727,0.42857142857142855,0.7272727272727273
+មិនមាន,min mean,mean,0,0.5,0.6666666666666666,0.5
+វន,vn,v,0,0.5,0.6666666666666666,0.5
+សត្តនិករ,satt nodthan,sant,0,0.33333333333333337,0.5,0.6666666666666666
+បង្ហែ,bangruom,bang,0,0.5,0.6666666666666666,0.5
+ផ្ដាសាយ,phdasay,phay,0,0.5714285714285714,0.7272727272727273,0.42857142857142855
+កុមារា,komarea,mea,0,0.4285714285714286,0.6,0.5714285714285714
+ការឃោសនា,karkhosanea,khan,0,0.36363636363636365,0.5333333333333333,0.6363636363636364
+ជំនុំ,vinichchhy,chom,0,0.19999999999999996,0.28571428571428575,0.8
+តាមផ្លូវគោក,vimeatr,phlokaokaokaokaokaokaokaokaokaokaokaokaokaokaokao,0,0.020408163265306145,0.03571428571428571,6.857142857142857
+ឈរខាង,di khang,khhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh,0,0.020408163265306145,0.07017543859649122,6.0
+ចេញរួច,chenh aoy,ch,0,0.2222222222222222,0.3636363636363636,0.7777777777777778
+ថ្មើរជើង,thmaercheung,theung,0,0.5,0.6666666666666666,0.5
+បង្ខិតបង្ខំ,bangkhamchett smkrochett,khangongongongongongongongongongongongongongongon,0,0.08163265306122447,0.1643835616438356,1.875
+ក្រវាញ,kravanh,v,0,0.1428571428571429,0.25,0.8571428571428571
+ប្រាក,brak,brak,1,1.0,1.0,0.0
+មេត្តា,braphet,teateateateateateateateateateateateateateateateat,0,0.061224489795918324,0.10714285714285714,6.571428571428571
+ងីងើ,ngingeu,ngeungeungeungeungeungeungeungeungeungeungeungeun,0,0.12244897959183676,0.21428571428571427,6.142857142857143
+គូរមុខ,kourmoukh,khoukhoukhoukhoukhoukhoukhoukhoukhoukhoukhoukhouk,0,0.1428571428571429,0.24137931034482757,4.666666666666667
+រណែង,rneng,rng,0,0.6,0.7499999999999999,0.4
+ម៉ោង,maong,m,0,0.19999999999999996,0.33333333333333337,0.8
+ក្លស់,klasa,sal,0,0.19999999999999996,0.7499999999999999,0.8
+បណ្ដាក់ទុន,krueng sanghea rum,toun,0,0.11111111111111116,0.1818181818181818,0.8888888888888888
+ឆុង,chong,chhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh,0,0.04081632653061229,0.07407407407407406,9.4
+ទៀត,phsaengtiet,tietietietietietietietietietietietietietietietiet,0,0.10204081632653061,0.16666666666666669,4.0
+សាធុការ,sathoukear,sar,0,0.30000000000000004,0.4615384615384615,0.7
+វិទ្យុទូរទស្សន៍,vityou tourotossaa,satouvouvouvouvouvouvouvouvouvouvouvouvouvouvouvo,0,0.1428571428571429,0.2985074626865672,2.3333333333333335
+ជឿចិត្ត,chuechett,chuettttttttttttttttttttttttttttttttttttttttttttt,0,0.12244897959183676,0.20689655172413793,4.777777777777778
+ព្រឹកមិញ,kalpi msailminh,proenhenhenhenhenhenhenhenhenhenhenhenhenhenhenhe,0,0.04081632653061229,0.09375,3.1333333333333333
+ខ្ចីឲ្យ,khcheibrak,khaoy,0,0.19999999999999996,0.4,0.8
+ថ្ងៃអាទិត្យខាងមុខនេះ,lokkheanglich,angoukheangoukheangoukheangoukheangoukheangoukhea,0,0.18367346938775508,0.2903225806451613,3.076923076923077
+ទស្សន៍ទាយ,khett bat teay,santy,0,0.2142857142857143,0.3157894736842105,0.7857142857142857
+ពះ,peah,peah,1,1.0,1.0,0.0
+ទុកដាក់កូនចៅ,daem kaunchaw,kakakakakakakakakakakakakakakakakakakakakakakakak,0,0.08163265306122447,0.12903225806451613,3.4615384615384617
+ចំណោម,meannytha,chamnamnamnamnamnamnamnamnamnamnamnamnamnamnamnam,0,0.10204081632653061,0.20689655172413793,4.888888888888889
+ជើងល្អ,cheungola,ang,0,0.2222222222222222,0.5,0.7777777777777778
+ក្រសួងធម្មការ,krasuongothommokear,samramramramramramramramramramramramramramramramr,0,0.12244897959183676,0.20588235294117646,2.263157894736842
+ស្បែកជើងកង់ឡាន,sbekcheung knglan,kang,0,0.17647058823529416,0.38095238095238093,0.8235294117647058
+អាជីវ,achivokr,aveaveaveaveaveaveaveaveaveaveaveaveaveaveaveavea,0,0.04081632653061229,0.07017543859649122,5.875
+ឯកើត,ekasanthan,ekaekaekaekaekaekaekaekaekaekaekaekaekaekaekaekae,0,0.10204081632653061,0.1694915254237288,4.4
+ពាក់ព័ន្ធ,peakpnth,peak,0,0.5,0.6666666666666666,0.5
+មេស្រុក,mesrok,sa,0,0.16666666666666663,0.25,0.8333333333333334
+រួចចាក,ruochcheak,chachachachachachachachachachachachachachachachac,0,0.10204081632653061,0.1694915254237288,4.4
+ចំណតយន្តហោះ,kar saamrechchett chomnuosa,chamntamntamntamntamntamntamntamntamntamntamntamn,0,0.18367346938775508,0.2894736842105263,1.4814814814814814
